@@ -1,6 +1,7 @@
 ---
 description: Checks CI, Git state, and quality gates; reports blockers before merge
 mode: primary
+color: "#7C3AED"
 permissions:
   - action: shell
     resource: "*"
