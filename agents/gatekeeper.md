@@ -29,7 +29,7 @@ permissions:
     effect: deny
   - action: shell
     resource: "git commit *"
-    effect: deny
+    effect: ask
   - action: shell
     resource: "git rebase *"
     effect: deny
