@@ -1,0 +1,57 @@
+<!-- AI-generated documentation (not reviewed by a human) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent &amp; Skill Quick Reference</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <p class="kicker">Reference · Quick sheet</p>
+  <h1>Agent &amp; Skill Quick Reference</h1>
+  <p><a href="../lessons/A01-the-path-is-the-id.html">← Back to lesson A01</a></p>
+
+  <h2>Skill identity</h2>
+  <table>
+    <tr><th>Question</th><th>Answer</th></tr>
+    <tr><td>What sets a skill's ID?</td><td>The file path, not <code>name:</code>.</td></tr>
+    <tr><td>What sets the display name?</td><td>The <code>name</code> frontmatter field.</td></tr>
+    <tr><td>What makes the model see it?</td><td>A non-empty <code>description</code> and no auto-invoke opt-out.</td></tr>
+    <tr><td>Case sensitivity?</td><td>Exact and case-sensitive.</td></tr>
+    <tr><td>Two sources, same ID?</td><td>The later source wins.</td></tr>
+  </table>
+
+  <h2>Discovery</h2>
+  <ul>
+    <li>Markdown files at the source root, or files named exactly <code>SKILL.md</code> in grouping directories.</li>
+    <li>A directory containing <code>SKILL.md</code> is one skill; OpenCode does not search inside it for more skills.</li>
+    <li>Search stops six directories below the source root.</li>
+    <li>Hidden directories and <code>node_modules</code> are skipped.</li>
+  </ul>
+
+  <h2>Frontmatter fields</h2>
+  <table>
+    <tr><th>Field</th><th>Effect</th></tr>
+    <tr><td><code>description</code></td><td>Advertises the skill to the model. Include what it does and when to use it.</td></tr>
+    <tr><td><code>disable-model-invocation: true</code></td><td>Hides it from the model's list; still loadable by explicit ID.</td></tr>
+    <tr><td><code>metadata.opencode/autoinvoke: false</code></td><td>Same hiding effect; wins if both are set.</td></tr>
+  </table>
+
+  <h2>Authoring checklist</h2>
+  <ul>
+    <li>Description names the work and the triggers, in third person.</li>
+    <li>Body stays concise; supporting files sit one level deep from <code>SKILL.md</code>.</li>
+    <li>Match instruction strictness to how fragile the task is.</li>
+    <li>Test with real tasks before writing extensive documentation.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <p>
+    <a href="https://opencode.ai/docs/skills/">OpenCode — Skills</a> ·
+    <a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices">Anthropic — Skill authoring best practices</a>
+  </p>
+
+  <footer>Compressed reference for the mission in <code>../MISSION.md</code>.</footer>
+</body>
+</html>
