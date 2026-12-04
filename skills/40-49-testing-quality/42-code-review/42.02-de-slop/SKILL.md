@@ -80,7 +80,8 @@ correct.
 - Never add abstractions, dependencies, tests, or docs to fix slop.
 - Never commit.
 - Never "fix it while I'm here" or expand beyond the approved list.
-- Never clear a review marker; only a human may clear one after review.
+- Leave review markers alone. If one is absent, assume a human cleared it;
+  never re-add it.
 - For an empty test, delete it only if the behavior is covered elsewhere;
   otherwise report the gap and ask. Do not invent a replacement test.
 - Do not produce a numeric slop score or a report file unless asked.
@@ -100,7 +101,8 @@ code uses `Code deleted by AI (unreviewed by a human)` and documentation uses
   the report.
 - Do not mark line-level edits, unused imports, formatting, renames or moves,
   equivalent replacements, or commented-out code.
-- Leave the marker in place; only a human clears it after reviewing the deletion.
+- Leave deletion markers alone. If one is absent, assume a human cleared it;
+  never re-add it.
 
 ## Not for
 

@@ -1,11 +1,11 @@
 # AGENTS.md
 
-> Extracted from the root `AGENTS.md`; keep the two in sync.
+> Global defaults; project `AGENTS.md` files add repository-specific rules.
 
 **1. Always find the root cause of a problem.**
 **2. Keep it simple stupid; reduce complexity as much as possible.**
 **3. Leave the campground cleaner than you found it.**
-**4. Verify your changes: there is no automated test suite for this repo; verify with manual smoke checks.**
+**4. Run the project's documented checks; use manual smoke checks only when it has none.**
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## AI review tags
@@ -18,10 +18,12 @@ comment immediately above it that says exactly: `AI-generated code
 and this file—MUST have a comment immediately above it that says exactly:
 `AI-generated documentation (not reviewed by a human)`.**
 
-Keep each marker until a human has reviewed the content; do not put markers
-only at file level. Use `# ...` in Bash/Python/config and `<!-- ... -->`
-in Markdown. In Python, place the code marker above the `def`/`class` and the
-documentation marker above its docstring when both are generated.
+**Add a review marker when you create or edit content. Never add a marker to
+existing content that lacks one; assume a human removed it after review.**
+Do not put markers only at file level. Use `# ...` in Bash/Python/config and
+`<!-- ... -->` in Markdown. In Python, place the code marker above the
+`def`/`class` and the documentation marker above its docstring when both are
+generated.
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## Spec conformance
