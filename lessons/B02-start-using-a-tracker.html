@@ -1,0 +1,89 @@
+<!-- AI-generated documentation (not reviewed by a human) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesson B02 — Start using a tracker</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <main>
+    <p class="kicker">Lesson B02 · 5 minutes</p>
+    <h1>Start using a tracker</h1>
+    <p><a href="B01-start-simple-then-split.html">← Lesson B01</a> · <a href="index.html">All lessons</a></p>
+    <p><strong>The win:</strong> Set up a local-markdown tracker in this repo and publish one ticket file — no remote, no CLI.</p>
+    <p>You already have a ticket breakdown; the missing piece is the repo’s tracker config. This lesson adds it and proves it with one ticket.</p>
+
+    <h2>A tracker is repo config</h2>
+    <p>The engineering skills read <code>docs/agents/issue-tracker.md</code> at run time. They do not hardcode GitHub, so the same <code>/to-tickets</code> works with GitHub, GitLab, local markdown, or a custom workflow.<a href="#s1">[1]</a></p>
+    <p>Local markdown is a full option, not a fallback. It suits a solo repo with no remote.<a href="#s1">[1]</a></p>
+
+    <h2>The three setup decisions</h2>
+    <p><code>/setup-matt-pocock-skills</code> asks three questions.<a href="#s1">[1]</a></p>
+    <table>
+      <thead>
+        <tr><th>Decision</th><th>Choose for this repo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Issue tracker</td><td><strong>Local markdown</strong> — files under <code>.scratch/</code>; no remote or CLI</td></tr>
+        <tr><td>Triage labels</td><td>Skip — the <code>triage</code> skill is not installed here</td></tr>
+        <tr><td>Domain docs</td><td>Single-context — <code>GLOSSARY.md</code> + <code>docs/adr/</code></td></tr>
+      </tbody>
+    </table>
+    <p>It writes <code>docs/agents/issue-tracker.md</code>, <code>docs/agents/domain.md</code>, and an <code>## Agent skills</code> block in <code>AGENTS.md</code> (or <code>CLAUDE.md</code> if it exists). It writes <code>docs/agents/triage-labels.md</code> only when <code>triage</code> is installed.<a href="#s1">[1]</a></p>
+
+    <h2>Local-markdown layout</h2>
+    <ul>
+      <li>One feature per directory: <code>.scratch/&lt;feature-slug&gt;/</code></li>
+      <li>Spec: <code>.scratch/&lt;feature-slug&gt;/spec.md</code></li>
+      <li>Tickets: <code>.scratch/&lt;feature-slug&gt;/issues/&lt;NN&gt;-&lt;slug&gt;.md</code>, one file per ticket</li>
+      <li><code>Status:</code> near the top; <code>Blocked by: NN</code> for blocking edges<a href="#s2">[2]</a></li>
+    </ul>
+
+    <h2>Try it</h2>
+    <ol>
+      <li>Run <code>/setup-matt-pocock-skills</code>, or use the manual fallback below. If the skill is not installed, install it from <code>mattpocock/skills</code> first. Choose <strong>Local markdown</strong>.</li>
+      <li>Confirm the two config files exist, and add this block to <code>AGENTS.md</code> if setup did not:
+        <pre><code>## Agent skills
+
+### Issue tracker
+
+Local markdown under `.scratch/`. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Single-context. See `docs/agents/domain.md`.</code></pre>
+      </li>
+      <li>Create <code>.scratch/demo/issues/01-first-ticket.md</code>:
+        <pre><code># 01: First ticket
+
+**Status:** ready-for-agent
+**Blocked by:** None
+
+- [ ] Confirm the tracker works.</code></pre>
+      </li>
+      <li>Ask <code>/to-tickets</code> to publish a small plan. Confirm it writes one file per ticket under <code>.scratch/demo/issues/</code>.<a href="#s3">[3]</a></li>
+    </ol>
+    <p><strong>You are done when:</strong> the two config files exist, the <code>## Agent skills</code> block points at them, and <code>/to-tickets</code> publishes without asking where issues live.</p>
+    <p><strong>Manual fallback:</strong> copy the <a href="https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md">local issue tracker template</a> to <code>docs/agents/issue-tracker.md</code> and the <a href="https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/domain.md">domain template</a> to <code>docs/agents/domain.md</code>. This repo’s <code>AGENTS.md</code> also carries the global defaults; add only the repo-specific block.</p>
+
+    <h2>Primary source</h2>
+    <p>Read <a href="https://www.aihero.dev/skills-setup-matt-pocock-skills">The /setup-matt-pocock-skills Skill</a>. It covers the three decisions, the four tracker options, and the “it’s working if” checklist.</p>
+
+    <h2>Ask me a follow-up</h2>
+    <p>I am your teacher. Ask me anything unclear — for example, “Should this repo use GitHub Issues instead of local markdown?”</p>
+  </main>
+  <footer>
+    <nav aria-label="Lesson navigation">
+      <a href="B01-start-simple-then-split.html">← Lesson B01</a> ·
+      <a href="index.html">All lessons</a>
+    </nav>
+    <p>Sources:
+      <a id="s1" href="https://www.aihero.dev/skills-setup-matt-pocock-skills">[1] The /setup-matt-pocock-skills Skill</a> ·
+      <a id="s2" href="https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md">[2] Local issue tracker template</a> ·
+      <a id="s3" href="https://www.aihero.dev/skills-to-tickets">[3] to-tickets</a>
+    </p>
+  </footer>
+</body>
+</html>
