@@ -144,3 +144,14 @@ Watch for:
 6. Opacity: code that is difficult to understand.
 
 Most important instructions, repeated: 1. find the root cause of a problem; 2. keep it simple and reduce complexity as much as possible; 3. leave the campground cleaner than you found it; 4. verify changes with manual smoke checks.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Agent skills
+
+### Issue tracker
+
+Issues live in `codysork/opencode-conf` GitHub Issues. See `docs/agents/issue-tracker.md`.
+
+### Domain docs
+
+Single-context. See `docs/agents/domain.md`.
