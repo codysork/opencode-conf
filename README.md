@@ -110,4 +110,4 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 <!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
-| 91.01 | [reread-agent-instructions](skills/90-99-archive-experiments/91-deprecated/91.01-reread-agent-instructions/SKILL.md) | Deprecated; archived for reference rather than active use. | Re-reads the active agent file and reports any relevant instruction changes. | Only for explicit inspection of the retired workflow. |
+| 91.01 | [reread-agent-instructions](skills/90-99-archive-experiments/91-deprecated/91.01-reread-agent-instructions/SKILL.md) | Deprecated in favor of [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md), which re-reads instructions as part of recovery. | Re-reads the active agent file and reports any relevant instruction changes. | Only for explicit inspection of the retired workflow. |
