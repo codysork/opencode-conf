@@ -65,7 +65,7 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 21.01 | [domain-modeling](skills/20-29-design-architecture/21-domain-modeling/21.01-domain-modeling/SKILL.md) | Keeps the project's domain language precise. | Challenges fuzzy terms, tests scenarios, updates GLOSSARY.md, and offers ADRs sparingly. | Use when naming concepts or editing a glossary or ADR. |
-| 22.01 | [Algorithm Design](skills/20-29-design-architecture/22-algorithms/22.01-algorithm-design/SKILL.md) | Designs algorithms before implementation. | Specifies inputs, outputs, constraints, pseudocode, correctness, complexity, and a test harness. | Use for nontrivial algorithms or performance reasoning. |
+| 22.01 | [algorithm-design](skills/20-29-design-architecture/22-algorithms/22.01-algorithm-design/SKILL.md) | Designs algorithms before implementation. | Specifies inputs, outputs, constraints, pseudocode, correctness, complexity, and a test harness. | Use for nontrivial algorithms or performance reasoning. |
 | 23.01 | [improve-codebase-architecture](skills/20-29-design-architecture/23-codebase-architecture/23.01-improve-codebase-architecture/SKILL.md) | Finds refactors that deepen shallow modules. | Scans hot spots, presents candidates in an HTML report, then grills the chosen one. | Use to improve testability and AI-navigability. |
 
 ## 30-39 Implementation
@@ -74,9 +74,9 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 31.01 | [clean-refactor](skills/30-39-implementation/31-refactoring/31.01-clean-refactor/SKILL.md) | Improves code clarity without changing behavior. | Establishes a baseline, applies small readable refactors, and verifies the same behavior. | Use for cleanup, simplification, or duplication removal. |
-| 32.01 | [Skeleton](skills/30-39-implementation/32-scaffolding/32.01-create-skeleton/SKILL.md) | Creates structure before behavior. | Adds files, types, signatures, and TODOs with empty or minimal implementations. | Use to agree interfaces before building a feature. |
-| 32.02 | [Implement Skeleton](skills/30-39-implementation/32-scaffolding/32.02-implement-skeleton/SKILL.md) | Fills an existing skeleton without reshaping it. | Implements only the stubs and TODOs, preserves signatures, and runs checks. | Use when a reviewable skeleton is ready for behavior. |
-| 33.01 | [Slow Down](skills/30-39-implementation/33-change-discipline/33.01-slow-down/SKILL.md) | Forces one reviewable change unit at a time. | Plans units, then gates approval, scope, harness, diff, and continuation. | Use for multi-file edits, refactors, or atomic work requests. |
+| 32.01 | [skeleton](skills/30-39-implementation/32-scaffolding/32.01-create-skeleton/SKILL.md) | Creates structure before behavior. | Adds files, types, signatures, and TODOs with empty or minimal implementations. | Use to agree interfaces before building a feature. |
+| 32.02 | [implement-skeleton](skills/30-39-implementation/32-scaffolding/32.02-implement-skeleton/SKILL.md) | Fills an existing skeleton without reshaping it. | Implements only the stubs and TODOs, preserves signatures, and runs checks. | Use when a reviewable skeleton is ready for behavior. |
+| 33.01 | [slow-down](skills/30-39-implementation/33-change-discipline/33.01-slow-down/SKILL.md) | Forces one reviewable change unit at a time. | Plans units, then gates approval, scope, harness, diff, and continuation. | Use for multi-file edits, refactors, or atomic work requests. |
 | 34.01 | [implement](skills/30-39-implementation/34-spec-implementation/34.01-implement/SKILL.md) | Builds work from a spec or ticket. | Fetches the ticket, drives TDD, runs checks, commits, then requests a code review and fixes findings. | Use to execute a ticket or an approved spec. |
 
 ## 40-49 Testing Quality

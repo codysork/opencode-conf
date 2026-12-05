@@ -1,5 +1,6 @@
 ---
-name: Algorithm Design
+# AI-generated documentation (not reviewed by a human)
+name: algorithm-design
 description: Plan and validate algorithms, correctness, complexity, and test harnesses.
 ---
 

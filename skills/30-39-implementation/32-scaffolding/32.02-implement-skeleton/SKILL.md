@@ -1,5 +1,6 @@
 ---
-name: Implement Skeleton
+# AI-generated documentation (not reviewed by a human)
+name: implement-skeleton
 description: Fill in an existing code skeleton while preserving its structure and interfaces.
 ---
 

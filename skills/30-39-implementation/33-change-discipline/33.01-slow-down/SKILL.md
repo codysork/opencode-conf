@@ -1,5 +1,6 @@
 ---
-name: Slow Down
+# AI-generated documentation (not reviewed by a human)
+name: slow-down
 description: Builds one change unit at a time, verifies it with a harness, and asks before continuing. Use when the user asks to slow down, work atomically, or make one change at a time, and before any multi-file edit or refactor.
 ---
 

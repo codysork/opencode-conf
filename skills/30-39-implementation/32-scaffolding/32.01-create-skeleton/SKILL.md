@@ -1,5 +1,6 @@
 ---
-name: Skeleton
+# AI-generated documentation (not reviewed by a human)
+name: skeleton
 description: Create minimal code structure and interfaces without implementing behavior.
 ---
 
