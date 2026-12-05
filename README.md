@@ -87,6 +87,7 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 42.01 | [human-review](skills/40-49-testing-quality/42-code-review/42.01-human-review/SKILL.md) | Prepares artifacts for human judgment. | Checks specs, code, and AI markers, then reports evidence and open decisions without editing. | Use for spec review, marker audits, or reviewer handoff. |
 | 42.02 | [de-slop](skills/40-49-testing-quality/42-code-review/42.02-de-slop/SKILL.md) | Removes low-value AI-generated content. | Audits slop, gets approval, deletes or simplifies in units, and verifies each fix. | Use to clean AI-generated code or review a diff for slop. |
 | 42.03 | [code-review](skills/40-49-testing-quality/42-code-review/42.03-code-review/SKILL.md) | Reviews a change on two independent axes. | Runs Standards and Spec sub-agents in parallel and reports their findings side by side. | Use to review a branch, PR, or work in progress since a fixed point. |
+| 43.01 | [diagnosing-bugs](skills/40-49-testing-quality/43-debugging/43.01-diagnosing-bugs/SKILL.md) | Diagnoses hard bugs and performance regressions. | Builds a tight red-capable feedback loop, minimises the repro, ranks hypotheses, instruments, fixes, and adds a regression test. | Use when something is broken, throwing, failing, or slow. |
 
 ## 60-69 Delivery Operations
 
