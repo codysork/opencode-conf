@@ -10,7 +10,6 @@ Always be extremely concise. Sacrifice grammar for the sake of concision.
 **3. Leave the campground cleaner than you found it.**
 **4. Run the project's documented checks; use manual smoke checks only when it has none.**
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## AI review tags
 
 **Every AI-generated function or code block—including tests—MUST have a
@@ -28,7 +27,6 @@ Do not put markers only at file level. Use `# ...` in Bash/Python/config and
 `def`/`class` and the documentation marker above its docstring when both are
 generated.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Human review tag
 
 A human review tag is exactly
