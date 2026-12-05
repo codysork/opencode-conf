@@ -1,12 +1,9 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Cody's Opencode Config (AGENTS.md, Agents, Skills)
 
-This repository holds Cody's OpenCode configuration: the standing instruction file, custom agents, and a Johnny Decimal library of skills. Each table links to the file that defines the agent or skill.
+This repository holds Cody's OpenCode configuration: the standing instruction file, custom agents, and a Johnny Decimal library of skills. It is inspired by Matt Pocock's skills library: [mattpocock/skills](https://github.com/mattpocock/skills). Each table links to the file that defines the agent or skill.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode loads for work here. It sets the defaults that shape an LLM's output and actions: concision, root-cause fixes, simple designs, AI review markers, clean-code standards, and verification. Read it before changing anything.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Contents
 
 - [Agents](#agents)
@@ -17,11 +14,10 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 - [40-49 Testing Quality](#40-49-testing-quality)
 - [60-69 Delivery Operations](#60-69-delivery-operations)
 - [70-79 Documentation](#70-79-documentation)
+- [90-99 Archive Experiments](#90-99-archive-experiments)
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Agents
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
 | [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and hands feature work to Plan or Build. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
@@ -30,13 +26,11 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## 00-09 System
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 01.01 | [wait-what](skills/00-09-system/01-communication/01.01-wait-what/SKILL.md) | Recovers a message that did not land. | Re-pitches the last message with context, in Simplified Technical English and glossary terms. | Use after confusion, unexplained jargon, or a lost thread. |
 | 01.02 | [motivational-interviewing](skills/00-09-system/01-communication/01.02-motivational-interviewing/SKILL.md) | Explores a change without pressuring the user. | Asks open, reflective questions, then summarizes the user's reasons and chosen next step. | Use for decisions, mixed feelings, or habit changes. |
 | 01.03 | [seven-whys](skills/00-09-system/01-communication/01.03-seven-whys/SKILL.md) | Guides a gentle reflective journaling exercise. | Asks up to seven why questions, each built on the previous answer, then offers a tentative summary. | Use to explore one situation, thought, choice, or goal. |
-| 02.01 | [reread-agent-instructions](skills/00-09-system/02-agent-instructions/02.01-reread-agent-instructions/SKILL.md) | Refreshes the active agent's instructions. | Finds and re-reads the agent file, applies relevant updates, and reports what changed. | Use after instruction edits, suspected drift, or a stale session. |
 | 02.02 | [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md) | Recovers an agent that drifted or ignored instructions. | Stops, re-reads the request and instructions, identifies the missed requirement, redoes the task, and verifies it. | Use after repeated failures, confusion, or an ignored instruction. |
 | 03.01 | [skill-creation](skills/00-09-system/03-agent-authoring/03.01-skill-creation/SKILL.md) | Creates discoverable, low-cost OpenCode skills. | Drafts the description first, places the skill in a Johnny Decimal slot, writes a concise body, and tests it on real tasks. | Use to add a skill, sharpen a description, or tighten a SKILL.md. |
 | 03.02 | [writing-for-agents](skills/00-09-system/03-agent-authoring/03.02-writing-for-agents/SKILL.md) | Makes documents agents consume predictable. | Explains context pointers, information hierarchy, completion criteria, leading words, and pruning. | Use when writing skills, AGENTS.md or CLAUDE.md, or pointed-at docs. |
@@ -47,7 +41,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 07.01 | [retro](skills/00-09-system/07-retrospectives/07.01-retro/SKILL.md) | Improves the agent's environment after a session. | Reviews primary sources and proposes navigation, automated-check, standards, and tooling fixes by severity. | Use after a build, a sideways session, or repeated mistakes. |
 | 08.01 | [setup-matt-pocock-skills](skills/00-09-system/08-skill-setup/08.01-setup-matt-pocock-skills/SKILL.md) | Configures a repo for the engineering skills. | Records the issue tracker, triage labels, and domain-doc layout in docs/agents/. | Use once before the first engineering flow or when switching trackers. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 10-19 Discovery Planning
 
 <!-- AI-generated documentation (not reviewed by a human) -->
@@ -66,7 +59,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 18.01 | [research](skills/10-19-discovery-planning/18-source-research/18.01-research/SKILL.md) | Delegates reading legwork to a background agent. | Investigates primary sources and writes one cited Markdown file in the repo. | Use for topic research, API facts, or docs gathering. |
 | 19.01 | [contingency-plan](skills/10-19-discovery-planning/19-contingency-planning/19.01-contingency-plan/SKILL.md) | Prepares a practical response to disruption. | Defines observable triggers, a primary action, a fallback, and a review point. | Use for risk planning or an expected plan change. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 20-29 Design Architecture
 
 <!-- AI-generated documentation (not reviewed by a human) -->
@@ -76,7 +68,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 22.01 | [Algorithm Design](skills/20-29-design-architecture/22-algorithms/22.01-algorithm-design/SKILL.md) | Designs algorithms before implementation. | Specifies inputs, outputs, constraints, pseudocode, correctness, complexity, and a test harness. | Use for nontrivial algorithms or performance reasoning. |
 | 23.01 | [improve-codebase-architecture](skills/20-29-design-architecture/23-codebase-architecture/23.01-improve-codebase-architecture/SKILL.md) | Finds refactors that deepen shallow modules. | Scans hot spots, presents candidates in an HTML report, then grills the chosen one. | Use to improve testability and AI-navigability. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 30-39 Implementation
 
 <!-- AI-generated documentation (not reviewed by a human) -->
@@ -88,10 +79,8 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 33.01 | [Slow Down](skills/30-39-implementation/33-change-discipline/33.01-slow-down/SKILL.md) | Forces one reviewable change unit at a time. | Plans units, then gates approval, scope, harness, diff, and continuation. | Use for multi-file edits, refactors, or atomic work requests. |
 | 34.01 | [implement](skills/30-39-implementation/34-spec-implementation/34.01-implement/SKILL.md) | Builds work from a spec or ticket. | Fetches the ticket, drives TDD, runs checks, commits, then requests a code review and fixes findings. | Use to execute a ticket or an approved spec. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 40-49 Testing Quality
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 41.01 | [tdd](skills/40-49-testing-quality/41-test-design/41.01-tdd/SKILL.md) | Builds behavior test-first. | Agrees test seams, runs red-green vertical slices, and avoids implementation-coupled tests. | Use for features, bug fixes, or integration tests. |
@@ -99,7 +88,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 42.02 | [de-slop](skills/40-49-testing-quality/42-code-review/42.02-de-slop/SKILL.md) | Removes low-value AI-generated content. | Audits slop, gets approval, deletes or simplifies in units, and verifies each fix. | Use to clean AI-generated code or review a diff for slop. |
 | 42.03 | [code-review](skills/40-49-testing-quality/42-code-review/42.03-code-review/SKILL.md) | Reviews a change on two independent axes. | Runs Standards and Spec sub-agents in parallel and reports their findings side by side. | Use to review a branch, PR, or work in progress since a fixed point. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 60-69 Delivery Operations
 
 <!-- AI-generated documentation (not reviewed by a human) -->
@@ -108,7 +96,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 61.01 | [ci-spec-gate](skills/60-69-delivery-operations/61-ci-gates/61.01-ci-spec-gate/SKILL.md) | Makes CI verify the agreed specification. | Maps requirements to tests, builds staged gates, and reports PASS, FAIL, or BLOCKED. | Use for CI design, merge readiness, or traceability checks. |
 | 62.01 | [version-changelog](skills/60-69-delivery-operations/62-release-notes/62.01-version-changelog/SKILL.md) | Prepares release notes and a version recommendation. | Reviews changes, proposes a version, updates approved metadata and changelogs, and verifies. | Use for release notes, changelog updates, or version bumps. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 70-79 Documentation
 
 <!-- AI-generated documentation (not reviewed by a human) -->
@@ -117,3 +104,10 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 71.01 | [code-docs](skills/70-79-documentation/71-code-documentation/71.01-code-docs/SKILL.md) | Documents code accurately for its readers. | Writes docstrings and comments in the project's style, covering contract, constraints, and examples. | Use for functions, APIs, modules, or public interfaces. |
 | 72.01 | [teach](skills/70-79-documentation/72-teaching/72.01-teach/SKILL.md) | Teaches a topic across multiple sessions. | Uses a mission, resources, lessons, references, and learning records in the current workspace. | Use to learn a skill or concept over time. |
 | 73.01 | [explain-code](skills/70-79-documentation/73-code-explanation/73.01-explain-code/SKILL.md) | Explains existing code from repository evidence. | Bounds the target, traces callers and effects, and explains in layers with path:line citations. | Use to walk through a file, function, module, or flow. |
+
+## 90-99 Archive Experiments
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 91.01 | [reread-agent-instructions](skills/90-99-archive-experiments/91-deprecated/91.01-reread-agent-instructions/SKILL.md) | Deprecated; archived for reference rather than active use. | Re-reads the active agent file and reports any relevant instruction changes. | Only for explicit inspection of the retired workflow. |

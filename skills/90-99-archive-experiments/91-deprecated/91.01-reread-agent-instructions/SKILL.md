@@ -1,7 +1,11 @@
 ---
 name: reread-agent-instructions
 description: Re-read the currently active agent's instruction file so the agent can take updated instructions into account. Use when asked to refresh, reload, or re-read agent instructions.
+disable-model-invocation: true
 ---
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Deprecated.** Archived under `90-99-archive-experiments/91-deprecated`; kept for reference only.
 
 # Reread Agent Instructions
 

@@ -1,0 +1,118 @@
+# AI-generated documentation (not reviewed by a human)
+spec_version: 1
+id: highly-engineered-skills
+purpose: >
+  Define the contract an OpenCode skill or agent in this repository must meet to
+  be considered highly engineered, and define one verification command that
+  reports every departure with a file path and a stable rule id. Semantic quality
+  stays with human review; this contract covers the mechanical properties that can
+  be checked repeatably.
+requirements:
+  - id: every-skill-has-name-and-description
+    when: a SKILL.md is part of the repository
+    then: >
+      its frontmatter holds a non-empty name and a non-empty description, so the
+      skill has a display label and can be discovered by the model
+  - id: every-agent-has-description
+    when: an agent Markdown file is part of the repository
+    then: >
+      its frontmatter holds a non-empty description, so the model can choose the
+      agent from its purpose
+  - id: skill-id-follows-repository-convention
+    when: a skill directory is inspected
+    then: >
+      its final path segment matches the repository's Johnny Decimal pattern
+      ^[0-9]{2}\.[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*$
+  - id: skill-ids-are-unique
+    when: two skill directories resolve to the same final path segment
+    then: >
+      the repository reports both paths as a duplicate-id finding, because
+      OpenCode selects one skill by id and silently shadows the other
+  - id: frontmatter-uses-documented-keys
+    when: a skill or agent frontmatter carries a key
+    then: >
+      the key is one of name, description, metadata, disable-model-invocation,
+      license, or compatibility for a skill, or one of name, description, mode,
+      model, permissions, steps, hidden, color, disabled, or request for an
+      agent; any other key is a warning that names the key and the file
+  - id: skill-body-stays-within-context-budget
+    when: a SKILL.md body is measured
+    then: it is at most 500 lines
+  - id: relative-links-resolve
+    when: a skill body contains a Markdown link whose target is relative
+    then: >
+      the target resolves from the skill directory, except that links inside
+      fenced code blocks are ignored
+  - id: supporting-files-stay-one-level-deep
+    when: a skill body links to a supporting file
+    then: >
+      the target sits at most one directory below the skill directory, with no
+      nested reference chain
+  - id: agent-mode-is-valid
+    when: an agent frontmatter carries a mode
+    then: the mode is primary, subagent, or all
+  - id: agent-permissions-are-valid
+    when: an agent frontmatter carries permission rules
+    then: >
+      every rule holds action, resource, and effect, and every effect is allow,
+      ask, or deny
+  - id: verification-scans-all-artifacts
+    when: the verification command runs from the repository root
+    then: >
+      it examines every skills/**/SKILL.md file and every agents/**/*.md file
+      and reports how many of each it examined
+  - id: verification-reports-findings-with-rule-ids
+    when: the verification command finds a departure
+    then: >
+      it prints the file path, the rule id, and the severity, so a finding can be
+      referred to and fixed without guessing
+  - id: verification-is-one-command
+    when: a maintainer verifies the repository's skills and agents
+    then: >
+      one command performs the whole scan and exits non-zero when it finds an
+      error
+  - id: warnings-do-not-fail-verification
+    when: the verification command finds warnings but no errors
+    then: it exits with code zero
+  - id: clean-verification-has-no-findings
+    when: every scanned artifact satisfies every requirement
+    then: the verification command exits with code zero and prints no findings
+  - id: verification-needs-no-install-or-network
+    when: the verification command runs from the repository root
+    then: it performs no package install step and no network access
+  - id: spec-conforms-to-schema
+    when: this spec is parsed and validated against the canonical SDD schema
+    then: it conforms with no schema errors
+acceptance:
+  - id: ac-clean-fixture-passes
+    given: a fixture tree holding one valid skill and one valid agent
+    when: the verification command runs against it
+    then: it exits with code zero, reports both artifacts as examined, and prints no findings
+  - id: ac-missing-description-fails
+    given: a fixture skill with a name and no description
+    when: the verification command runs against it
+    then: it exits non-zero and prints a finding with the file path, the rule id, and error severity
+  - id: ac-duplicate-skill-id-fails
+    given: a fixture tree with two skills whose directories share a final segment
+    when: the verification command runs against it
+    then: it exits non-zero and prints both paths as duplicate-id findings
+  - id: ac-unknown-key-warns
+    given: a fixture skill with an undocumented frontmatter key
+    when: the verification command runs against it
+    then: it prints a warning naming the key and still exits with code zero
+  - id: ac-broken-link-fails
+    given: a fixture skill whose body links to a missing relative file
+    when: the verification command runs against it
+    then: it exits non-zero and prints the link and the file
+  - id: ac-fenced-code-link-is-ignored
+    given: a fixture skill whose fenced code block holds a Markdown link to a missing path
+    when: the verification command runs against it
+    then: it prints no finding for that link and exits with code zero
+  - id: ac-invalid-agent-mode-fails
+    given: a fixture agent whose mode is outside primary, subagent, and all
+    when: the verification command runs against it
+    then: it exits non-zero and prints the file and the invalid value
+  - id: ac-current-repository-is-audited
+    given: the repository's current skills and agents
+    when: the verification command runs from the repository root
+    then: it reports the number of skills and agents examined and separates errors from warnings
