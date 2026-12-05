@@ -1,4 +1,7 @@
+`<!-- Human review conducted 2026-12-04 10:36:00. -->`
 # AGENTS.md
+
+Always be extremely concise. Sacrifice grammar for the sake of concision.
 
 > Global defaults; project `AGENTS.md` files add repository-specific rules.
 
@@ -26,6 +29,15 @@ Do not put markers only at file level. Use `# ...` in Bash/Python/config and
 generated.
 
 <!-- AI-generated documentation (not reviewed by a human) -->
+### Human review tag
+
+A human review tag is exactly
+`<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` at the top of the file,
+in repository-local time. If the tag is newer than the most recent agent edit,
+a human reviewed the file after that edit and cleared the markers: never
+restore removed AI markers. Edits made after the tag are unreviewed; mark only
+the blocks you create or change, never untouched content that predates the tag.
+
 ## Spec conformance
 
 When a project has specs (for example `spec/*.spec.json` and its schema), treat

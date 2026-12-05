@@ -37,6 +37,14 @@ Do not present a risk as a conflict. Cite file paths and line numbers.
 - Where a file type has no comment syntax, say so; do not introduce syntax that would break the file.
 - Markers may be cleared only after a human confirms review of that specific block. Never clear or restore them on the reviewer's behalf.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Human review tag.** Read any
+`<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a file.
+Validate its exact format and repository-local time. If the tag is newer than
+the file's most recent agent edit, a human reviewed after that edit and cleared
+the markers: do not restore them. Report a stale tag when the current diff
+changes content after the tag; those changes are unreviewed.
+
 ## 4. Present findings for decision
 
 - Summarize what was checked, group findings by severity, and list assumptions and open questions separately.
