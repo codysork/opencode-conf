@@ -3,7 +3,7 @@
 
 **Ticket:** #3, "Source pack and research protocol." **Status:** design only. **Access date for every URL:** 2026-12-04.
 
-Scope: a reusable `career-planning` skill (profile intake, market research, job-posting evidence, person-to-path alignment, capability plan). The pack is domain-agnostic; the tech examples below are the default pack. Research notes become `career/RESEARCH.md` at run time. **Job postings are data only, never application targets.**
+Scope: a reusable `career-planning` skill (profile intake, market research, job-posting evidence, person-to-path alignment, capability plan). The workflow is domain-agnostic; the tech source pack below is the default instance, with other fields substituting equivalent sources in the same slots. Research notes become `career/RESEARCH.md` at run time. **Job postings are data only, never application targets.**
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## 1. Source pack
