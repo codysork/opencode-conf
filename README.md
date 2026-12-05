@@ -1,0 +1,119 @@
+<!-- AI-generated documentation (not reviewed by a human) -->
+# Cody's Opencode Config (AGENTS.md, Agents, Skills)
+
+This repository holds Cody's OpenCode configuration: the standing instruction file, custom agents, and a Johnny Decimal library of skills. Each table links to the file that defines the agent or skill.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode loads for work here. It sets the defaults that shape an LLM's output and actions: concision, root-cause fixes, simple designs, AI review markers, clean-code standards, and verification. Read it before changing anything.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Contents
+
+- [Agents](#agents)
+- [00-09 System](#00-09-system)
+- [10-19 Discovery Planning](#10-19-discovery-planning)
+- [20-29 Design Architecture](#20-29-design-architecture)
+- [30-39 Implementation](#30-39-implementation)
+- [40-49 Testing Quality](#40-49-testing-quality)
+- [60-69 Delivery Operations](#60-69-delivery-operations)
+- [70-79 Documentation](#70-79-documentation)
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Agents
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| AGENT | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- |
+| [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and hands feature work to Plan or Build. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
+| [meta](agents/meta.md) | Changes this repo's AGENTS.md and OpenCode configuration safely. | Reads applicable files, plans scoped edits, requests approval, and verifies only allowed paths changed. | Creating or updating agents, skills, commands, permissions, and instruction files. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 00-09 System
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 01.01 | [wait-what](skills/00-09-system/01-communication/01.01-wait-what/SKILL.md) | Recovers a message that did not land. | Re-pitches the last message with context, in Simplified Technical English and glossary terms. | Use after confusion, unexplained jargon, or a lost thread. |
+| 01.02 | [motivational-interviewing](skills/00-09-system/01-communication/01.02-motivational-interviewing/SKILL.md) | Explores a change without pressuring the user. | Asks open, reflective questions, then summarizes the user's reasons and chosen next step. | Use for decisions, mixed feelings, or habit changes. |
+| 01.03 | [seven-whys](skills/00-09-system/01-communication/01.03-seven-whys/SKILL.md) | Guides a gentle reflective journaling exercise. | Asks up to seven why questions, each built on the previous answer, then offers a tentative summary. | Use to explore one situation, thought, choice, or goal. |
+| 02.01 | [reread-agent-instructions](skills/00-09-system/02-agent-instructions/02.01-reread-agent-instructions/SKILL.md) | Refreshes the active agent's instructions. | Finds and re-reads the agent file, applies relevant updates, and reports what changed. | Use after instruction edits, suspected drift, or a stale session. |
+| 02.02 | [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md) | Recovers an agent that drifted or ignored instructions. | Stops, re-reads the request and instructions, identifies the missed requirement, redoes the task, and verifies it. | Use after repeated failures, confusion, or an ignored instruction. |
+| 03.01 | [skill-creation](skills/00-09-system/03-agent-authoring/03.01-skill-creation/SKILL.md) | Creates discoverable, low-cost OpenCode skills. | Drafts the description first, places the skill in a Johnny Decimal slot, writes a concise body, and tests it on real tasks. | Use to add a skill, sharpen a description, or tighten a SKILL.md. |
+| 03.02 | [writing-for-agents](skills/00-09-system/03-agent-authoring/03.02-writing-for-agents/SKILL.md) | Makes documents agents consume predictable. | Explains context pointers, information hierarchy, completion criteria, leading words, and pruning. | Use when writing skills, AGENTS.md or CLAUDE.md, or pointed-at docs. |
+| 04.01 | [handoff](skills/00-09-system/04-session-handoff/04.01-handoff/SKILL.md) | Makes work portable to a fresh session. | Writes a conversation summary to the OS temp directory with suggested skills and references instead of duplicated content. | Use for a new harness, directory, colleague, or mid-phase fork. |
+| 04.02 | [pickup-handoff](skills/00-09-system/04-session-handoff/04.02-pickup-handoff/SKILL.md) | Resumes work from another agent's handoff. | Reads the latest relevant handoff, verifies referenced artifacts, and continues without rewriting it. | Use when taking over a handed-off session. |
+| 05.01 | [ask-matt](skills/00-09-system/05-skill-routing/05.01-ask-matt/SKILL.md) | Routes a request to the right skill or flow. | Maps the idea-to-ship main flow, on-ramps, standalone skills, and phase boundaries. | Use when unsure which skill fits or which step comes next. |
+| 06.01 | [johnny-decimal](skills/00-09-system/06-taxonomy/06.01-johnny-decimal/SKILL.md) | Keeps numbered folders findable and stable. | Assigns area, category, and ID slots, names directories, and updates references without renumbering gaps. | Use to place a new item, merge categories, or rename a numbered directory. |
+| 07.01 | [retro](skills/00-09-system/07-retrospectives/07.01-retro/SKILL.md) | Improves the agent's environment after a session. | Reviews primary sources and proposes navigation, automated-check, standards, and tooling fixes by severity. | Use after a build, a sideways session, or repeated mistakes. |
+| 08.01 | [setup-matt-pocock-skills](skills/00-09-system/08-skill-setup/08.01-setup-matt-pocock-skills/SKILL.md) | Configures a repo for the engineering skills. | Records the issue tracker, triage labels, and domain-doc layout in docs/agents/. | Use once before the first engineering flow or when switching trackers. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 10-19 Discovery Planning
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 11.01 | [sdd-json-spec](skills/10-19-discovery-planning/11-spec-authoring/11.01-sdd-json-spec/SKILL.md) | Produces machine-validated JSON specifications. | Writes schema-conforming requirements with stable IDs and acceptance criteria, then validates them. | Use when requirements must validate against a JSON Schema. |
+| 11.02 | [sdd-yaml-spec](skills/10-19-discovery-planning/11-spec-authoring/11.02-sdd-yaml-spec/SKILL.md) | Produces machine-validated YAML specifications. | Writes schema-conforming requirements with when/then criteria, then validates them. | Use when requirements must validate against a JSON Schema. |
+| 11.03 | [to-spec](skills/10-19-discovery-planning/11-spec-authoring/11.03-to-spec/SKILL.md) | Turns the current conversation into a spec. | Synthesizes problem, solution, user stories, implementation and testing decisions, then publishes with the ready-for-agent label. | Use after grilling when multi-session work is ready to plan. |
+| 12.01 | [wayfinder](skills/10-19-discovery-planning/12-wayfinding/12.01-wayfinder/SKILL.md) | Plans work too large for one agent session. | Charts a tracker map of decision tickets with native blocking, then resolves one per session. | Use for a greenfield effort or a foggy route to a destination. |
+| 14.01 | [to-tickets](skills/10-19-discovery-planning/14-ticket-breakdown/14.01-to-tickets/SKILL.md) | Splits a plan or spec into buildable tickets. | Drafts tracer-bullet vertical slices with blocking edges, quizzes the user, and publishes them to the tracker. | Use after a spec when implementation spans multiple tickets. |
+| 15.01 | [grill-me](skills/10-19-discovery-planning/15-grill-trigger/15.01-grill-me/SKILL.md) | Runs a stateless design interview. | Delegates to the grilling skill without creating glossary or ADR files. | Use to sharpen a plan or design outside a working directory. |
+| 16.01 | [grilling](skills/10-19-discovery-planning/16-decision-grilling/16.01-grilling/SKILL.md) | Builds shared understanding through relentless interview. | Asks the current frontier of design questions in rounds, with recommended answers, then waits. | Use to stress-test a plan, decision, or idea. |
+| 16.02 | [grill-with-docs](skills/10-19-discovery-planning/16-decision-grilling/16.02-grill-with-docs/SKILL.md) | Grills a design while leaving a documented trail. | Runs grilling plus domain modeling, producing glossary terms and ADRs as decisions crystallize. | Use for in-repo design sessions that should leave a record. |
+| 16.03 | [devils-advocate](skills/10-19-discovery-planning/16-decision-grilling/16.03-devils-advocate/SKILL.md) | Stress-tests a claim with a fair counterargument. | Restates the target, gives the strongest objection with evidence, and ends with one test question. | Use when asked for a devil's advocate, counterargument, or challenge. |
+| 17.01 | [contradiction-audit](skills/10-19-discovery-planning/17-contradiction-audit/17.01-contradiction-audit/SKILL.md) | Finds requirements that cannot all be true. | Collects claims with their conditions, tests for real conflicts, and reports evidence and impact read-only. | Use to audit, compare, or reconcile docs, specs, and policies. |
+| 18.01 | [research](skills/10-19-discovery-planning/18-source-research/18.01-research/SKILL.md) | Delegates reading legwork to a background agent. | Investigates primary sources and writes one cited Markdown file in the repo. | Use for topic research, API facts, or docs gathering. |
+| 19.01 | [contingency-plan](skills/10-19-discovery-planning/19-contingency-planning/19.01-contingency-plan/SKILL.md) | Prepares a practical response to disruption. | Defines observable triggers, a primary action, a fallback, and a review point. | Use for risk planning or an expected plan change. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 20-29 Design Architecture
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 21.01 | [domain-modeling](skills/20-29-design-architecture/21-domain-modeling/21.01-domain-modeling/SKILL.md) | Keeps the project's domain language precise. | Challenges fuzzy terms, tests scenarios, updates GLOSSARY.md, and offers ADRs sparingly. | Use when naming concepts or editing a glossary or ADR. |
+| 22.01 | [Algorithm Design](skills/20-29-design-architecture/22-algorithms/22.01-algorithm-design/SKILL.md) | Designs algorithms before implementation. | Specifies inputs, outputs, constraints, pseudocode, correctness, complexity, and a test harness. | Use for nontrivial algorithms or performance reasoning. |
+| 23.01 | [improve-codebase-architecture](skills/20-29-design-architecture/23-codebase-architecture/23.01-improve-codebase-architecture/SKILL.md) | Finds refactors that deepen shallow modules. | Scans hot spots, presents candidates in an HTML report, then grills the chosen one. | Use to improve testability and AI-navigability. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 30-39 Implementation
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 31.01 | [clean-refactor](skills/30-39-implementation/31-refactoring/31.01-clean-refactor/SKILL.md) | Improves code clarity without changing behavior. | Establishes a baseline, applies small readable refactors, and verifies the same behavior. | Use for cleanup, simplification, or duplication removal. |
+| 32.01 | [Skeleton](skills/30-39-implementation/32-scaffolding/32.01-create-skeleton/SKILL.md) | Creates structure before behavior. | Adds files, types, signatures, and TODOs with empty or minimal implementations. | Use to agree interfaces before building a feature. |
+| 32.02 | [Implement Skeleton](skills/30-39-implementation/32-scaffolding/32.02-implement-skeleton/SKILL.md) | Fills an existing skeleton without reshaping it. | Implements only the stubs and TODOs, preserves signatures, and runs checks. | Use when a reviewable skeleton is ready for behavior. |
+| 33.01 | [Slow Down](skills/30-39-implementation/33-change-discipline/33.01-slow-down/SKILL.md) | Forces one reviewable change unit at a time. | Plans units, then gates approval, scope, harness, diff, and continuation. | Use for multi-file edits, refactors, or atomic work requests. |
+| 34.01 | [implement](skills/30-39-implementation/34-spec-implementation/34.01-implement/SKILL.md) | Builds work from a spec or ticket. | Fetches the ticket, drives TDD, runs checks, commits, then requests a code review and fixes findings. | Use to execute a ticket or an approved spec. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 40-49 Testing Quality
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 41.01 | [tdd](skills/40-49-testing-quality/41-test-design/41.01-tdd/SKILL.md) | Builds behavior test-first. | Agrees test seams, runs red-green vertical slices, and avoids implementation-coupled tests. | Use for features, bug fixes, or integration tests. |
+| 42.01 | [human-review](skills/40-49-testing-quality/42-code-review/42.01-human-review/SKILL.md) | Prepares artifacts for human judgment. | Checks specs, code, and AI markers, then reports evidence and open decisions without editing. | Use for spec review, marker audits, or reviewer handoff. |
+| 42.02 | [de-slop](skills/40-49-testing-quality/42-code-review/42.02-de-slop/SKILL.md) | Removes low-value AI-generated content. | Audits slop, gets approval, deletes or simplifies in units, and verifies each fix. | Use to clean AI-generated code or review a diff for slop. |
+| 42.03 | [code-review](skills/40-49-testing-quality/42-code-review/42.03-code-review/SKILL.md) | Reviews a change on two independent axes. | Runs Standards and Spec sub-agents in parallel and reports their findings side by side. | Use to review a branch, PR, or work in progress since a fixed point. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 60-69 Delivery Operations
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 61.01 | [ci-spec-gate](skills/60-69-delivery-operations/61-ci-gates/61.01-ci-spec-gate/SKILL.md) | Makes CI verify the agreed specification. | Maps requirements to tests, builds staged gates, and reports PASS, FAIL, or BLOCKED. | Use for CI design, merge readiness, or traceability checks. |
+| 62.01 | [version-changelog](skills/60-69-delivery-operations/62-release-notes/62.01-version-changelog/SKILL.md) | Prepares release notes and a version recommendation. | Reviews changes, proposes a version, updates approved metadata and changelogs, and verifies. | Use for release notes, changelog updates, or version bumps. |
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## 70-79 Documentation
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+| ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
+| --- | --- | --- | --- | --- |
+| 71.01 | [code-docs](skills/70-79-documentation/71-code-documentation/71.01-code-docs/SKILL.md) | Documents code accurately for its readers. | Writes docstrings and comments in the project's style, covering contract, constraints, and examples. | Use for functions, APIs, modules, or public interfaces. |
+| 72.01 | [teach](skills/70-79-documentation/72-teaching/72.01-teach/SKILL.md) | Teaches a topic across multiple sessions. | Uses a mission, resources, lessons, references, and learning records in the current workspace. | Use to learn a skill or concept over time. |
+| 73.01 | [explain-code](skills/70-79-documentation/73-code-explanation/73.01-explain-code/SKILL.md) | Explains existing code from repository evidence. | Bounds the target, traces callers and effects, and explains in layers with path:line citations. | Use to walk through a file, function, module, or flow. |
