@@ -1,4 +1,4 @@
-`<!-- Human review conducted 2026-12-04 10:36:00. -->`
+<!-- Human review conducted 2026-12-04 10:36:00. -->
 # AGENTS.md
 
 Always be extremely concise. Sacrifice grammar for the sake of concision.
