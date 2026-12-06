@@ -54,6 +54,9 @@ permissions:
   - action: shell
     resource: "git merge *"
     effect: ask
+  - action: shell
+    resource: "git checkout *"
+    effect: ask
   - action: webfetch
     resource: "*"
     effect: ask
