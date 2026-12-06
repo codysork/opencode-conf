@@ -394,6 +394,15 @@ _Avoid_: dictionary, vocabulary list
 The repo-root artifact that lists a multi-context repo's **Glossaries** and their relationships.
 _Avoid_: glossary index
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Single-context**:
+A repository layout with one **Glossary** at the root and no **Glossary map**.
+_Avoid_: simple repo
+
+**Multi-context**:
+A repository layout with a **Glossary map** at the root and one **Glossary** per **Context**.
+_Avoid_: monorepo, multi-repo
+
 **ADR**:
 A record of a hard-to-reverse decision that needs context.
 _Avoid_: decision log, design doc
