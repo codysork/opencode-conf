@@ -17,7 +17,10 @@ Treat the current directory as a teaching workspace. Workspace paths (`./lessons
 - `RESOURCES.md`: A list of resources which can be explored to ground your teaching in contextual knowledge, or to acquire knowledge and wisdom. Use the format in [RESOURCE-FORMAT.md](./RESOURCE-FORMAT.md).
 - `./learning-records/*.md`: A directory of learning records, which capture what the user has learned. These are loosely equivalent to architectural decision records in software development - they capture non-obvious lessons and key insights that may need to be revised later, or drive future sessions. These should be used to calculate the zone of proximal development. They are titled `0001-<dash-case-name>.md`, where the number increments each time. Use the format in [LEARNING-RECORD-FORMAT.md](./LEARNING-RECORD-FORMAT.md).
 - `./lesson-plans/*.md`: Short plans written before each lesson. Use the format in [LESSON-PLAN-FORMAT.md](./LESSON-PLAN-FORMAT.md).
-- `./lessons/*.html`: A directory of lessons. A **lesson** is a single, self-contained HTML output that teaches one tightly-scoped thing tied to the mission. This is the primary unit of teaching in this workspace.
+- `./lessons/*.html`: A directory of lessons. A **lesson** is a single HTML file that teaches one tightly-scoped thing tied to the mission. It has no build step; shared styles and scripts live in `./assets/`. This is the primary unit of teaching in this workspace.
+- `./lessons/index.html`: A table of contents for all lessons, grouped by topic. Create it with the first lesson; keep it current when you add one.
+<!-- AI-generated documentation (not reviewed by a human) -->
+- `./lessons/bibliography.html`: A course-wide bibliography listing each unique source once, with every lesson citation that uses it. Create it with the first lesson; update it whenever a lesson is added or its sources change.
 - `./assets/*`: Reusable **components** shared across lessons. See [Assets](#assets).
 - `NOTES.md`: A scratchpad for you to jot down user preferences, or working notes.
 
@@ -48,7 +51,10 @@ Fluency can give the user an illusory sense of mastery, but storage strength is 
 
 ## Lessons
 
-A lesson is the main thing you produce: the unit in which knowledge and skills reach the user. Plan each one first using [LESSON-PLAN-FORMAT.md](./LESSON-PLAN-FORMAT.md). Save the lesson as `./lessons/<LETTER><NN>-<dash-case-name>.html`: `A` for agents and skills, `B` for agentic workflows, with the next free two-digit number in that series.
+A lesson is the main thing you produce: the unit in which knowledge and skills reach the user. Plan each one first using [LESSON-PLAN-FORMAT.md](./LESSON-PLAN-FORMAT.md). Save the lesson as `./lessons/<LETTER><NN>-<dash-case-name>.html`: the letter names the topic (`A` = agents and skills, `B` = agentic workflows), and the number is the next free two-digit lesson number within that topic.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+Author the HTML with [LESSON-HTML-FORMAT.md](./LESSON-HTML-FORMAT.md). After saving, update `./lessons/index.html` and `./lessons/bibliography.html`. Add each new source in first-citation order; when a source is already listed, add this lesson's citation to its existing entry.
 
 A lesson should be **beautiful**, with clean, readable typography and layout, since the user will return to these later to review. Think Tufte.
 

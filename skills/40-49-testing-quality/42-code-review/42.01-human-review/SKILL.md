@@ -32,10 +32,18 @@ Do not present a risk as a conflict. Cite file paths and line numbers.
 ## 3. Review AI-generated work and markers
 
 - Apply the marker rules actually in force for each file, as written in its governing `AGENTS.md`; nested rules may differ.
-- Check that AI-generated functions, code blocks, and documentation blocks carry the exact required marker immediately above them, using the correct comment syntax for the file type (for example `#` in shell, `<!-- ... -->` in Markdown).
-- Flag missing, misplaced, duplicated, or stale markers, and any marker removed before a human reviewed the block.
+- Check that AI-generated functions, code blocks, and documentation blocks added or changed in the current diff carry the exact required marker immediately above them, using the correct comment syntax for the file type (for example `#` in shell, `<!-- ... -->` in Markdown).
+- Flag misplaced, duplicated, or stale markers. Flag a missing marker only on a block added or changed in the current diff; treat pre-existing absences as human-cleared.
 - Where a file type has no comment syntax, say so; do not introduce syntax that would break the file.
-- Markers may be cleared only after a human confirms review of that specific block. Never clear them on the reviewer's behalf.
+- Markers may be cleared only after a human confirms review of that specific block. Never clear or restore them on the reviewer's behalf.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Human review tag.** Read any
+`<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a file.
+Validate its exact format and repository-local time. If the tag is newer than
+the file's most recent agent edit, a human reviewed after that edit and cleared
+the markers: do not restore them. Report a stale tag when the current diff
+changes content after the tag; those changes are unreviewed.
 
 ## 4. Present findings for decision
 

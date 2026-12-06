@@ -21,6 +21,16 @@
 - [Anthropic — Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)
   Research background on why skills work. Use for: conceptual grounding.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Trackers and workflow
+
+- [The /setup-matt-pocock-skills Skill](https://www.aihero.dev/skills-setup-matt-pocock-skills)
+  Primary source for the three setup decisions, four tracker options, files written, and the "it's working if" checklist. Use for: starting a tracker in a repo.
+- [setup-matt-pocock-skills — local issue tracker template](https://raw.githubusercontent.com/mattpocock/skills/main/skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md)
+  Exact local-markdown conventions: `.scratch/<feature>/`, `spec.md`, one file per ticket, `Status:`, `Blocked by:`, wayfinding operations. Use for: local tracker layout.
+- [to-tickets](https://www.aihero.dev/skills-to-tickets)
+  Tracer-bullet tickets, blocking edges, local-markdown publishing. Use for: turning a plan into tickets.
+
 ## Wisdom (Communities)
 
 - [OpenCode on GitHub](https://github.com/anomalyco/opencode)
