@@ -5,7 +5,6 @@ argument-hint: "What should the chatbot do?"
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # To Chatbot
 
 Make a **handoff** that a **chatbot** can continue from. The chatbot cannot see this repo, the filesystem, or any tool. The handoff must carry what it needs.
