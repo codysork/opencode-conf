@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 Make a **handoff** that a **chatbot** can continue from. The chatbot cannot see this repo, the filesystem, or any tool. The handoff must carry what it needs.
 
-Use the canonical terms in the repo-root `GLOSSARY.md`. Do not edit that file; flag missing terms instead.
+Use the canonical terms in the skills library root `GLOSSARY.md` (`~/.opencode/GLOSSARY.md`) and the working repo's `GLOSSARY.md`. Do not edit either; flag missing terms instead.
 
 ## Process
 
@@ -23,7 +23,7 @@ Ask, in rounds:
 - What behavior rules should it follow beyond the selected `AGENTS.md` text?
 - What must travel, and what must stay out?
 - Can the destination accept a file upload? What is its context budget?
-- What reply contract should it follow?
+- What reply contract should it follow? Choose the clauses with [REPLY_CONTRACT.md](REPLY_CONTRACT.md).
 
 Then show one approval gate: the proposed outline, loaded skills, selected `AGENTS.md` headings, artifacts, and estimated size. Done when no send decision is open and the user approves.
 
@@ -39,7 +39,7 @@ Keep whole headings or sections that bear on the agreed task. Copy them verbatim
 
 ### 4. Summarize the context window
 
-Write a tight summary: goal; decisions and rejected options; current state; open questions; constraints; next action. Use `GLOSSARY.md` terms. Redact secrets and personally identifiable information. Write a summary, not a transcript. Done when a fresh chatbot can continue without asking what happened.
+Write a tight summary: goal; decisions and rejected options; current state; open questions; constraints; next action. Use the working repo's `GLOSSARY.md` terms. Redact secrets and personally identifiable information. Write a summary, not a transcript. Done when a fresh chatbot can continue without asking what happened.
 
 ### 5. Compose the handoff
 
@@ -52,9 +52,9 @@ Use this order:
 3. Loaded skills: index followed by verbatim bodies
 4. Artifacts: inline small decision-critical artifacts; list large ones under "Attach these"; add a compact repo snapshot
 5. Session summary
-6. Reply contract
+6. Reply contract: choose the clauses with [REPLY_CONTRACT.md](REPLY_CONTRACT.md).
 
-For each loaded skill, include `SKILL.md`. Include a supporting file inline when it is small and the task needs it; otherwise add it to "Attach these". Do not include `GLOSSARY.md`; add it to "Attach these" when the destination needs the full vocabulary.
+For each loaded skill, include `SKILL.md`. Include a supporting file inline when it is small and the task needs it; otherwise add it to "Attach these". Do not include the working repo's `GLOSSARY.md`; add it to "Attach these" when the destination needs the full vocabulary.
 
 When the working directory is a git repo, make the snapshot from the branch, `git status --short`, the top-level tree, and `git diff --stat`.
 
@@ -84,5 +84,11 @@ Check:
 - No secret or personally identifiable information remains.
 - The AI review marker and environment line are present.
 - The file and printed output agree.
+
+Check the Reply contract:
+
+- It states what the chatbot must write back and in what order.
+- Every clause controls the reply, not the subject.
+- No clause repeats or contradicts the Instructions.
 
 Done when every check passes.

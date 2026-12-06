@@ -1,9 +1,7 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Skills Library
 
 The shared language for this OpenCode configuration: the agents, skills, and workflows used to make software.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Platform
 
 **OpenCode**:
@@ -36,7 +34,6 @@ _Avoid_: developer, coder
 The **Agent** responsible for OpenCode configuration.
 _Avoid_: config agent, admin
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Skills
 
 **Skill**:
@@ -153,6 +150,23 @@ _Avoid_: external agent, bot
 **Send-grill**:
 The **Grilling** round about a **Handoff**'s destination and instructions, not about its subject.
 _Avoid_: pre-flight, questionnaire
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Reply contract**:
+The instructions that tell a **Chatbot** what to write back and in what order.
+_Avoid_: output format, response template
+
+**Clause**:
+One instruction in a **Reply contract**.
+_Avoid_: item, bullet
+
+**Instructions**:
+The part of a **Handoff** that carries the **Send-grill** answers and the task-relevant `AGENTS.md` text.
+_Avoid_: prompt, system prompt
+
+**Subject**:
+The matter a **Handoff** or **Chatbot** works on, as distinct from the reply it writes.
+_Avoid_: topic, task
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## Grilling
