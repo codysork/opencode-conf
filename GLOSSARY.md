@@ -3,6 +3,17 @@
 
 The shared language for this OpenCode configuration: the agents, skills, and workflows used to make software.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Platform
+
+**OpenCode**:
+The agent platform this configuration runs on.
+_Avoid_: IDE, editor
+
+**Model**:
+A language model that an **Agent** runs on.
+_Avoid_: agent, bot
+
 ## Agents
 
 **Agent**:
@@ -25,15 +36,20 @@ _Avoid_: developer, coder
 The **Agent** responsible for OpenCode configuration.
 _Avoid_: config agent, admin
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Skills
 
 **Skill**:
-A reusable instruction set that an **Agent** loads on demand.
+A reusable instruction set that an **Agent** loads on demand; not a workplace skill.
 _Avoid_: command, prompt, tool
 
 **SKILL.md**:
 The file that holds a **Skill**'s instructions.
 _Avoid_: skill file, prompt file
+
+**Skill tool**:
+The OpenCode tool that loads a **Skill**'s instructions into the **Context window**.
+_Avoid_: skill command
 
 **Skill ID**:
 The path-derived identifier `NN.NN-name` that OpenCode advertises for a **Skill**.
@@ -55,6 +71,14 @@ _Avoid_: manual skill, explicit skill
 A **Skill** that the user or the model can start.
 _Avoid_: automatic skill, auto skill
 
+**Standalone skill**:
+A **Skill** outside the **Main flow** and its **On-ramps**.
+_Avoid_: utility skill, misc skill
+
+**Router skill**:
+A user-invoked **Skill** that names other **Skills** and when to reach for each.
+_Avoid_: index skill, menu skill
+
 **Flow**:
 A path through **Skills** for one kind of work.
 _Avoid_: pipeline, workflow
@@ -67,27 +91,56 @@ _Avoid_: default flow, happy path
 A starting situation that generates work and merges onto the **Main flow**.
 _Avoid_: entry point, intake
 
-**Phase boundary**:
-The boundary between two chunks of work in a **Session**.
-_Avoid_: checkpoint, milestone
-
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Sessions and handoffs
 
 **Session**:
 One OpenCode conversation with its own **Context window**.
 _Avoid_: chat, thread
 
+**Phase**:
+A chunk of work inside a **Session**.
+_Avoid_: stage, step
+
+**Phase boundary**:
+The boundary between two **Phases** in a **Session**.
+_Avoid_: checkpoint, milestone
+
 **Context window**:
 The material a model can use in its current **Session**.
 _Avoid_: memory, chat history
 
+**Smart zone**:
+The part of the **Context window** where the model still reasons sharply.
+_Avoid_: green zone
+
+**Context budget**:
+The amount of material a destination can accept.
+_Avoid_: token limit, window
+
 **Subagent**:
-A child **Session** with a fresh **Context window**.
-_Avoid_: helper agent, worker
+A child **Session** with a fresh **Context window**, often run in the background while the parent continues.
+_Avoid_: helper agent, worker, background agent
+
+**Harness**:
+The agent runtime a **Session** runs in: tool, model, and working directory.
+_Avoid_: runtime, setup
+
+**Test harness**:
+A repeatable command that exercises a project's behavior and reports pass or fail.
+_Avoid_: test runner, check script
+
+**Agent environment**:
+The instructions, checks, and tooling that shape an **Agent**'s behavior across **Sessions**.
+_Avoid_: setup, config
 
 **Handoff**:
 A portable account of a **Session** that another **Agent** or **Chatbot** can continue from.
 _Avoid_: pack, export, context dump
+
+**Send**:
+The destination and instructions for a **Handoff** or questionnaire.
+_Avoid_: message, delivery
 
 **Summary**:
 A condensed account of the current **Context window**.
@@ -101,6 +154,7 @@ _Avoid_: external agent, bot
 The **Grilling** round about a **Handoff**'s destination and instructions, not about its subject.
 _Avoid_: pre-flight, questionnaire
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Grilling
 
 **Grilling**:
@@ -108,12 +162,47 @@ A relentless interview that resolves a **Design tree** in rounds.
 _Avoid_: interview, Q&A
 
 **Frontier**:
-The decisions whose prerequisites are settled.
-_Avoid_: queue, backlog
+The work items or decisions whose prerequisites are settled and that can be acted on now.
+_Avoid_: queue, backlog, next up
 
 **Design tree**:
 The branching structure of decisions in a **Grilling**.
 _Avoid_: decision map
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Wayfinding
+
+**Wayfinding**:
+The **Flow** that charts a **Map** of **Decision tickets** for work too large for one **Session**.
+_Avoid_: exploration
+
+**Map**:
+The single **Issue** that indexes a **Wayfinding** effort's decisions and **Fog of war**.
+_Avoid_: board, plan
+
+**Destination**:
+The outcome a **Map** is finding its way to.
+_Avoid_: goal, target
+
+**Decision ticket**:
+A **Ticket** that resolves a question rather than delivering a build slice; its `wayfinder:<type>` label names research, prototype, grilling, or task.
+_Avoid_: question ticket
+
+**Child ticket**:
+A **Ticket** linked to a parent **Map** or **Issue**.
+_Avoid_: subtask
+
+**HITL**:
+Human in the loop: a **Ticket** or **Phase** worked with a human who speaks for themselves.
+_Avoid_: interactive
+
+**AFK**:
+Away from keyboard: a **Ticket** or **Phase** an **Agent** can resolve without the user.
+_Avoid_: autonomous
+
+**Fog of war**:
+In-scope decisions that are not yet sharp enough to become **Decision tickets**.
+_Avoid_: backlog, someday
 
 ## Taxonomy
 
@@ -133,40 +222,141 @@ _Avoid_: folder, group
 One thing in a **Category**, written `NN.NN-name`.
 _Avoid_: item number, slot
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Discovery and delivery
+
+**Issue**:
+An item in the **Issue tracker** that may be raw, triaged, or turned into **Tickets**.
+_Avoid_: task, bug
 
 **Spec**:
 The agreed contract for a change.
 _Avoid_: requirements doc, design doc
 
 **Ticket**:
-A **Tracer bullet** slice of work that can finish on its own.
-_Avoid_: task, issue
+A unit of work tracked in the **Issue tracker**, either a **Build ticket** or a **Decision ticket**.
+_Avoid_: task, work item
+
+**Build ticket**:
+A **Ticket** that delivers a **Tracer bullet** slice.
+_Avoid_: implementation ticket
 
 **Tracer bullet**:
 A narrow end-to-end slice that proves the path through every layer.
 _Avoid_: proof of concept, spike
 
+**Vertical slice**:
+A narrow end-to-end path through every layer; a **Tracer bullet** is one.
+_Avoid_: horizontal slice
+
 **Blocking edge**:
 A dependency that gates a **Ticket**.
 _Avoid_: blocker, dependency
 
+**Agent-ready**:
+A **Ticket** or **Issue** with enough context and acceptance criteria for an **Agent** to start without more decisions; the tracker label is `ready-for-agent`.
+_Avoid_: ready, groomed
+
 **Triage**:
-The state machine that turns incoming issues into agent-ready work.
+The state machine that turns incoming **Issues** into **Agent-ready** work.
 _Avoid_: sorting, backlog grooming
 
 **Issue tracker**:
-The system that holds incoming issues, **Spec** records, and **Ticket** records.
+The system that holds incoming **Issues**, **Spec** records, and **Ticket** records.
 _Avoid_: backlog, task list
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Research
+
+**Research note**:
+A cited Markdown file that records the findings of a research task.
+_Avoid_: research doc, report
+
+**Research branch**:
+A throwaway Git branch that holds a **Research note**, pushed but never merged.
+_Avoid_: research worktree, scratch branch
+
+**Research protocol**:
+The rules for **Source tier**, **Recency threshold**, **Citation**, and **Unresolved conflict**.
+_Avoid_: research guide
+
+**Source pack**:
+A named set of sources organized by **Source slot** and **Source tier** for one research domain.
+_Avoid_: source list, bibliography
+
+**Source slot**:
+A domain-agnostic role that a source fills, such as occupational taxonomy or labor statistics.
+_Avoid_: bucket, category
+
+**Source tier**:
+The trust level of a source: T1 primary, T2 reputable secondary, or T3 anecdotal; T1* is employer-owned evidence for that employer only.
+_Avoid_: rank, grade
+
+**Primary source**:
+The original material that owns a fact, such as an official document, source code, or a live **Session**.
+_Avoid_: source, reference
+
+**Secondary source**:
+A lossy write-up or summary of a **Primary source**.
+_Avoid_: source, reference
+
+**Anecdotal source**:
+An individual account or undisclosed-method claim, used for leads and vocabulary only.
+_Avoid_: evidence
+
+**Citation**:
+A reference that names a source's owner, title, release date, URL, access date, and **Source tier**.
+_Avoid_: link, footnote
+
+**Recency threshold**:
+The maximum age allowed for a data type before a source is refreshed or labeled stale.
+_Avoid_: freshness rule
+
+**Reference period**:
+The time a dataset describes, distinct from its release date.
+_Avoid_: data period
+
+**Explicit evidence**:
+A claim stated directly in a source.
+_Avoid_: direct evidence
+
+**Inferred evidence**:
+A claim derived by analysis from **Explicit evidence**, labeled with its basis.
+_Avoid_: assumption, guess
+
+**Unresolved conflict**:
+Two evidence claims that differ in value or scope and must be reported separately, never averaged.
+_Avoid_: discrepancy, contradiction
+
+**Scope check**:
+The first test for an **Unresolved conflict**: whether two claims address the same question, population, geography, and time window.
+_Avoid_: comparison
+
+**Tier precedence**:
+The rule that T1 beats T2 beats T3 on the same scoped claim.
+_Avoid_: source ranking
+
+**Playbook**:
+A **Research note** that records a resolved method for a future **Skill**.
+_Avoid_: guide, manual
+
+**Evidence brief**:
+A **Research note** that summarizes evidence for a design decision.
+_Avoid_: report, summary
+
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Writing for agents
 
 **AGENTS.md**:
 The standing instructions that an **Agent** reads before work.
-_Avoid_: rules file, config
+_Avoid_: rules file, config, steering file
 
 **Context pointer**:
 A reference plus the condition that makes an **Agent** reach it.
+_Avoid_: link, reference
+
+**Navigation pointer**:
+A **Context pointer** that helps an **Agent** find a file.
 _Avoid_: link, reference
 
 **Progressive disclosure**:
@@ -185,19 +375,35 @@ _Avoid_: overhead, token cost
 The cost on a human of knowing which document to reach for.
 _Avoid_: overhead, friction
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Domain docs
 
+**Context**:
+A bounded area of the project with its own **Glossary** and, when needed, **ADR**s.
+_Avoid_: domain, module
+
 **Domain model**:
-The project's precise language and the relationships between its concepts.
+A **Context**'s precise language and the relationships between its concepts.
 _Avoid_: ontology, data model
 
 **Glossary**:
-The repo-root artifact that records the **Domain model**'s terms.
+A **Context**'s vocabulary artifact, at `GLOSSARY.md`.
 _Avoid_: dictionary, vocabulary list
+
+**Glossary map**:
+The repo-root artifact that lists a multi-context repo's **Glossaries** and their relationships.
+_Avoid_: glossary index
 
 **ADR**:
 A record of a hard-to-reverse decision that needs context.
 _Avoid_: decision log, design doc
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Generated content
+
+**Slop**:
+Low-value generated content that adds cost without earning its place.
+_Avoid_: cruft, bloat
 
 **Review marker**:
 The AI-generated annotation above generated content.
@@ -206,3 +412,7 @@ _Avoid_: watermark, stamp
 **Human review tag**:
 The timestamp at the top of a file that clears AI review markers.
 _Avoid_: sign-off, approval stamp
+
+**Deletion marker**:
+The AI-generated annotation left where generated content is deleted.
+_Avoid_: tombstone
