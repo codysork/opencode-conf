@@ -68,6 +68,7 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 | 21.01 | [domain-modeling](skills/20-29-design-architecture/21-domain-modeling/21.01-domain-modeling/SKILL.md) | Keeps the project's domain language precise. | Challenges fuzzy terms, tests scenarios, updates GLOSSARY.md, and offers ADRs sparingly. | Use when naming concepts or editing a glossary or ADR. |
 | 22.01 | [algorithm-design](skills/20-29-design-architecture/22-algorithms/22.01-algorithm-design/SKILL.md) | Designs algorithms before implementation. | Specifies inputs, outputs, constraints, pseudocode, correctness, complexity, and a test harness. | Use for nontrivial algorithms or performance reasoning. |
 | 23.01 | [improve-codebase-architecture](skills/20-29-design-architecture/23-codebase-architecture/23.01-improve-codebase-architecture/SKILL.md) | Finds refactors that deepen shallow modules. | Scans hot spots, presents candidates in an HTML report, then grills the chosen one. | Use to improve testability and AI-navigability. |
+| 24.01 | [prototype](skills/20-29-design-architecture/24-prototyping/24.01-prototype/SKILL.md) | Answers a design question with throwaway code. | Picks the logic or UI branch, builds a runnable throwaway artifact, surfaces state, and captures the answer. | Use to sanity-check a state model or logic, or explore a UI design. |
 
 ## 30-39 Implementation
 
