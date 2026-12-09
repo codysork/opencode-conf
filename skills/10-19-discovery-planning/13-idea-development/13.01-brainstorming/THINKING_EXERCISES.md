@@ -10,7 +10,70 @@ Capture the user's responses, resulting insights, and any decisions in the brain
 
 Do not treat the number of ideas generated as evidence of quality. During divergent exploration, prioritize variety and meaningful differences. Examine feasibility and suitability separately, when appropriate.
 
-## Reframe the need
+### Sensitivity Analysis
+Identify the assumptions or variables that have the greatest influence on an outcome. Change them individually and examine how the results differ.
+
+## Convergent Thinking Exercises
+
+### Define Decision Criteria
+
+Establish the criteria a successful solution must satisfy. Separate essential requirements from desirable qualities.
+
+### Screen for Dealbreakers
+
+Identify options that fail essential requirements. Eliminate them before spending time comparing their other merits.
+
+### Weighted Decision Matrix
+
+List the options and evaluation criteria. Assign importance weights to the criteria, score each option, and compare the weighted totals.
+
+### Compare Trade-Offs
+
+Examine what each option gains and sacrifices. Identify which trade-offs matter most and which are acceptable.
+
+### Devil's Advocate
+Construct the strongest reasonable argument against a promising idea. Look for weaknesses, overlooked risks, and unsupported assumptions.
+
+### Premortem Analysis
+
+Imagine that the chosen solution has failed. Work backward to identify plausible causes of failure and ways to prevent them.
+
+### Test the Critical Assumption
+
+Identify the assumption on which an idea depends most heavily. Design a small experiment or investigation to test it before committing further resources.
+
+### Make a Provisional Decision
+
+Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
+
+## Analytical and Investigative Exercises
+
+### First-Principles Decomposition
+
+Break a problem down into its most fundamental components. Identify what must be true, what is merely assumed, and what can be rebuilt from scratch.
+
+### Constraint-Based Exploration
+
+List the constraints surrounding a problem. Explore how different solutions might work within them, which constraints could be relaxed, and what happens when constraints change.
+
+### Evidence-Driven Exploration
+
+Investigate a question by gathering relevant evidence. Distinguish facts, interpretations, assumptions, and unknowns. Use findings to generate or revise ideas.
+
+### Sensitivity Analysis
+
+Identify the assumptions or variables that have the greatest influence on an outcome. Change them individually and examine how the results differ.
+
+### Premortem Analysis
+Imagine that the chosen solution has failed. Work backward to identify plausible causes of failure and ways to prevent them.
+
+### Test the Critical Assumption
+Identify the assumption on which an idea depends most heavily. Design a small experiment or investigation to test it before committing further resources.
+
+### Make a Provisional Decision
+Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
+
+### Reframe the need
 
 - **Purpose:** Separate the underlying need from an assumed solution.
 - **Instructions:** Describe the situation as (1) the need, (2) the desired experience or outcome, and (3) the current workaround. Ask which framing best fits and what it leaves out. Try alternative framings, including one focused on a different underlying need.
@@ -18,7 +81,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** A clearer problem or desired-experience statement, potentially with competing interpretations.
 - **Limitations:** Reframing can obscure urgency or context. Keep the user's original wording and verify every new framing with them.
 
-## Map what exists
+### Map what exists
 
 - **Purpose:** Find opportunities in current tools, practices, and workarounds before proposing new construction.
 - **Instructions:** Identify what is already used, what works, where it fails, and whether it can be adapted, combined, or removed. Include doing nothing as an option.
@@ -26,7 +89,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** A short map of current approaches and gaps.
 - **Limitations:** The user's experience may not cover all available solutions. Research material claims that affect the choice.
 
-## Reverse an assumption
+### Reverse an assumption
 
 - **Purpose:** Reveal options hidden by a default belief or constraint.
 - **Instructions:** State one assumption. Temporarily reverse or remove it, then ask what approaches become possible and what new costs follow. Try reversing a different assumption if the first produces few useful possibilities. Treat each reversal as a thought experiment, not a fact.
@@ -34,7 +97,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** New possibilities and assumptions worth testing.
 - **Limitations:** A reversed premise may be unrealistic. Restore real constraints before comparing designs.
 
-## Borrow an analogy
+### Borrow an analogy
 
 - **Purpose:** Generate approaches from another domain or system.
 - **Instructions:** Choose a system that handles a similar underlying need. Identify its mechanism, adapt that mechanism to this idea, and name where the analogy breaks. Prefer analogies based on functional similarities rather than superficial resemblance.
@@ -42,7 +105,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** One or more transferred mechanisms with their limits.
 - **Limitations:** Surface similarities can hide important differences. An analogy suggests options; it does not prove feasibility.
 
-## Shift perspective
+### Shift perspective
 
 - **Purpose:** Generate alternatives by changing whose perspective, role, or priorities shape the problem.
 - **Instructions:** Select several relevant or contrasting perspectives. These might include different users, stakeholders, occupations, levels of expertise, or hypothetical roles. Ask how each would understand the problem, what they would prioritize, and what solution they might propose. Include perspectives that challenge the user's current framing.
@@ -50,7 +113,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** Different problem framings, priorities, requirements, and approaches.
 - **Limitations:** Do not assume to know what a real person or group thinks. Treat hypothetical perspectives as hypotheses to validate, not as evidence about actual stakeholders.
 
-## SCAMPER a concept
+### SCAMPER a concept
 
 - **Purpose:** Systematically vary an existing idea.
 - **Instructions:** Try only the useful prompts: substitute a part, combine parts, adapt a mechanism, modify a quality, use it elsewhere, eliminate a part, or reverse the sequence or relationship. Ask which changes serve the user's goal.
@@ -58,7 +121,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** Variations grouped by the change that generated them.
 - **Limitations:** This can produce shallow variations. Stop when new options stop adding meaningful differences.
 
-## Decompose and recombine
+### Decompose and recombine
 
 - **Purpose:** Explore a solution space systematically by varying independent dimensions of an idea.
 - **Instructions:** Break the concept into dimensions or components that can vary independently. List several possible values or approaches for each. Select different combinations and explore what they would produce. Include combinations that challenge the current concept rather than merely optimizing it.
@@ -66,7 +129,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** A structured set of distinct configurations and potentially overlooked combinations.
 - **Limitations:** Not all dimensions are independent. Some combinations may be incompatible or meaningless. Avoid generating a huge matrix when a few meaningful combinations will suffice.
 
-## Invent the worst fit
+### Invent the worst fit
 
 - **Purpose:** Surface hidden requirements by imagining a deliberately bad approach.
 - **Instructions:** Describe an approach that would make the user's problem worse. Ask what makes it fail, then translate each failure into a constraint, risk, or design opportunity.
@@ -74,7 +137,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** Explicit failure conditions and possible safeguards.
 - **Limitations:** Do not dwell on harmful or distressing scenarios. Keep the exercise relevant and proportionate.
 
-## Combine concepts
+### Combine concepts
 
 - **Purpose:** Find new options by recombining distinct approaches.
 - **Instructions:** Select two meaningfully different options. Ask what each does best, then explore a version that combines one strength from each. Also consider a version that avoids both.
@@ -82,7 +145,7 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** A small set of hybrid options and their trade-offs.
 - **Limitations:** A hybrid can inherit the costs of both options. Do not assume combination improves the design.
 
-## Incubate and return
+### Incubate and return
 
 - **Purpose:** Allow new associations and perspectives to emerge after sustained initial exploration.
 - **Instructions:** First establish the problem and explore it meaningfully. Record the current framings, approaches, and unresolved questions. Set the problem aside for a period, preferably while doing a low-demand activity or engaging with unrelated material. Return later and ask what now seems different, what new approaches occur, and whether earlier assumptions still hold.
@@ -302,6 +365,216 @@ The drawings can be extremely rough. They are thinking aids, not finished illust
 - **Suitable situations:** Existing ideas dominate the discussion, analogies keep returning to familiar domains, or idea generation has stalled.
 - **Expected output:** Unexpected mechanisms, possibilities, or combinations worth exploring.
 - **Limitations:** Random associations can produce irrelevant ideas. Keep useful mechanisms, discard superficial connections, and assess feasibility separately.
+
+## Everyday Activities and Inspiration
+
+These activities are not formal brainstorming techniques. They use changes in environment, sensory experience, movement, novelty, relaxation, and everyday engagement to create opportunities for spontaneous thought and inspiration.
+
+Some have research support for their relationship to creativity; others are established creative practices or practical sources of inspiration without strong direct experimental evidence.
+
+The objective is not to force ideas to appear. It is to create opportunities for unexpected associations, fresh perspectives, and renewed curiosity.
+
+### Take a Shower or Bath
+
+**Purpose:** Create a moderately engaging, familiar environment that allows spontaneous thought and mental associations.
+
+**Instructions:**
+1. If useful, briefly consider a question or creative project before bathing.
+2. Take a comfortable shower or bath without trying to solve the problem deliberately.
+3. Avoid filling the time with music, podcasts, videos, or other demanding stimulation.
+4. Allow thoughts to wander naturally between memories, images, ideas, and unrelated subjects.
+5. Notice interesting connections without feeling obligated to pursue them immediately.
+6. Record useful ideas afterward.
+
+**Suitable situations:** When deliberate thinking has become repetitive, when a project needs fresh associations, or when the user wants a low-demand change of mental activity.
+
+**Expected output:** Unexpected associations, ideas, metaphors, alternative perspectives, and occasional insights.
+
+**Limitations:** The shower effect does not guarantee creativity. Research suggests that moderately engaging activities can support productive mind-wandering, but completely boring activities do not necessarily have the same effect. Baths and showers are practical examples, not separately established treatments for creativity.
+
+### Go for a Walk or Hike
+
+**Purpose:** Encourage divergent thinking through movement, environmental stimulation, and opportunities for mind-wandering.
+
+**Instructions:**
+1. Choose a comfortable route, preferably somewhere with interesting surroundings.
+2. If useful, briefly establish a question or topic beforehand.
+3. Walk without demanding a particular result.
+4. Allow attention to alternate naturally between the environment and spontaneous thoughts.
+5. Notice interesting objects, patterns, interactions, sounds, and unexpected associations.
+6. Record ideas afterward or when safely stopped.
+
+**Variations:**
+- **Aimless walk:** Explore without a destination or predetermined route.
+- **Nature walk:** Spend time in a natural environment.
+- **Exploratory hike:** Visit an unfamiliar but accessible trail or landscape.
+- **Observation walk:** Pay attention to unusual details, patterns, and relationships in the environment.
+- **Question walk:** Begin with a question and let thoughts wander without deliberately working toward an answer.
+
+**Suitable situations:** Creative blocks, repetitive thinking, idea generation, gaining perspective, and exploring unfamiliar possibilities.
+
+**Expected output:** New ideas, associations, analogies, observations, and alternative approaches.
+
+**Limitations:** Walking appears more consistently beneficial for divergent idea generation than for convergent problem-solving. Hiking may require additional energy and planning. Adapt distance, terrain, and duration to the user's capabilities.
+
+### Take an Artist Date (Julia Cameron)
+
+**Purpose:** Replenish creative curiosity through enjoyable, exploratory experiences that are separate from productive work.
+
+**Instructions:**
+1. Set aside some time for a solo outing or activity.
+2. Choose something interesting, enjoyable, playful, or aesthetically stimulating.
+3. Avoid turning the activity into an obligation to produce something.
+4. Explore with curiosity. Pay attention to what attracts, surprises, fascinates, or delights you.
+5. Allow the experience to introduce new interests and associations.
+6. Optionally record observations or ideas afterward.
+
+**Possible activities:**
+- Visit an art gallery or museum.
+- Browse a bookstore or library.
+- Explore a botanical garden.
+- Visit an unusual shop.
+- Go to a craft store.
+- Explore a new neighborhood.
+- Attend a performance or exhibition.
+- Try an unfamiliar hobby or craft.
+- Visit a place associated with an interesting subject.
+- Spend time exploring something that fascinated you as a child.
+
+**Suitable situations:** Creative exhaustion, loss of curiosity, feeling overly focused on productivity, or needing fresh material and experiences.
+
+**Expected output:** Renewed curiosity, new interests, sensory impressions, creative inspiration, and unexpected project connections.
+
+**Limitations:** An Artist Date is a creative practice rather than a scientifically validated intervention. Its value does not depend on generating an immediate idea. Avoid turning it into another productivity requirement.
+
+### Browse a Thrift Store or Secondhand Shop
+
+**Purpose:** Encounter unfamiliar objects, combinations, materials, aesthetics, and possibilities through unstructured browsing.
+
+**Instructions:**
+1. Visit a thrift store, antique shop, flea market, secondhand bookstore, or similar place.
+2. Browse without searching exclusively for something you already know you need.
+3. Notice objects that attract your attention, including things you would not ordinarily consider.
+4. Ask what an object was originally designed to do, how it might be repurposed, and what its design reveals about its context.
+5. Look for unusual combinations of materials, styles, functions, and historical periods.
+6. Consider what an object might inspire in your current project.
+7. Record interesting observations and associations afterward.
+
+**Variations:**
+- **Object challenge:** Find an object that suggests an unexpected solution to a current problem.
+- **Material exploration:** Look for unfamiliar textures, materials, construction methods, or finishes.
+- **Historical browsing:** Explore objects from an unfamiliar period or cultural context.
+- **Repurposing:** Imagine several alternative uses for an ordinary object.
+- **Constraint browsing:** Choose an arbitrary constraint, such as finding inspiration among objects below a certain price.
+- **Unexpected combination:** Select two unrelated objects and imagine a concept combining their functions or properties.
+
+**Suitable situations:** Worldbuilding, product and system design, visual art, storytelling, practical problem-solving, and escaping familiar conceptual patterns.
+
+**Expected output:** Unusual objects, design observations, repurposing ideas, aesthetic inspiration, and unexpected associations.
+
+**Limitations:** There is little direct experimental evidence that thrift shopping itself improves creativity. Its rationale is exploratory browsing and serendipitous discovery. Do not confuse an interesting object with a feasible or appropriate solution. Avoid unnecessary purchases.
+
+### Go for a Drive
+
+**Purpose:** Change surroundings and provide a break from the immediate work environment.
+
+**Instructions:**
+1. Choose an enjoyable destination or scenic route.
+2. Treat the drive as a change of scene rather than an opportunity to work on a problem.
+3. Keep attention on driving and road conditions.
+4. Once safely parked, take time to observe the surroundings and allow thoughts to settle.
+5. Record any ideas after arriving or stopping safely.
+
+**Variations:**
+- **Scenic drive:** Visit an interesting landscape or unfamiliar area.
+- **Destination outing:** Drive somewhere specifically because it offers a different environment.
+- **Exploration:** Visit an unfamiliar town, neighborhood, or place of interest.
+- **Passenger outing:** If someone else drives, use the journey as an opportunity to observe and reflect, provided it does not distract the driver.
+
+**Suitable situations:** Changing environments, escaping a familiar setting, encountering new places, and combining an outing with an Artist Date.
+
+**Expected output:** New observations, environmental inspiration, renewed perspective, and ideas that emerge after the outing.
+
+**Limitations:** Driving is not a recommended mind-wandering exercise. Cognitive distraction can impair driving even when the driver's eyes remain on the road and hands remain on the wheel. Do not brainstorm deliberately, take notes, use a phone, or engage in demanding conversations while driving. Driving also requires energy and should not be used when tired or otherwise impaired.
+
+### Visit a Museum, Gallery, or Exhibition
+
+**Purpose:** Encounter unfamiliar ideas, aesthetics, historical perspectives, techniques, and creative works.
+
+**Instructions:**
+1. Choose an exhibition or collection that interests you, including subjects outside your usual interests.
+2. Browse at your own pace.
+3. Notice which works attract your attention and why.
+4. Examine unfamiliar techniques, materials, compositions, themes, and approaches.
+5. Consider how an observed technique or principle might transfer to another domain.
+6. Record interesting observations and possible connections afterward.
+
+**Variations:**
+- Visit an exhibition outside your usual area of interest.
+- Focus on one particular artist, period, material, or technique.
+- Look for recurring patterns across unrelated works.
+- Explore a museum collection without following a predetermined route.
+
+**Suitable situations:** Visual inspiration, creative writing, worldbuilding, design, and expanding one's repertoire of references.
+
+**Expected output:** New visual references, techniques, themes, historical connections, and creative possibilities.
+
+**Limitations:** Exposure to art does not automatically produce useful ideas. Inspiration may be indirect or emerge later. Avoid turning the visit into an obligation to appreciate or understand everything.
+
+### Browse a Bookstore or Library
+
+**Purpose:** Discover unfamiliar subjects, concepts, stories, and information through exploratory browsing.
+
+**Instructions:**
+1. Visit a bookstore or library without a narrowly defined search.
+2. Browse unfamiliar sections or subjects.
+3. Notice interesting titles, covers, illustrations, chapter headings, and descriptions.
+4. Open books that attract your attention and explore a few pages.
+5. Follow unexpected connections between subjects.
+6. Record interesting concepts, references, and questions for later exploration.
+
+**Variations:**
+- Browse a subject completely unrelated to the current project.
+- Explore books published in an unfamiliar period.
+- Browse a section selected at random.
+- Look for books that challenge an existing assumption.
+- Follow a chain of references from one interesting book to another.
+
+**Suitable situations:** Research inspiration, worldbuilding, conceptual exploration, storytelling, and discovering unfamiliar approaches.
+
+**Expected output:** New references, concepts, questions, connections, and potential research directions.
+
+**Limitations:** Browsing can become unfocused or turn into excessive information gathering. Distinguish inspiration from verified research. Record useful sources for later examination.
+
+### Do a Familiar Household Activity
+
+**Purpose:** Provide moderate engagement while leaving some attention available for spontaneous thought.
+
+**Instructions:**
+1. Choose a familiar, reasonably safe activity that does not demand sustained concentration.
+2. Examples include gardening, cooking a familiar meal, washing dishes, folding laundry, or tidying.
+3. Avoid deliberately working on the problem during the activity.
+4. Allow thoughts to move freely while completing the task.
+5. Notice useful ideas and record them when finished.
+
+**Suitable situations:** When the user needs a break from deliberate analysis but does not want to remain completely inactive.
+
+**Expected output:** Spontaneous associations, alternative framings, and occasional insights.
+
+**Limitations:** The activity should not be so demanding that it consumes all available attention. Avoid hazardous tasks or activities that require sustained concentration. This method is not a substitute for deliberate exploration.
+
+### General Guidance
+
+- These activities are opportunities for inspiration, not assignments that must produce ideas.
+- Choose activities that are enjoyable, accessible, and appropriate to the user's energy and circumstances.
+- Moderate engagement may be more useful than either intense concentration or complete boredom.
+- A change of environment can introduce new sensory material and unexpected associations.
+- Avoid filling every quiet moment with media or other stimulation.
+- Consider briefly establishing a question before an outing, but do not force yourself to think about it continuously.
+- Capture ideas afterward rather than interrupting the activity constantly.
+- Ideas may emerge during the activity, afterward, or much later.
+- Do not assume that every interesting experience is relevant to the project.
+- Preserve the distinction between inspiration, hypotheses, and verified information.
 
 ## Chance, Oracles, and Surrealist Methods
 
@@ -530,6 +803,14 @@ Choose according to the current bottleneck:
 | Hidden requirements or failure conditions | Invent the worst fit |
 | Several promising alternatives | Combine concepts |
 | Repeated ideas or mental fatigue | Incubate and return |
+| Need to rebuild a problem from fundamentals | First-Principles Decomposition |
+| Constraints shape the option space | Constraint-Based Exploration |
+| A consequential factual claim is uncertain | Evidence-Driven Exploration |
+| Outcomes depend on uncertain assumptions | Sensitivity Analysis; Test the Critical Assumption |
+| Need essentials or dealbreakers before comparing | Define Decision Criteria; Screen for Dealbreakers |
+| Need a structured option comparison | Weighted Decision Matrix; Compare Trade-Offs |
+| A promising idea needs stress-testing | Devil's Advocate; Premortem Analysis |
+| Need a revisable choice based on current evidence | Make a Provisional Decision |
 | Broad topic or connected themes | Mind Map; Lotus Blossom |
 | Many ideas before evaluation | Brainwriting; Freewriting |
 | Independent dimensions or combinations | Morphological Matrix |
@@ -538,6 +819,13 @@ Choose according to the current bottleneck:
 | Spatial, physical, or visual concept | Brain Sketching |
 | Large, unstructured set of ideas | Affinity Mapping |
 | Familiar ideas or fixation | Random Association; Connect a random stimulus |
+| Need low-demand mind-wandering | Take a Shower or Bath; Do a Familiar Household Activity |
+| Need movement and divergent ideas | Go for a Walk or Hike (adapt to the user's capabilities) |
+| Creative exhaustion or loss of curiosity | Take an Artist Date |
+| Need unusual objects, materials, or repurposing ideas | Browse a Thrift Store or Secondhand Shop |
+| Need visual references, techniques, or history | Visit a Museum, Gallery, or Exhibition |
+| Need unfamiliar subjects or research leads | Browse a Bookstore or Library (verify factual claims separately) |
+| Need a change of scenery by car | Go for a Drive (focus on driving; record only when safely stopped) |
 | Symbolic or chance-based prompts | Tarot; I Ching; TRPG Oracle; Let Chance Choose the Rules |
 | Surrealist recombination | Bibliomancy; Cut-Up and Collage; Exquisite Corpse; Interpret a Strange Image |
 | Inspiration from the environment | Psychogeographic Walk (safe, accessible, optional) |
