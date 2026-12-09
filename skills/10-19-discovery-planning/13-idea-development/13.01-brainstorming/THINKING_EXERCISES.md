@@ -1,73 +1,113 @@
 # Thinking exercises
 
-Choose an exercise for the current exploration bottleneck. Use it inside a numbered round from the grilling session.
+This library supports the full idea process: clarifying needs, generating possibilities, investigating claims and systems, evaluating options, and testing concepts. It includes structured exercises and less formal sources of inspiration, including pen-and-paper, everyday, chance-based, surrealist, and altered-state methods.
 
-Select one exercise at a time. Mention alternatives only when they would materially help. Adapt the exercise to the user's domain, knowledge, and current project.
+Choose one exercise for the current bottleneck and use it within a numbered grilling round. Adapt it to the user's domain, knowledge, preferences, and access; mention alternatives only when materially useful. Prefer a different thinking mechanism over repeated variations, and skip methods that do not fit.
 
-Prefer exercises that introduce a different thinking mechanism rather than repeatedly generating variations of the same idea.
+Treat unusual, chance-based, and altered-state exercises as prompts—not evidence, predictions, or authority. Follow each method's safeguards.
 
-Capture the user's responses, resulting insights, and any decisions in the brainstorm document. Distinguish generated possibilities from accepted decisions.
-
-Do not treat the number of ideas generated as evidence of quality. During divergent exploration, prioritize variety and meaningful differences. Examine feasibility and suitability separately, when appropriate.
+Capture the user's responses, insights, open questions, and decisions in the brainstorm document. Keep generated possibilities separate from evidence and accepted decisions. During divergent exploration, prioritize meaningful variety over volume; assess feasibility and suitability separately.
 
 ## Convergent Thinking Exercises
 
 ### Define Decision Criteria
 
-Establish the criteria a successful solution must satisfy. Separate essential requirements from desirable qualities.
+- **Purpose:** Establish how competing options will be evaluated.
+- **Instructions:** List the qualities a successful solution must have. Separate essential requirements from desirable qualities. Make criteria specific enough to distinguish between options.
+- **Suitable situations:** Several alternatives exist and need to be compared, or the meaning of a successful outcome is unclear.
+- **Expected output:** A prioritized set of evaluation criteria, including essential requirements.
+- **Limitations:** Criteria can reflect existing assumptions or favor a particular option. Review them before scoring alternatives.
 
 ### Screen for Dealbreakers
 
-Identify options that fail essential requirements. Eliminate them before spending time comparing their other merits.
+- **Purpose:** Eliminate options that cannot satisfy essential requirements.
+- **Instructions:** Identify non-negotiable constraints. Examine each option against them and record which requirements it fails. Remove clearly unsuitable options from further consideration, while preserving uncertain cases for investigation.
+- **Suitable situations:** There are many alternatives, some requirements are mandatory, or detailed comparison would waste time on unsuitable options.
+- **Expected output:** A smaller set of viable options and a record of why other options were excluded.
+- **Limitations:** An overly strict or poorly defined requirement can eliminate promising options. Distinguish genuine dealbreakers from preferences.
 
 ### Weighted Decision Matrix
 
-List the options and evaluation criteria. Assign importance weights to the criteria, score each option, and compare the weighted totals.
+- **Purpose:** Compare alternatives systematically against multiple criteria of differing importance.
+- **Instructions:** List the options and evaluation criteria. Assign each criterion an importance weight. Score each option against each criterion, multiply scores by weights, and compare the totals. Review the underlying scores rather than relying exclusively on the final ranking.
+- **Suitable situations:** Several viable options must be compared across multiple important dimensions.
+- **Expected output:** A comparison matrix, weighted scores, and a provisional ranking.
+- **Limitations:** Weights and scores are subjective unless supported by evidence. A numerical result can create false precision and should not override dealbreakers or important qualitative differences.
 
 ### Compare Trade-Offs
 
-Examine what each option gains and sacrifices. Identify which trade-offs matter most and which are acceptable.
+- **Purpose:** Understand what each option gains and sacrifices.
+- **Instructions:** For each option, identify its advantages, disadvantages, costs, risks, and compromises. Compare which trade-offs matter most. Ask whether an apparent disadvantage can be mitigated and whether a benefit justifies its cost.
+- **Suitable situations:** No option is clearly superior, or choosing one desirable quality requires sacrificing another.
+- **Expected output:** A comparison of major trade-offs and the compromises associated with each option.
+- **Limitations:** Trade-offs may be difficult to quantify. Avoid assuming every disadvantage can be exchanged for an equivalent advantage.
 
 ### Devil's Advocate
 
-Construct the strongest reasonable argument against a promising idea. Look for weaknesses, overlooked risks, and unsupported assumptions.
+- **Purpose:** Stress-test a promising idea by constructing its strongest reasonable counterargument.
+- **Instructions:** State the idea neutrally. Identify the strongest objections, overlooked risks, unsupported assumptions, and plausible alternative explanations. Consider what evidence would support or weaken the objections.
+- **Suitable situations:** An idea appears especially attractive, discussion is becoming one-sided, or important assumptions have not been challenged.
+- **Expected output:** A focused set of objections, vulnerabilities, and questions worth investigating.
+- **Limitations:** Do not manufacture objections merely to be contrarian. The goal is to improve judgment, not automatically reject the idea.
 
-### Rank and Prioritize Options
+### Premortem Analysis
 
-Compare the remaining options against the established decision criteria. Rank them, explain the most important differences, and identify whether any options are effectively tied. Distinguish between a clear winner and a provisional preference.
+- **Purpose:** Anticipate how a proposed solution could fail before committing to it.
+- **Instructions:** Imagine that the chosen solution has failed. Work backward to identify plausible causes. Consider implementation problems, external events, overlooked dependencies, and human factors. Identify preventive measures or ways to detect problems early.
+- **Suitable situations:** Preparing to implement a plan, evaluating a consequential decision, or identifying risks that ordinary planning overlooks.
+- **Expected output:** A list of plausible failure causes, warning signs, and preventive measures.
+- **Limitations:** Imagined failure scenarios are not predictions. Keep the analysis proportionate and distinguish plausible risks from remote speculation.
 
-### Evaluate Evidence Quality
+### Test the Critical Assumption
 
-Examine the evidence supporting each option or claim. Consider its relevance, reliability, quantity, consistency, and limitations. Distinguish strong evidence from weak evidence and identify where further investigation is warranted.
+- **Purpose:** Reduce uncertainty by testing the assumption on which an idea depends most heavily.
+- **Instructions:** Identify the assumption whose failure would most undermine the idea. Determine what evidence could confirm or disconfirm it. Design the smallest practical experiment, observation, or investigation that would provide useful evidence. Define what different results would mean.
+- **Suitable situations:** An idea depends on an uncertain claim, implementation would be costly, or a small test could prevent a larger mistake.
+- **Expected output:** A testable hypothesis, a proposed test, and criteria for interpreting the result.
+- **Limitations:** A small test may not represent real-world conditions. Avoid treating inconclusive results as confirmation.
+
+### Make a Provisional Decision
+
+- **Purpose:** Move from exploration to a defensible choice without pretending uncertainty has disappeared.
+- **Instructions:** Review the available options, evidence, requirements, and trade-offs. Select the strongest current option. State the reasons for choosing it, unresolved uncertainties, and what evidence or circumstances would cause reconsideration.
+- **Suitable situations:** Exploration has produced enough information to choose a direction, further discussion has diminishing returns, or progress requires a decision.
+- **Expected output:** A provisional decision, its rationale, and explicit reconsideration conditions.
+- **Limitations:** A provisional decision is not necessarily final. Do not force a choice when essential information is missing or the user is not ready to decide.
 
 ## Analytical and Investigative Exercises
 
 ### First-Principles Decomposition
 
-Break a problem down into its most fundamental components. Identify what must be true, what is merely assumed, and what can be rebuilt from scratch.
+- **Purpose:** Understand a problem by separating fundamental facts from assumptions and inherited conventions.
+- **Instructions:** Break the problem into its basic components. Identify what must be true, what is assumed, and what is merely customary. Reconstruct possible approaches from the fundamental requirements.
+- **Suitable situations:** Existing approaches seem unnecessarily complicated, conventional solutions are limiting exploration, or the underlying problem is poorly understood.
+- **Expected output:** A breakdown of fundamental requirements, assumptions, and possible approaches derived from them.
+- **Limitations:** What counts as fundamental can be disputed. Do not discard useful accumulated knowledge merely because it is conventional.
 
 ### Constraint-Based Exploration
 
-List the constraints surrounding a problem. Explore how different solutions might work within them, which constraints could be relaxed, and what happens when constraints change.
+- **Purpose:** Discover how constraints shape the solution space and whether any can be changed.
+- **Instructions:** List the relevant constraints. Classify them as fixed, negotiable, assumed, or unknown. Explore solutions within the current constraints, then examine what becomes possible if selected constraints are relaxed, removed, or changed.
+- **Suitable situations:** A problem appears impossible, solutions seem excessively limited, or requirements may be unnecessarily restrictive.
+- **Expected output:** A constraint map, alternative configurations, and potential opportunities to change assumptions or requirements.
+- **Limitations:** Some constraints are genuinely non-negotiable. Do not treat safety, legal, or essential requirements as optional without justification.
 
 ### Evidence-Driven Exploration
 
-Investigate a question by gathering relevant evidence. Distinguish facts, interpretations, assumptions, and unknowns. Use findings to generate or revise ideas.
+- **Purpose:** Improve exploration by grounding ideas and decisions in relevant evidence.
+- **Instructions:** Formulate a question. Identify what information would help answer it. Gather relevant evidence, assess its reliability, and distinguish observations from interpretations, assumptions, and unknowns. Use the findings to generate, revise, or eliminate possibilities.
+- **Suitable situations:** A decision depends on factual claims, important information is missing, or speculation is dominating the discussion.
+- **Expected output:** A summary of relevant evidence, remaining uncertainties, and implications for the ideas being explored.
+- **Limitations:** Available evidence may be incomplete, outdated, or biased. Research findings do not automatically determine what the user should value or choose.
 
 ### Sensitivity Analysis
 
-Identify the assumptions or variables that have the greatest influence on an outcome. Change them individually and examine how the results differ.
+- **Purpose:** Identify which assumptions or variables have the greatest influence on an outcome.
+- **Instructions:** Identify the important variables and assumptions in the current model or proposal. Change one at a time while holding the others constant. Observe how the outcome changes. Compare the effects and identify which uncertainties deserve further investigation.
+- **Suitable situations:** A proposal depends on several uncertain variables, outcomes vary considerably under different assumptions, or it is unclear what deserves the most attention.
+- **Expected output:** A comparison showing which variables have the greatest influence and which assumptions matter most.
+- **Limitations:** Changing one variable at a time can miss interactions between variables. The results depend on the quality of the underlying model and estimates.
 
-### Premortem Analysis
-Imagine that the chosen solution has failed. Work backward to identify plausible causes of failure and ways to prevent them.
-
-### Test the Critical Assumption
-
-Identify the assumption on which an idea depends most heavily. Design a small experiment or investigation to test it before committing further resources.
-
-### Make a Provisional Decision
-
-Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
 ### Reframe the need
 
 - **Purpose:** Separate the underlying need from an assumed solution.
