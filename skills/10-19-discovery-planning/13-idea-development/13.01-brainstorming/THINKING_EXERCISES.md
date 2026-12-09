@@ -209,6 +209,311 @@ The randomizer does not know what the project needs. Its purpose is to introduce
 - **Expected output:** New associations, revised assumptions, or a clearer understanding of the problem.
 - **Limitations:** Incubation does not guarantee insight. It requires time and is not a substitute for research, deliberate exploration, or verification. Do not force a delay when the user wants to continue.
 
+## Altered and Liminal States
+
+These exercises explore unusual states of consciousness that may loosen ordinary patterns of association and produce unexpected ideas. They include sleep-transition states, dream exploration, relaxation, and guided imagery.
+
+The purpose is to create conditions for unusual associations, not to obtain authoritative answers from altered states. Interpretations remain the participant's own, and all resulting ideas should be evaluated normally afterward.
+
+### Hypnagogic Idea Capture (Edison / Dalí Technique)
+
+**Purpose:** Capture unusual associations and spontaneous imagery during the transition from wakefulness into sleep.
+
+**Instructions:**
+1. Choose a question, problem, or creative theme to explore.
+2. Prepare a notebook, pen, or voice recorder so ideas can be captured immediately.
+3. Sit or recline somewhere comfortable where a short nap is appropriate.
+4. Hold a small, lightweight object that makes an audible sound when dropped, such as a small metal or wooden object.
+5. Position a suitable landing surface beneath it so it can fall safely and make a sound without causing injury or damage.
+6. Close your eyes and allow yourself to drift toward sleep.
+7. When the object falls and wakes you, immediately record whatever was passing through your mind. This may include images, fragments of thoughts, strange associations, sensations, or complete ideas.
+8. Repeat if desired, then review the collected material while fully awake.
+
+The object acts as a crude sleep-onset detector: muscle relaxation can cause it to fall and interrupt the transition into deeper sleep.
+
+**Suitable situations:** Creative blocks, problems that seem resistant to ordinary reasoning, exploring unusual associations, and generating surreal or unconventional ideas.
+
+**Expected output:** A collection of hypnagogic images, thoughts, associations, and possible creative directions.
+
+**Limitations:** Hypnagogic material can be incoherent, difficult to remember, or unrelated to the topic. The technique does not guarantee insight. The original 2021 research demonstrated a benefit on a particular mathematical insight task, not every kind of creative problem.
+
+### Targeted Dream Incubation
+
+**Purpose:** Encourage dreams or hypnagogic experiences to incorporate a chosen theme, question, or subject.
+
+**Instructions:**
+1. Select a theme or question to explore.
+2. Reduce it to a short, memorable phrase or image.
+3. Before resting, spend a little time thinking about the theme.
+4. As you relax and approach sleep, gently repeat the phrase or imagine the image.
+5. Allow thoughts and imagery to develop without trying to control every detail.
+6. If you wake during the process, record any dream or mental imagery you remember.
+7. Review the material afterward, looking for unusual connections, metaphors, and possibilities.
+
+**Variation — Auditory Incubation:** Play a short, gentle audio prompt repeating the chosen theme as you approach sleep. More advanced experimental systems, such as Dormio, detect sleep onset and deliver prompts at specific points in the transition into sleep.
+
+**Suitable situations:** Exploring a specific creative theme, developing a story or fictional world, seeking new associations around a problem, or incubating an idea that has become stuck.
+
+**Expected output:** Dream reports, imagery, metaphors, associations, and possible directions related to the chosen theme.
+
+**Limitations:** A theme may not appear in dreams, and any apparent connection may be coincidental. Research on targeted dream incubation is promising but still developing. The original experimental protocol used sleep-onset monitoring and repeated prompts, so simply thinking about a topic before bed is not equivalent to the laboratory procedure.
+
+### Dream Journaling and Free Association
+
+**Purpose:** Use remembered dreams as raw material for creative exploration.
+
+**Instructions:**
+1. Keep a notebook or recording device accessible when waking.
+2. Record whatever you remember before getting distracted by other activities.
+3. Include images, characters, locations, emotions, dialogue, objects, and unusual events.
+4. Do not immediately impose a coherent interpretation.
+5. Choose an interesting detail and write down every association it brings to mind.
+6. Explore how those associations might connect to the current creative project.
+7. Generate several possible interpretations rather than settling on one.
+
+**Suitable situations:** Creative writing, worldbuilding, character development, visual art, metaphor generation, and exploring unusual associations.
+
+**Expected output:** Dream fragments, association chains, metaphors, and potential creative material.
+
+**Limitations:** Dream recall is unreliable, and dreams do not necessarily contain hidden meanings. Treat interpretations as imaginative possibilities rather than factual discoveries.
+
+### Relaxed Mind-Wandering
+
+**Purpose:** Encourage spontaneous associations by temporarily reducing directed attention and deliberate problem-solving.
+
+**Instructions:**
+1. Choose a topic or question to explore.
+2. Find a comfortable, quiet place.
+3. Close your eyes or soften your visual focus.
+4. Relax without trying to solve the problem directly.
+5. Let thoughts, images, memories, and associations arise naturally.
+6. When something interesting appears, follow it without immediately judging its relevance.
+7. Record useful ideas afterward.
+
+**Variation — Incubation Break:** Work on a problem, deliberately put it aside, and engage in a relaxing low-demand activity before returning to it. This allows the problem to leave the foreground of attention.
+
+**Suitable situations:** When deliberate analysis has become repetitive, when ideas are not emerging through direct effort, or when a problem could benefit from incubation.
+
+**Expected output:** Unexpected associations, alternative perspectives, and ideas that may not have emerged through focused reasoning.
+
+**Limitations:** Mind-wandering can become distraction or rumination. A relaxed state does not guarantee useful ideas, and the value of incubation varies with the task and circumstances.
+
+### General Safeguards
+
+- Do not sacrifice normal sleep duration or deliberately induce sleep deprivation to access these states.
+- Prefer short, optional daytime experiments over repeatedly interrupting normal nighttime sleep.
+- Use lightweight, nonhazardous objects and safe surroundings for the hypnagogic capture technique.
+- Avoid methods involving substances or unsafe physiological manipulation.
+- Record experiences before interpreting them.
+- Treat unusual experiences as creative material, not revelations or reliable factual information.
+- Evaluate resulting ideas using ordinary critical reasoning.
+- Stop if an exercise causes distress or interferes with healthy sleep.
+
+## Pen-and-Paper Techniques
+
+These exercises use paper, pens, diagrams, grids, lists, or cards to externalize thought. They are especially useful when verbal brainstorming becomes repetitive, ideas are difficult to hold in working memory, or a visual structure could reveal relationships that ordinary lists conceal.
+
+Choose a method based on the current exploration bottleneck. These methods can be used individually or collaboratively. They are not limited to software or technical projects.
+
+### Mind Map
+
+**Purpose:** Expand a central topic into related ideas, associations, questions, and possibilities.
+
+**Instructions:**
+1. Write the central topic in the middle of a blank page. Circle it or draw a simple image.
+2. Draw branches radiating outward for major associations or themes.
+3. Add sub-branches for related ideas, details, examples, and questions.
+4. Continue branching wherever a connection suggests another avenue of exploration.
+5. Use keywords, symbols, sketches, and colors if helpful.
+6. Leave room for new branches and unexpected connections.
+
+Do not worry about making the map orderly while generating ideas. Reorganize it afterward if necessary.
+
+**Suitable situations:** Exploring a broad or vague topic, unpacking a complex idea, identifying related themes, or getting unstuck.
+
+**Expected output:** A visual map of associations, themes, questions, and potential directions.
+
+**Limitations:** Mind maps are less effective for representing complicated cross-connections, dependencies, or arguments. Use a different diagram when precise relationships matter.
+
+### Lotus Blossom
+
+**Purpose:** Systematically expand a central idea into multiple themes and then develop each theme further.
+
+**Instructions:**
+1. Draw a 3 × 3 grid. Put the central topic in the middle square.
+2. Fill the eight surrounding squares with related themes, approaches, or aspects of the topic.
+3. Draw eight additional 3 × 3 grids, one for each surrounding theme.
+4. Put each theme in the center of its own grid.
+5. Generate eight related ideas for each theme.
+6. Continue expanding selected areas if useful.
+
+Do not force every branch to be equally promising. The goal is to explore possibilities, not to fill space with arbitrary ideas.
+
+**Suitable situations:** Exploring a topic with several dimensions, expanding an initial concept, or moving beyond the first obvious ideas.
+
+**Expected output:** A structured collection of themes and many more specific ideas or approaches.
+
+**Limitations:** Can become repetitive or mechanical. Stop expanding when additional branches cease producing useful possibilities.
+
+### Brainwriting
+
+**Purpose:** Generate ideas independently in writing before evaluating or discussing them.
+
+**Instructions:**
+1. Write a clear topic or question at the top of a sheet.
+2. Set a short time limit.
+3. Write down ideas silently and rapidly, one per line or note.
+4. Avoid evaluating, editing, or rejecting ideas during generation.
+5. Afterward, review the list and use promising ideas as starting points for further exploration.
+
+**Variation — 6-3-5 Brainwriting:**
+- Six participants each write three ideas in five minutes.
+- Each person passes their sheet to the next participant.
+- The next person adds three ideas, develops existing ones, or explores variations.
+- Repeat until the sheets have circulated through the group.
+
+The classic format is designed for groups, but the underlying principle can be adapted for solo work: generate a small batch, take a break, then revisit the ideas and develop further possibilities.
+
+**Suitable situations:** Generating many alternatives, avoiding premature evaluation, or developing ideas without being influenced by a dominant speaker.
+
+**Expected output:** A written collection of independent ideas and extensions.
+
+**Limitations:** Repeated rounds can encourage superficial variations. For solo use, breaks and changes of perspective help avoid simply repeating earlier ideas.
+
+### Morphological Matrix
+
+**Purpose:** Generate combinations by identifying the dimensions of a concept and exploring different possibilities for each dimension.
+
+**Instructions:**
+1. Define the concept, problem, or system being explored.
+2. Identify several important dimensions or characteristics.
+3. List possible values, approaches, or alternatives for each dimension.
+4. Arrange the dimensions as rows or columns in a table.
+5. Select different combinations across the dimensions.
+6. Consider what each combination would produce.
+7. Explore unusual combinations as well as conventional ones.
+
+For example, when designing a fictional travel system, dimensions might include:
+- Mode of travel: walking, sailing, flying, teleportation.
+- Cost: free, barter, currency, personal sacrifice.
+- Availability: universal, restricted, seasonal, unpredictable.
+- Risk: safe, dangerous, uncertain, dependent on skill.
+
+**Suitable situations:** Exploring systems with multiple design dimensions, generating variations, or discovering combinations that would not emerge from considering each dimension separately.
+
+**Expected output:** A matrix of possible attributes and a collection of combinations worth exploring.
+
+**Limitations:** The quality of the results depends on identifying useful dimensions and alternatives. A matrix can become unwieldy when it contains too many dimensions or possibilities. Not every combination will be coherent or desirable.
+
+### Storyboarding
+
+**Purpose:** Explore an idea as a sequence of events, interactions, or experiences.
+
+**Instructions:**
+1. Divide a page into a sequence of panels.
+2. Represent each panel with a sketch, short description, or both.
+3. Show what happens at each stage.
+4. Include relevant actors, actions, decisions, obstacles, and consequences.
+5. Create alternative storyboards that explore different paths or experiences.
+6. Compare the sequences and identify opportunities or problems.
+
+The panels do not need polished drawings. Stick figures, symbols, and short notes are sufficient.
+
+**Suitable situations:** Exploring user experiences, workflows, narratives, processes, interactions, and situations where timing or sequence matters.
+
+**Expected output:** One or more visual sequences showing how an idea might unfold.
+
+**Limitations:** A storyboard can make one imagined sequence feel more inevitable than it really is. Explore alternative paths and outcomes rather than treating the first sequence as definitive.
+
+### Starbursting
+
+**Purpose:** Generate questions about an idea before attempting to answer or evaluate them.
+
+**Instructions:**
+1. Write the central idea or proposal in the middle of a page.
+2. Draw six branches labeled:
+   - Who?
+   - What?
+   - When?
+   - Where?
+   - Why?
+   - How?
+3. Generate as many relevant questions as possible under each heading.
+4. Add follow-up questions wherever an initial question reveals another uncertainty.
+5. Identify which questions concern essential decisions, assumptions, feasibility, or unexplored possibilities.
+
+Do not rush to answer the questions. First build a broad picture of what needs to be understood.
+
+**Suitable situations:** Examining a vague proposal, identifying missing information, exploring requirements, or preparing for a deeper investigation.
+
+**Expected output:** A structured set of questions and uncertainties surrounding the concept.
+
+**Limitations:** The six headings can constrain exploration if treated as exhaustive. Add other categories whenever the topic calls for them.
+
+### Brain Sketching
+
+**Purpose:** Generate and develop ideas through simple drawings rather than relying exclusively on words.
+
+**Instructions:**
+1. Write the topic or challenge at the top of a page.
+2. Sketch a possible idea, arrangement, interaction, or solution.
+3. Add labels and annotations where necessary.
+4. Create variations by changing, removing, combining, or rearranging elements.
+5. If working with others, exchange sketches and let each person develop another person's idea.
+
+The drawings can be extremely rough. They are thinking aids, not finished illustrations.
+
+**Suitable situations:** Exploring spatial arrangements, interfaces, physical objects, visual concepts, mechanisms, or ideas that are difficult to describe verbally.
+
+**Expected output:** A collection of sketches showing different concepts and variations.
+
+**Limitations:** Drawing ability should not become a barrier. Use symbols, boxes, arrows, and annotations rather than aiming for visual quality.
+
+### Freewriting
+
+**Purpose:** Explore a topic without interrupting the flow of thought to organize or evaluate it.
+
+**Instructions:**
+1. Write a question or topic at the top of a page.
+2. Set a short time limit.
+3. Write continuously without stopping to edit, organize, or correct yourself.
+4. If you run out of ideas, write about being stuck until another thought emerges.
+5. Review the result afterward. Highlight interesting ideas, unexpected connections, recurring concerns, and new questions.
+
+**Suitable situations:** Exploring motivations, uncovering assumptions, developing an unclear idea, or overcoming a blank-page problem.
+
+**Expected output:** A stream of thoughts containing possible ideas, questions, connections, and insights.
+
+**Limitations:** Freewriting can produce repetition and irrelevant material. Its value comes from reviewing and extracting useful material afterward.
+
+### Affinity Mapping
+
+**Purpose:** Organize a large collection of ideas into themes without forcing an initial classification.
+
+**Instructions:**
+1. Write each idea, observation, question, or concern on a separate slip of paper or card.
+2. Spread the notes out where they can all be seen.
+3. Group notes that seem related. Do not assume the original categories are correct.
+4. Move notes freely as patterns become apparent.
+5. Give each group a descriptive heading.
+6. Identify connections between groups, unusual outliers, and themes that may deserve further exploration.
+
+**Suitable situations:** Making sense of extensive brainstorming, identifying recurring themes, organizing research findings, or finding structure in an initially chaotic collection of ideas.
+
+**Expected output:** A collection of grouped ideas with descriptive themes and visible relationships.
+
+**Limitations:** Grouping can prematurely suppress unusual ideas. Preserve outliers rather than forcing every note into a category. Similarity does not necessarily mean two ideas serve the same purpose.
+
+### General Guidance
+
+- Prefer quick, rough diagrams over polished presentation.
+- Separate idea generation from evaluation when possible.
+- Preserve unusual ideas even when they do not immediately fit the emerging structure.
+- Change methods when a technique stops producing useful results.
+- Combine methods when useful: for example, create a mind map, use Lotus Blossom to expand one branch, then use a morphological matrix to explore combinations.
+- Treat diagrams and matrices as thinking aids, not proof that the resulting structure is complete or correct.
+- Record important discoveries and unresolved questions in the brainstorming document.
+
 ## Exercise selection guidance
 
 Choose according to the current bottleneck:
