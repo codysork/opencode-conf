@@ -42,14 +42,6 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** One or more transferred mechanisms with their limits.
 - **Limitations:** Surface similarities can hide important differences. An analogy suggests options; it does not prove feasibility.
 
-## Connect a random stimulus
-
-- **Purpose:** Break fixation by introducing an unexpected association.
-- **Instructions:** Choose an unrelated object, process, natural phenomenon, social practice, or system. Identify several of its distinctive properties or mechanisms. Ask how each might inspire a different approach to the problem. Explain the connection rather than forcing a superficial resemblance.
-- **Suitable situations:** Existing ideas dominate the discussion, analogies keep returning to familiar domains, or idea generation has stalled.
-- **Expected output:** Unexpected mechanisms, possibilities, or combinations worth exploring.
-- **Limitations:** Random associations can produce irrelevant ideas. Keep useful mechanisms, discard superficial connections, and assess feasibility separately.
-
 ## Shift perspective
 
 - **Purpose:** Generate alternatives by changing whose perspective, role, or priorities shape the problem.
@@ -90,117 +82,6 @@ Do not treat the number of ideas generated as evidence of quality. During diverg
 - **Expected output:** A small set of hybrid options and their trade-offs.
 - **Limitations:** A hybrid can inherit the costs of both options. Do not assume combination improves the design.
 
-## Chance, Oracles, and Surrealist Methods
-
-These exercises introduce unexpected material through random draws, symbolic systems, chance procedures, or surrealist constraints.
-
-The randomizer does not know what the project needs. Its purpose is to introduce material the user might not have deliberately selected. The user interprets the result and decides whether any connection is useful.
-
-### Random Association
-
-- **Purpose:** Break fixation by introducing unexpected associations.
-- **Instructions:** Select an unrelated word, object, image, or concept at random. Identify its distinctive properties, mechanisms, or associations. Explore several ways these might connect to the current problem.
-- **Suitable situations:** Existing ideas dominate the discussion, or idea generation has stalled.
-- **Expected output:** Unexpected connections, metaphors, mechanisms, or questions.
-- **Limitations:** Random associations can be irrelevant. Keep useful connections and discard superficial ones.
-
-### Draw a Tarot Card
-
-- **Purpose:** Introduce an archetype, image, tension, or symbolic perspective that may reveal an unexpected approach.
-- **Instructions:** Draw one card. First describe its visible imagery without consulting a guidebook. Identify objects, figures, gestures, relationships, and unusual details. Explore associations between those details and the current problem. Optionally draw a second card and explore the tension or relationship between them. Generate several interpretations rather than settling on one.
-- **Suitable situations:** The discussion feels overly analytical, familiar approaches dominate, or the user wants a symbolic or intuitive prompt.
-- **Expected output:** New perspectives, metaphors, possible approaches, or questions worth exploring.
-- **Limitations:** Card meanings are interpretive, not factual guidance or predictions. Do not impose conventional meanings over the user's own associations. A card does not validate a design decision.
-
-### Consult the I Ching
-
-- **Purpose:** Explore a problem through symbolic patterns of change, tension, and transformation.
-- **Instructions:** Have the user formulate a question about the situation or its development. Generate a hexagram using an appropriate method, such as three-coin casting. Consult a translation of the I Ching. Explore the primary hexagram, its changing lines if present, and the resulting hexagram. Ask which descriptions resonate, which do not, and what they suggest about the problem. Translate useful interpretations into concrete questions or possible approaches.
-- **Suitable situations:** The user wants to examine a problem from a different philosophical perspective, explore change over time, or reflect on competing forces.
-- **Expected output:** Alternative framings, tensions, possible transitions, and questions for further exploration.
-- **Limitations:** The I Ching is a historically significant Chinese divination text, not an empirical forecasting instrument. Do not present its results as predictions or objective instructions. Distinguish the text's traditional interpretation from the user's personal associations. Avoid reducing its philosophical framework to arbitrary keywords.
-
-### Roll a TRPG Oracle
-
-- **Purpose:** Introduce unexpected events, complications, relationships, and possibilities using tabletop roleplaying procedures.
-- **Instructions:** Identify an open question about the idea. Use an oracle table, random event generator, or combinations of dice. Useful formats include:
-  - Action + Theme: Roll two tables and combine the results.
-  - Detail + Descriptor: Generate an unexpected property or characteristic.
-  - Event + Consequence: Introduce a change and explore its implications.
-  - Yes/No + And/But: Challenge an assumption while introducing a complication.
-  - Twist: Randomly alter an existing approach.
-
-  Interpret the result in the context of the project. Generate multiple possible connections before deciding whether any are useful.
-- **Suitable situations:** The discussion needs surprises, complications, new relationships, or unexpected developments. Particularly useful for systems, narratives, and worldbuilding.
-- **Expected output:** Unexpected possibilities, constraints, complications, or conceptual connections.
-- **Limitations:** Oracle results are prompts, not answers. Avoid treating narrative-oriented results as inherently applicable to technical or real-world problems. Discard irrelevant results.
-
-### Bibliomancy
-
-- **Purpose:** Generate unexpected associations from existing written material.
-- **Instructions:** Choose a book or other substantial text. Open it at random and select a word, sentence, or passage without searching for a particular answer. Identify its imagery, concepts, relationships, and implications. Explore several ways these might connect to the current problem. Optionally repeat with a different text.
-- **Suitable situations:** The user is stuck in familiar associations or wants an unusual source of inspiration.
-- **Expected output:** Unexpected metaphors, questions, themes, and possible approaches.
-- **Limitations:** The selected passage has no privileged knowledge of the problem. Treat it as a stimulus, not a message or factual authority. Respect copyright when recording or reproducing passages.
-
-### Cut-Up and Collage
-
-- **Purpose:** Disrupt familiar language and conceptual structures through randomized recombination.
-- **Instructions:** Select several short passages, phrases, or concepts from suitable source material. Divide them into fragments and rearrange them randomly. Read the resulting combinations and identify unexpected meanings, relationships, or images. Alternatively, combine fragments from the user's existing notes, requirements, or discarded ideas.
-- **Suitable situations:** The user is trapped in established terminology, familiar narratives, or habitual ways of describing a problem.
-- **Expected output:** Unexpected connections, alternative framings, metaphors, or conceptual directions.
-- **Limitations:** Random combinations can be incoherent. Treat the result as raw material rather than a finished proposal. Track source material and respect copyright.
-
-### Let Chance Choose the Rules
-
-- **Purpose:** Explore possibilities by allowing random procedures to determine selected characteristics of a concept.
-- **Instructions:** Identify several dimensions that can vary, such as order, scale, medium, number of components, interaction style, or constraints. Assign possible values to each dimension. Use dice, coins, cards, or another randomizer to select values. Explore the resulting configuration, including what makes it interesting or impractical. Optionally repeat with different results.
-- **Suitable situations:** The user is over-optimizing a familiar concept, needs unusual constraints, or wants to explore possibilities without choosing every parameter deliberately.
-- **Expected output:** Unexpected configurations, constraints, and approaches.
-- **Limitations:** Randomly selected parameters may be incompatible. Preserve genuine constraints and distinguish arbitrary experimental choices from requirements.
-
-### Take a Psychogeographic Walk
-
-- **Purpose:** Generate ideas through unexpected encounters with the physical environment.
-- **Instructions:** If practical, take a walk through a safe, accessible environment. Use a random direction, turn, landmark, or navigation rule to alter the usual route. Notice found objects, signs, sounds, spatial relationships, and other unexpected details. Record observations and later explore their associations with the project. Alternatively, use a virtual map or random street-view imagery.
-- **Suitable situations:** The user is stuck in abstract thinking, needs sensory inspiration, or wants to encounter unfamiliar material.
-- **Expected output:** Observations, metaphors, environmental constraints, and new associations.
-- **Limitations:** Never compromise safety, accessibility, or the user's energy. A physical walk is optional. The observations are stimuli, not evidence about the project's feasibility.
-
-### Exquisite Corpse
-
-- **Purpose:** Generate surprising combinations by concealing and combining independently created contributions.
-- **Instructions:** For multiple participants, each person contributes a fragment without seeing the full work. This can be a sentence, concept, system component, character, or drawing. Fold or conceal previous contributions before passing the work onward. Reveal the combined result and explore what unexpected relationships emerge. For solo use, write separate fragments, conceal them, and combine them later.
-- **Suitable situations:** Creative projects, worldbuilding, narratives, concept generation, or when deliberate reasoning repeatedly produces predictable results.
-- **Expected output:** Unusual combinations, unexpected concepts, and new directions.
-- **Limitations:** The result may be incoherent. The goal is to discover useful fragments and connections, not to preserve the entire result.
-
-### Interpret a Strange Image
-
-- **Purpose:** Use visual ambiguity and pareidolia to escape familiar conceptual associations.
-- **Instructions:** Select an unfamiliar abstract image, inkblot, cloud formation, unusual photograph, or other ambiguous visual stimulus. Describe what is actually visible first. Then list several things it might resemble. Explore how each interpretation could relate to the current problem. Try deliberately adopting an interpretation different from the first one.
-- **Suitable situations:** The user needs visual inspiration, alternative metaphors, or a break from verbal reasoning.
-- **Expected output:** Visual metaphors, alternative interpretations, and new conceptual connections.
-- **Limitations:** Interpretations are subjective. Do not treat perceived patterns as evidence, diagnoses, or hidden messages.
-
-### Dream Association
-
-- **Purpose:** Explore imagery and associations from dreams as unconventional creative material.
-- **Instructions:** If the user recalls a dream, select an image, event, object, or unusual relationship from it. Describe it and generate several associations. Explore how these associations might suggest a new framing, metaphor, or approach to the project. Do not attempt to impose a universal dream-symbol dictionary.
-- **Suitable situations:** Creative exploration, narrative development, metaphor generation, or when the user spontaneously mentions a relevant dream.
-- **Expected output:** Personal associations, images, metaphors, and conceptual possibilities.
-- **Limitations:** Dream interpretation is subjective. Do not infer hidden psychological truths or treat dreams as predictions. Do not require the user to recall or disclose dreams.
-
-### General safeguards
-
-- Randomness supplies stimuli, not answers.
-- Do not automatically reroll an inconvenient result. Explore it before deciding whether it is useful.
-- Generate multiple interpretations rather than assuming the first association is best.
-- Preserve the user's own interpretation rather than imposing symbolic meanings.
-- Distinguish imaginative possibilities from factual claims and practical recommendations.
-- Discard irrelevant results without forcing a connection.
-- Do not let an oracle, random draw, or symbolic system override the user's goals, constraints, or decisions.
-
 ## Incubate and return
 
 - **Purpose:** Allow new associations and perspectives to emerge after sustained initial exploration.
@@ -208,106 +89,6 @@ The randomizer does not know what the project needs. Its purpose is to introduce
 - **Suitable situations:** The user is mentally stuck, repeating the same ideas, or has exhausted immediate exploration.
 - **Expected output:** New associations, revised assumptions, or a clearer understanding of the problem.
 - **Limitations:** Incubation does not guarantee insight. It requires time and is not a substitute for research, deliberate exploration, or verification. Do not force a delay when the user wants to continue.
-
-## Altered and Liminal States
-
-These exercises explore unusual states of consciousness that may loosen ordinary patterns of association and produce unexpected ideas. They include sleep-transition states, dream exploration, relaxation, and guided imagery.
-
-The purpose is to create conditions for unusual associations, not to obtain authoritative answers from altered states. Interpretations remain the participant's own, and all resulting ideas should be evaluated normally afterward.
-
-### Hypnagogic Idea Capture (Edison / Dalí Technique)
-
-**Purpose:** Capture unusual associations and spontaneous imagery during the transition from wakefulness into sleep.
-
-**Instructions:**
-1. Choose a question, problem, or creative theme to explore.
-2. Prepare a notebook, pen, or voice recorder so ideas can be captured immediately.
-3. Sit or recline somewhere comfortable where a short nap is appropriate.
-4. Hold a small, lightweight object that makes an audible sound when dropped, such as a small metal or wooden object.
-5. Position a suitable landing surface beneath it so it can fall safely and make a sound without causing injury or damage.
-6. Close your eyes and allow yourself to drift toward sleep.
-7. When the object falls and wakes you, immediately record whatever was passing through your mind. This may include images, fragments of thoughts, strange associations, sensations, or complete ideas.
-8. Repeat if desired, then review the collected material while fully awake.
-
-The object acts as a crude sleep-onset detector: muscle relaxation can cause it to fall and interrupt the transition into deeper sleep.
-
-**Suitable situations:** Creative blocks, problems that seem resistant to ordinary reasoning, exploring unusual associations, and generating surreal or unconventional ideas.
-
-**Expected output:** A collection of hypnagogic images, thoughts, associations, and possible creative directions.
-
-**Limitations:** Hypnagogic material can be incoherent, difficult to remember, or unrelated to the topic. The technique does not guarantee insight. The original 2021 research demonstrated a benefit on a particular mathematical insight task, not every kind of creative problem.
-
-### Targeted Dream Incubation
-
-**Purpose:** Encourage dreams or hypnagogic experiences to incorporate a chosen theme, question, or subject.
-
-**Instructions:**
-1. Select a theme or question to explore.
-2. Reduce it to a short, memorable phrase or image.
-3. Before resting, spend a little time thinking about the theme.
-4. As you relax and approach sleep, gently repeat the phrase or imagine the image.
-5. Allow thoughts and imagery to develop without trying to control every detail.
-6. If you wake during the process, record any dream or mental imagery you remember.
-7. Review the material afterward, looking for unusual connections, metaphors, and possibilities.
-
-**Variation — Auditory Incubation:** Play a short, gentle audio prompt repeating the chosen theme as you approach sleep. More advanced experimental systems, such as Dormio, detect sleep onset and deliver prompts at specific points in the transition into sleep.
-
-**Suitable situations:** Exploring a specific creative theme, developing a story or fictional world, seeking new associations around a problem, or incubating an idea that has become stuck.
-
-**Expected output:** Dream reports, imagery, metaphors, associations, and possible directions related to the chosen theme.
-
-**Limitations:** A theme may not appear in dreams, and any apparent connection may be coincidental. Research on targeted dream incubation is promising but still developing. The original experimental protocol used sleep-onset monitoring and repeated prompts, so simply thinking about a topic before bed is not equivalent to the laboratory procedure.
-
-### Dream Journaling and Free Association
-
-**Purpose:** Use remembered dreams as raw material for creative exploration.
-
-**Instructions:**
-1. Keep a notebook or recording device accessible when waking.
-2. Record whatever you remember before getting distracted by other activities.
-3. Include images, characters, locations, emotions, dialogue, objects, and unusual events.
-4. Do not immediately impose a coherent interpretation.
-5. Choose an interesting detail and write down every association it brings to mind.
-6. Explore how those associations might connect to the current creative project.
-7. Generate several possible interpretations rather than settling on one.
-
-**Suitable situations:** Creative writing, worldbuilding, character development, visual art, metaphor generation, and exploring unusual associations.
-
-**Expected output:** Dream fragments, association chains, metaphors, and potential creative material.
-
-**Limitations:** Dream recall is unreliable, and dreams do not necessarily contain hidden meanings. Treat interpretations as imaginative possibilities rather than factual discoveries.
-
-### Relaxed Mind-Wandering
-
-**Purpose:** Encourage spontaneous associations by temporarily reducing directed attention and deliberate problem-solving.
-
-**Instructions:**
-1. Choose a topic or question to explore.
-2. Find a comfortable, quiet place.
-3. Close your eyes or soften your visual focus.
-4. Relax without trying to solve the problem directly.
-5. Let thoughts, images, memories, and associations arise naturally.
-6. When something interesting appears, follow it without immediately judging its relevance.
-7. Record useful ideas afterward.
-
-**Variation — Incubation Break:** Work on a problem, deliberately put it aside, and engage in a relaxing low-demand activity before returning to it. This allows the problem to leave the foreground of attention.
-
-**Suitable situations:** When deliberate analysis has become repetitive, when ideas are not emerging through direct effort, or when a problem could benefit from incubation.
-
-**Expected output:** Unexpected associations, alternative perspectives, and ideas that may not have emerged through focused reasoning.
-
-**Limitations:** Mind-wandering can become distraction or rumination. A relaxed state does not guarantee useful ideas, and the value of incubation varies with the task and circumstances.
-
-### General Safeguards
-
-- Do not sacrifice normal sleep duration or deliberately induce sleep deprivation to access these states.
-- Prefer short, optional daytime experiments over repeatedly interrupting normal nighttime sleep.
-- Use lightweight, nonhazardous objects and safe surroundings for the hypnagogic capture technique.
-- Avoid methods involving substances or unsafe physiological manipulation.
-- Record experiences before interpreting them.
-- Treat unusual experiences as creative material, not revelations or reliable factual information.
-- Evaluate resulting ideas using ordinary critical reasoning.
-- Stop if an exercise causes distress or interferes with healthy sleep.
 
 ## Pen-and-Paper Techniques
 
@@ -514,6 +295,225 @@ The drawings can be extremely rough. They are thinking aids, not finished illust
 - Treat diagrams and matrices as thinking aids, not proof that the resulting structure is complete or correct.
 - Record important discoveries and unresolved questions in the brainstorming document.
 
+## Connect a random stimulus
+
+- **Purpose:** Break fixation by introducing an unexpected association.
+- **Instructions:** Choose an unrelated object, process, natural phenomenon, social practice, or system. Identify several of its distinctive properties or mechanisms. Ask how each might inspire a different approach to the problem. Explain the connection rather than forcing a superficial resemblance.
+- **Suitable situations:** Existing ideas dominate the discussion, analogies keep returning to familiar domains, or idea generation has stalled.
+- **Expected output:** Unexpected mechanisms, possibilities, or combinations worth exploring.
+- **Limitations:** Random associations can produce irrelevant ideas. Keep useful mechanisms, discard superficial connections, and assess feasibility separately.
+
+## Chance, Oracles, and Surrealist Methods
+
+These exercises introduce unexpected material through random draws, symbolic systems, chance procedures, or surrealist constraints.
+
+The randomizer does not know what the project needs. Its purpose is to introduce material the user might not have deliberately selected. The user interprets the result and decides whether any connection is useful.
+
+### Random Association
+
+- **Purpose:** Break fixation by introducing unexpected associations.
+- **Instructions:** Select an unrelated word, object, image, or concept at random. Identify its distinctive properties, mechanisms, or associations. Explore several ways these might connect to the current problem.
+- **Suitable situations:** Existing ideas dominate the discussion, or idea generation has stalled.
+- **Expected output:** Unexpected connections, metaphors, mechanisms, or questions.
+- **Limitations:** Random associations can be irrelevant. Keep useful connections and discard superficial ones.
+
+### Draw a Tarot Card
+
+- **Purpose:** Introduce an archetype, image, tension, or symbolic perspective that may reveal an unexpected approach.
+- **Instructions:** Draw one card. First describe its visible imagery without consulting a guidebook. Identify objects, figures, gestures, relationships, and unusual details. Explore associations between those details and the current problem. Optionally draw a second card and explore the tension or relationship between them. Generate several interpretations rather than settling on one.
+- **Suitable situations:** The discussion feels overly analytical, familiar approaches dominate, or the user wants a symbolic or intuitive prompt.
+- **Expected output:** New perspectives, metaphors, possible approaches, or questions worth exploring.
+- **Limitations:** Card meanings are interpretive, not factual guidance or predictions. Do not impose conventional meanings over the user's own associations. A card does not validate a design decision.
+
+### Consult the I Ching
+
+- **Purpose:** Explore a problem through symbolic patterns of change, tension, and transformation.
+- **Instructions:** Have the user formulate a question about the situation or its development. Generate a hexagram using an appropriate method, such as three-coin casting. Consult a translation of the I Ching. Explore the primary hexagram, its changing lines if present, and the resulting hexagram. Ask which descriptions resonate, which do not, and what they suggest about the problem. Translate useful interpretations into concrete questions or possible approaches.
+- **Suitable situations:** The user wants to examine a problem from a different philosophical perspective, explore change over time, or reflect on competing forces.
+- **Expected output:** Alternative framings, tensions, possible transitions, and questions for further exploration.
+- **Limitations:** The I Ching is a historically significant Chinese divination text, not an empirical forecasting instrument. Do not present its results as predictions or objective instructions. Distinguish the text's traditional interpretation from the user's personal associations. Avoid reducing its philosophical framework to arbitrary keywords.
+
+### Roll a TRPG Oracle
+
+- **Purpose:** Introduce unexpected events, complications, relationships, and possibilities using tabletop roleplaying procedures.
+- **Instructions:** Identify an open question about the idea. Use an oracle table, random event generator, or combinations of dice. Useful formats include:
+  - Action + Theme: Roll two tables and combine the results.
+  - Detail + Descriptor: Generate an unexpected property or characteristic.
+  - Event + Consequence: Introduce a change and explore its implications.
+  - Yes/No + And/But: Challenge an assumption while introducing a complication.
+  - Twist: Randomly alter an existing approach.
+
+  Interpret the result in the context of the project. Generate multiple possible connections before deciding whether any are useful.
+- **Suitable situations:** The discussion needs surprises, complications, new relationships, or unexpected developments. Particularly useful for systems, narratives, and worldbuilding.
+- **Expected output:** Unexpected possibilities, constraints, complications, or conceptual connections.
+- **Limitations:** Oracle results are prompts, not answers. Avoid treating narrative-oriented results as inherently applicable to technical or real-world problems. Discard irrelevant results.
+
+### Bibliomancy
+
+- **Purpose:** Generate unexpected associations from existing written material.
+- **Instructions:** Choose a book or other substantial text. Open it at random and select a word, sentence, or passage without searching for a particular answer. Identify its imagery, concepts, relationships, and implications. Explore several ways these might connect to the current problem. Optionally repeat with a different text.
+- **Suitable situations:** The user is stuck in familiar associations or wants an unusual source of inspiration.
+- **Expected output:** Unexpected metaphors, questions, themes, and possible approaches.
+- **Limitations:** The selected passage has no privileged knowledge of the problem. Treat it as a stimulus, not a message or factual authority. Respect copyright when recording or reproducing passages.
+
+### Cut-Up and Collage
+
+- **Purpose:** Disrupt familiar language and conceptual structures through randomized recombination.
+- **Instructions:** Select several short passages, phrases, or concepts from suitable source material. Divide them into fragments and rearrange them randomly. Read the resulting combinations and identify unexpected meanings, relationships, or images. Alternatively, combine fragments from the user's existing notes, requirements, or discarded ideas.
+- **Suitable situations:** The user is trapped in established terminology, familiar narratives, or habitual ways of describing a problem.
+- **Expected output:** Unexpected connections, alternative framings, metaphors, or conceptual directions.
+- **Limitations:** Random combinations can be incoherent. Treat the result as raw material rather than a finished proposal. Track source material and respect copyright.
+
+### Let Chance Choose the Rules
+
+- **Purpose:** Explore possibilities by allowing random procedures to determine selected characteristics of a concept.
+- **Instructions:** Identify several dimensions that can vary, such as order, scale, medium, number of components, interaction style, or constraints. Assign possible values to each dimension. Use dice, coins, cards, or another randomizer to select values. Explore the resulting configuration, including what makes it interesting or impractical. Optionally repeat with different results.
+- **Suitable situations:** The user is over-optimizing a familiar concept, needs unusual constraints, or wants to explore possibilities without choosing every parameter deliberately.
+- **Expected output:** Unexpected configurations, constraints, and approaches.
+- **Limitations:** Randomly selected parameters may be incompatible. Preserve genuine constraints and distinguish arbitrary experimental choices from requirements.
+
+### Take a Psychogeographic Walk
+
+- **Purpose:** Generate ideas through unexpected encounters with the physical environment.
+- **Instructions:** If practical, take a walk through a safe, accessible environment. Use a random direction, turn, landmark, or navigation rule to alter the usual route. Notice found objects, signs, sounds, spatial relationships, and other unexpected details. Record observations and later explore their associations with the project. Alternatively, use a virtual map or random street-view imagery.
+- **Suitable situations:** The user is stuck in abstract thinking, needs sensory inspiration, or wants to encounter unfamiliar material.
+- **Expected output:** Observations, metaphors, environmental constraints, and new associations.
+- **Limitations:** Never compromise safety, accessibility, or the user's energy. A physical walk is optional. The observations are stimuli, not evidence about the project's feasibility.
+
+### Exquisite Corpse
+
+- **Purpose:** Generate surprising combinations by concealing and combining independently created contributions.
+- **Instructions:** For multiple participants, each person contributes a fragment without seeing the full work. This can be a sentence, concept, system component, character, or drawing. Fold or conceal previous contributions before passing the work onward. Reveal the combined result and explore what unexpected relationships emerge. For solo use, write separate fragments, conceal them, and combine them later.
+- **Suitable situations:** Creative projects, worldbuilding, narratives, concept generation, or when deliberate reasoning repeatedly produces predictable results.
+- **Expected output:** Unusual combinations, unexpected concepts, and new directions.
+- **Limitations:** The result may be incoherent. The goal is to discover useful fragments and connections, not to preserve the entire result.
+
+### Interpret a Strange Image
+
+- **Purpose:** Use visual ambiguity and pareidolia to escape familiar conceptual associations.
+- **Instructions:** Select an unfamiliar abstract image, inkblot, cloud formation, unusual photograph, or other ambiguous visual stimulus. Describe what is actually visible first. Then list several things it might resemble. Explore how each interpretation could relate to the current problem. Try deliberately adopting an interpretation different from the first one.
+- **Suitable situations:** The user needs visual inspiration, alternative metaphors, or a break from verbal reasoning.
+- **Expected output:** Visual metaphors, alternative interpretations, and new conceptual connections.
+- **Limitations:** Interpretations are subjective. Do not treat perceived patterns as evidence, diagnoses, or hidden messages.
+
+### Dream Association
+
+- **Purpose:** Explore imagery and associations from dreams as unconventional creative material.
+- **Instructions:** If the user recalls a dream, select an image, event, object, or unusual relationship from it. Describe it and generate several associations. Explore how these associations might suggest a new framing, metaphor, or approach to the project. Do not attempt to impose a universal dream-symbol dictionary.
+- **Suitable situations:** Creative exploration, narrative development, metaphor generation, or when the user spontaneously mentions a relevant dream.
+- **Expected output:** Personal associations, images, metaphors, and conceptual possibilities.
+- **Limitations:** Dream interpretation is subjective. Do not infer hidden psychological truths or treat dreams as predictions. Do not require the user to recall or disclose dreams.
+
+### General safeguards
+
+- Randomness supplies stimuli, not answers.
+- Do not automatically reroll an inconvenient result. Explore it before deciding whether it is useful.
+- Generate multiple interpretations rather than assuming the first association is best.
+- Preserve the user's own interpretation rather than imposing symbolic meanings.
+- Distinguish imaginative possibilities from factual claims and practical recommendations.
+- Discard irrelevant results without forcing a connection.
+- Do not let an oracle, random draw, or symbolic system override the user's goals, constraints, or decisions.
+
+## Altered and Liminal States
+
+These exercises explore unusual states of consciousness that may loosen ordinary patterns of association and produce unexpected ideas. They include sleep-transition states, dream exploration, relaxation, and guided imagery.
+
+The purpose is to create conditions for unusual associations, not to obtain authoritative answers from altered states. Interpretations remain the participant's own, and all resulting ideas should be evaluated normally afterward.
+
+### Hypnagogic Idea Capture (Edison / Dalí Technique)
+
+**Purpose:** Capture unusual associations and spontaneous imagery during the transition from wakefulness into sleep.
+
+**Instructions:**
+1. Choose a question, problem, or creative theme to explore.
+2. Prepare a notebook, pen, or voice recorder so ideas can be captured immediately.
+3. Sit or recline somewhere comfortable where a short nap is appropriate.
+4. Hold a small, lightweight object that makes an audible sound when dropped, such as a small metal or wooden object.
+5. Position a suitable landing surface beneath it so it can fall safely and make a sound without causing injury or damage.
+6. Close your eyes and allow yourself to drift toward sleep.
+7. When the object falls and wakes you, immediately record whatever was passing through your mind. This may include images, fragments of thoughts, strange associations, sensations, or complete ideas.
+8. Repeat if desired, then review the collected material while fully awake.
+
+The object acts as a crude sleep-onset detector: muscle relaxation can cause it to fall and interrupt the transition into deeper sleep.
+
+**Suitable situations:** Creative blocks, problems that seem resistant to ordinary reasoning, exploring unusual associations, and generating surreal or unconventional ideas.
+
+**Expected output:** A collection of hypnagogic images, thoughts, associations, and possible creative directions.
+
+**Limitations:** Hypnagogic material can be incoherent, difficult to remember, or unrelated to the topic. The technique does not guarantee insight. The original 2021 research demonstrated a benefit on a particular mathematical insight task, not every kind of creative problem.
+
+### Targeted Dream Incubation
+
+**Purpose:** Encourage dreams or hypnagogic experiences to incorporate a chosen theme, question, or subject.
+
+**Instructions:**
+1. Select a theme or question to explore.
+2. Reduce it to a short, memorable phrase or image.
+3. Before resting, spend a little time thinking about the theme.
+4. As you relax and approach sleep, gently repeat the phrase or imagine the image.
+5. Allow thoughts and imagery to develop without trying to control every detail.
+6. If you wake during the process, record any dream or mental imagery you remember.
+7. Review the material afterward, looking for unusual connections, metaphors, and possibilities.
+
+**Variation — Auditory Incubation:** Play a short, gentle audio prompt repeating the chosen theme as you approach sleep. More advanced experimental systems, such as Dormio, detect sleep onset and deliver prompts at specific points in the transition into sleep.
+
+**Suitable situations:** Exploring a specific creative theme, developing a story or fictional world, seeking new associations around a problem, or incubating an idea that has become stuck.
+
+**Expected output:** Dream reports, imagery, metaphors, associations, and possible directions related to the chosen theme.
+
+**Limitations:** A theme may not appear in dreams, and any apparent connection may be coincidental. Research on targeted dream incubation is promising but still developing. The original experimental protocol used sleep-onset monitoring and repeated prompts, so simply thinking about a topic before bed is not equivalent to the laboratory procedure.
+
+### Dream Journaling and Free Association
+
+**Purpose:** Use remembered dreams as raw material for creative exploration.
+
+**Instructions:**
+1. Keep a notebook or recording device accessible when waking.
+2. Record whatever you remember before getting distracted by other activities.
+3. Include images, characters, locations, emotions, dialogue, objects, and unusual events.
+4. Do not immediately impose a coherent interpretation.
+5. Choose an interesting detail and write down every association it brings to mind.
+6. Explore how those associations might connect to the current creative project.
+7. Generate several possible interpretations rather than settling on one.
+
+**Suitable situations:** Creative writing, worldbuilding, character development, visual art, metaphor generation, and exploring unusual associations.
+
+**Expected output:** Dream fragments, association chains, metaphors, and potential creative material.
+
+**Limitations:** Dream recall is unreliable, and dreams do not necessarily contain hidden meanings. Treat interpretations as imaginative possibilities rather than factual discoveries.
+
+### Relaxed Mind-Wandering
+
+**Purpose:** Encourage spontaneous associations by temporarily reducing directed attention and deliberate problem-solving.
+
+**Instructions:**
+1. Choose a topic or question to explore.
+2. Find a comfortable, quiet place.
+3. Close your eyes or soften your visual focus.
+4. Relax without trying to solve the problem directly.
+5. Let thoughts, images, memories, and associations arise naturally.
+6. When something interesting appears, follow it without immediately judging its relevance.
+7. Record useful ideas afterward.
+
+**Variation — Incubation Break:** Work on a problem, deliberately put it aside, and engage in a relaxing low-demand activity before returning to it. This allows the problem to leave the foreground of attention.
+
+**Suitable situations:** When deliberate analysis has become repetitive, when ideas are not emerging through direct effort, or when a problem could benefit from incubation.
+
+**Expected output:** Unexpected associations, alternative perspectives, and ideas that may not have emerged through focused reasoning.
+
+**Limitations:** Mind-wandering can become distraction or rumination. A relaxed state does not guarantee useful ideas, and the value of incubation varies with the task and circumstances.
+
+### General Safeguards
+
+- Do not sacrifice normal sleep duration or deliberately induce sleep deprivation to access these states.
+- Prefer short, optional daytime experiments over repeatedly interrupting normal nighttime sleep.
+- Use lightweight, nonhazardous objects and safe surroundings for the hypnagogic capture technique.
+- Avoid methods involving substances or unsafe physiological manipulation.
+- Record experiences before interpreting them.
+- Treat unusual experiences as creative material, not revelations or reliable factual information.
+- Evaluate resulting ideas using ordinary critical reasoning.
+- Stop if an exercise causes distress or interferes with healthy sleep.
+
 ## Exercise selection guidance
 
 Choose according to the current bottleneck:
@@ -523,13 +523,27 @@ Choose according to the current bottleneck:
 | Solution-first or unclear problem | Reframe the need |
 | Existing solutions overlooked | Map what exists |
 | Fixed assumptions | Reverse an assumption |
-| Narrow or repetitive ideas | Connect a random stimulus; Shift perspective |
+| Narrow or repetitive ideas | Shift perspective |
 | Familiar approaches dominate | Borrow an analogy; Shift perspective |
 | Existing concept needs variation | SCAMPER a concept |
 | Complex concept with interacting parts | Decompose and recombine |
 | Hidden requirements or failure conditions | Invent the worst fit |
 | Several promising alternatives | Combine concepts |
 | Repeated ideas or mental fatigue | Incubate and return |
+| Broad topic or connected themes | Mind Map; Lotus Blossom |
+| Many ideas before evaluation | Brainwriting; Freewriting |
+| Independent dimensions or combinations | Morphological Matrix |
+| Sequence, interaction, or experience | Storyboarding |
+| Need questions before answers | Starbursting |
+| Spatial, physical, or visual concept | Brain Sketching |
+| Large, unstructured set of ideas | Affinity Mapping |
+| Familiar ideas or fixation | Random Association; Connect a random stimulus |
+| Symbolic or chance-based prompts | Tarot; I Ching; TRPG Oracle; Let Chance Choose the Rules |
+| Surrealist recombination | Bibliomancy; Cut-Up and Collage; Exquisite Corpse; Interpret a Strange Image |
+| Inspiration from the environment | Psychogeographic Walk (safe, accessible, optional) |
+| Dream material or liminal imagery | Dream Association; Dream Journaling and Free Association |
+| Focused analysis has stalled | Relaxed Mind-Wandering |
+| User specifically wants sleep-transition exploration | Hypnagogic Idea Capture; Targeted Dream Incubation (optional; protect normal sleep and follow safeguards) |
 
 The table is guidance, not a rigid mapping. Select the exercise that addresses the actual bottleneck, and adapt or skip it when the user already has sufficient insight.
 
