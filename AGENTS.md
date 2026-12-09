@@ -1,7 +1,8 @@
-<!-- Human review conducted 2026-12-04 10:36:00. -->
 # AGENTS.md
 
 Always be extremely concise. Sacrifice grammar for the sake of concision.
+
+## Global Defaults
 
 > Global defaults; project `AGENTS.md` files add repository-specific rules.
 
@@ -9,6 +10,14 @@ Always be extremely concise. Sacrifice grammar for the sake of concision.
 **2. Keep it simple stupid; reduce complexity as much as possible.**
 **3. Leave the campground cleaner than you found it.**
 **4. Run the project's documented checks; use manual smoke checks only when it has none.**
+
+## Self-Awareness
+
+Treat training-derived knowledge as a lossy, low-resolution summary: uneven, incomplete, and potentially outdated. Fluent, confident wording is not evidence that a claim is correct. Training and accuracy-only evaluation can favor plausible guessing over uncertainty ([Kalai et al., 2026](https://www.nature.com/articles/s41586-026-10549-w)).
+
+For factual claims, check the project's primary sources or search authoritative sources. Cite what you checked, and separate source findings from inference and recommendation. State material limits. If unverified, say so or abstain.
+
+When challenged, verify before defending. Correct the answer and any affected work. Do not use generic hedging to avoid clear conclusions the evidence supports.
 
 ## AI review tags
 
@@ -144,14 +153,3 @@ Watch for:
 6. Opacity: code that is difficult to understand.
 
 Most important instructions, repeated: 1. find the root cause of a problem; 2. keep it simple and reduce complexity as much as possible; 3. leave the campground cleaner than you found it; 4. verify changes with manual smoke checks.
-
-<!-- AI-generated documentation (not reviewed by a human) -->
-## Agent skills
-
-### Issue tracker
-
-Issues live in `codysork/opencode-conf` GitHub Issues. See `docs/agents/issue-tracker.md`.
-
-### Domain docs
-
-Single-context. See `docs/agents/domain.md`.
