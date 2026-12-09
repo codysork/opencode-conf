@@ -35,6 +35,7 @@ Construct the strongest reasonable argument against a promising idea. Look for w
 ### Rank and Prioritize Options
 
 Compare the remaining options against the established decision criteria. Rank them, explain the most important differences, and identify whether any options are effectively tied. Distinguish between a clear winner and a provisional preference.
+
 ### Evaluate Evidence Quality
 
 Examine the evidence supporting each option or claim. Consider its relevance, reliability, quantity, consistency, and limitations. Distinguish strong evidence from weak evidence and identify where further investigation is warranted.
@@ -67,7 +68,6 @@ Identify the assumption on which an idea depends most heavily. Design a small ex
 ### Make a Provisional Decision
 
 Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
-
 ### Reframe the need
 
 - **Purpose:** Separate the underlying need from an assumed solution.
@@ -386,6 +386,191 @@ The drawings can be extremely rough. They are thinking aids, not finished illust
 - **Suitable situations:** Existing ideas dominate the discussion, analogies keep returning to familiar domains, or idea generation has stalled.
 - **Expected output:** Unexpected mechanisms, possibilities, or combinations worth exploring.
 - **Limitations:** Random associations can produce irrelevant ideas. Keep useful mechanisms, discard superficial connections, and assess feasibility separately.
+
+## Lateral Thinking and Provocation
+
+These exercises deliberately disrupt conventional patterns of thought to reveal possibilities that ordinary reasoning may overlook.
+
+### Random Entry
+
+- **Purpose:** Escape habitual associations by introducing an unrelated starting point.
+- **Instructions:** Select a random word, object, image, or concept. Identify its distinctive properties and associations. Use these as starting points for generating approaches to the current problem. Explore several connections rather than settling on the first.
+- **Suitable situations:** Familiar approaches dominate, idea generation has stalled, or the user needs an unexpected starting point.
+- **Expected output:** Unconventional associations, alternative approaches, and new conceptual directions.
+- **Limitations:** Connections may be superficial or irrelevant. Evaluate the usefulness of resulting ideas separately.
+
+### Provocation
+
+- **Purpose:** Challenge conventional thinking by deliberately introducing an unusual, exaggerated, or seemingly impossible premise.
+- **Instructions:** State a provocative premise that contradicts an established assumption or conventional approach. Explore what would follow if it were true. Identify useful implications, mechanisms, or possibilities that emerge. Translate these into realistic alternatives without assuming the original premise is feasible.
+- **Suitable situations:** Conventional approaches dominate, assumptions are difficult to challenge directly, or the user needs radically different possibilities.
+- **Expected output:** New perspectives, unconventional approaches, and assumptions worth reconsidering.
+- **Limitations:** Provocations are thinking devices, not necessarily viable proposals. Distinguish useful implications from unrealistic premises.
+
+### Challenge Dominant Ideas
+
+- **Purpose:** Identify and question approaches that are treated as obvious, necessary, or inevitable.
+- **Instructions:** Identify the conventional approach or dominant idea surrounding the problem. Ask why it is preferred, what assumptions support it, and whether those assumptions remain valid. Generate alternatives that challenge its underlying principles. Consider whether the conventional approach is genuinely necessary or merely familiar.
+- **Suitable situations:** The discussion repeatedly returns to the same solutions, conventional wisdom is unquestioned, or the user suspects an unnecessarily narrow framing.
+- **Expected output:** Challenged assumptions, alternative approaches, and a clearer understanding of which conventions are justified.
+- **Limitations:** Conventional approaches may exist for good reasons. Challenge them without automatically rejecting them.
+
+### Escape the Obvious
+
+- **Purpose:** Generate alternatives that deliberately avoid the most immediately apparent solution.
+- **Instructions:** Identify the first one or two obvious solutions. Temporarily prohibit their use. Explore how the problem might be addressed without them. Consider fundamentally different mechanisms, workflows, technologies, or approaches. Afterward, compare the alternatives with the obvious solutions.
+- **Suitable situations:** Initial ideas dominate exploration, alternatives resemble minor variations, or the user wants to expand the solution space.
+- **Expected output:** Distinct alternatives and potentially overlooked approaches.
+- **Limitations:** Excluding obvious solutions is temporary. The original approaches may still be the strongest after comparison.
+
+## Systems Thinking
+
+These exercises examine relationships, dependencies, feedback, and interactions within complex systems. They are useful when understanding individual components is insufficient to explain overall behavior.
+
+### Causal Loop Mapping
+
+- **Purpose:** Understand how variables influence one another through reinforcing and balancing feedback loops.
+- **Instructions:**
+  1. Identify the important variables in the system.
+  2. Draw arrows showing causal relationships between them.
+  3. Mark each relationship as positive or negative, indicating whether variables tend to change in the same or opposite directions.
+  4. Identify closed feedback loops.
+  5. Classify loops as reinforcing or balancing.
+  6. Explore how changes to individual variables might affect the wider system.
+- **Suitable situations:** Persistent problems, recurring patterns, complex organizational behavior, and situations where interventions produce unexpected consequences.
+- **Expected output:** A causal map showing important relationships, feedback loops, and potential intervention points.
+- **Limitations:** Causal diagrams represent hypotheses about relationships, not proof of causation. Verify important relationships with evidence.
+
+### Second-Order Thinking
+
+- **Purpose:** Examine indirect consequences and downstream effects rather than evaluating only immediate outcomes.
+- **Instructions:**
+  1. Identify a proposed action or change.
+  2. Describe its immediate consequences.
+  3. Ask what happens because of those consequences.
+  4. Continue exploring subsequent effects.
+  5. Consider unintended consequences, feedback, adaptations, and effects on other parts of the system.
+  6. Identify which consequences are most important and which assumptions require testing.
+- **Suitable situations:** Consequential decisions, system design, policy changes, and interventions that may create unintended effects.
+- **Expected output:** A sequence or map of direct and indirect consequences, including potential risks and opportunities.
+- **Limitations:** Long chains of hypothetical consequences become increasingly uncertain. Distinguish plausible effects from speculative possibilities.
+
+### Dependency Mapping
+
+- **Purpose:** Identify dependencies, prerequisites, relationships, and potential bottlenecks within a system or project.
+- **Instructions:**
+  1. List the important components, tasks, resources, or capabilities.
+  2. Identify which depend on others.
+  3. Represent dependencies using a diagram or directed graph.
+  4. Identify prerequisites, bottlenecks, critical dependencies, and components that can be developed independently.
+  5. Explore what happens when a dependency is unavailable, delayed, or changed.
+- **Suitable situations:** Complex projects, technical architecture, implementation planning, troubleshooting, and systems with interacting components.
+- **Expected output:** A dependency map showing relationships, prerequisites, bottlenecks, and potential failure points.
+- **Limitations:** Dependencies may be conditional, indirect, or poorly understood. Validate important relationships rather than assuming the diagram is complete.
+
+### Boundary Examination
+
+- **Purpose:** Determine which elements, stakeholders, variables, and environmental factors belong within the scope of a problem.
+- **Instructions:**
+  1. Define the current problem boundary.
+  2. Identify what is included and excluded.
+  3. Examine whether excluded elements significantly influence the problem.
+  4. Consider alternative boundaries at different levels of abstraction.
+  5. Explore how expanding or narrowing the boundary changes the problem and its possible solutions.
+- **Suitable situations:** Complex problems, unclear project scope, recurring problems that resist local solutions, or situations involving external dependencies.
+- **Expected output:** A clearer system boundary, relevant external influences, and alternative problem scopes.
+- **Limitations:** Expanding the boundary indefinitely makes analysis impractical. Choose a scope appropriate to the decision being made.
+
+## Research and Investigation
+
+These exercises improve the quality of investigations by making uncertainty explicit, testing competing explanations, and evaluating evidence systematically.
+
+### Source Triangulation
+
+- **Purpose:** Increase confidence in findings by comparing information from independent sources and different evidence types.
+- **Instructions:**
+  1. Identify a claim or question requiring investigation.
+  2. Find multiple relevant sources.
+  3. Examine whether the sources are genuinely independent or repeat information from the same origin.
+  4. Compare their findings, methodologies, assumptions, and limitations.
+  5. Identify areas of agreement, disagreement, and uncertainty.
+  6. Determine whether the combined evidence supports the claim.
+- **Suitable situations:** Consequential factual claims, disputed information, research involving conflicting sources, and decisions that depend on reliable information.
+- **Expected output:** An assessment of how strongly independent evidence supports a finding.
+- **Limitations:** Agreement does not guarantee correctness. Several sources may share the same underlying error, bias, or methodology.
+
+### Search for Disconfirming Evidence
+
+- **Purpose:** Reduce confirmation bias by actively looking for evidence that challenges a favored hypothesis or conclusion.
+- **Instructions:**
+  1. State the current hypothesis or preferred explanation.
+  2. Identify what evidence would weaken or contradict it.
+  3. Search specifically for that evidence.
+  4. Examine alternative explanations and contrary findings.
+  5. Assess whether the original hypothesis remains credible.
+  6. Revise or reject it when the evidence warrants doing so.
+- **Suitable situations:** A promising idea has attracted strong attachment, an explanation seems obvious, or research is producing only supporting evidence.
+- **Expected output:** A more balanced assessment of the hypothesis and a clearer understanding of its weaknesses.
+- **Limitations:** Absence of disconfirming evidence is not necessarily confirmation. The search must be sufficiently broad and methodologically appropriate.
+
+### Build an Evidence Map
+
+- **Purpose:** Organize claims, supporting evidence, contradictory evidence, and unresolved questions into a structured representation.
+- **Instructions:**
+  1. List the important claims or hypotheses.
+  2. Record the evidence supporting each claim.
+  3. Record evidence that challenges or contradicts each claim.
+  4. Identify the source and quality of each piece of evidence.
+  5. Draw connections between claims where one depends on another.
+  6. Highlight unsupported claims, weak links, and unresolved questions.
+- **Suitable situations:** Complex research, competing explanations, technical investigations, and decisions involving multiple interconnected claims.
+- **Expected output:** A structured evidence map showing what is supported, disputed, assumed, or unknown.
+- **Limitations:** A map organizes evidence but does not establish its validity. Assess source quality and relevance separately.
+
+### Identify Knowledge Gaps
+
+- **Purpose:** Determine what is not yet known and what information is necessary to make progress.
+- **Instructions:**
+  1. State the current understanding of the problem.
+  2. List established facts, reasonable interpretations, assumptions, and unknowns.
+  3. Identify which unknowns materially affect the investigation or decision.
+  4. Determine what evidence or information would resolve each important uncertainty.
+  5. Prioritize knowledge gaps according to their significance and the difficulty of investigating them.
+- **Suitable situations:** Research planning, ambiguous problems, incomplete information, and investigations that are becoming unfocused.
+- **Expected output:** A prioritized list of knowledge gaps and possible investigation paths.
+- **Limitations:** Not every unknown needs to be resolved. Avoid unnecessary research into questions that do not affect the outcome.
+
+### Form and Test Hypotheses
+
+- **Purpose:** Turn uncertain explanations into testable propositions that can be evaluated using evidence.
+- **Instructions:**
+  1. State a specific hypothesis about the problem.
+  2. Identify the observations or evidence expected if it is correct.
+  3. Identify observations that would weaken or contradict it.
+  4. Consider alternative hypotheses.
+  5. Design an investigation or experiment that distinguishes between them.
+  6. Examine the results and revise the hypotheses accordingly.
+- **Suitable situations:** Troubleshooting, scientific investigation, technical research, and situations involving several plausible explanations.
+- **Expected output:** Explicit hypotheses, predictions, and a test capable of distinguishing between competing explanations.
+- **Limitations:** A test may be inconclusive or affected by confounding variables. Do not interpret a failure to reject a hypothesis as proof that it is true.
+
+## Implementation, Experimentation, and Learning
+
+These exercises connect conceptual exploration and decision-making to practical implementation. They help turn promising ideas into testable solutions and use feedback to improve them.
+
+### Prototype the Concept
+
+- **Purpose:** Create a minimal representation of an idea that can be examined or tested before committing substantial resources.
+- **Instructions:**
+  1. Identify the most important aspect of the idea that needs to be explored.
+  2. Choose the simplest representation capable of testing it.
+  3. Create a rough prototype, mockup, simulation, model, or demonstration.
+  4. Use it to explore the concept's behavior and limitations.
+  5. Gather observations or feedback.
+  6. Revise the idea based on what was learned.
+- **Suitable situations:** Promising concepts with uncertain feasibility, interface and system design, product development, and ideas that are difficult to evaluate abstractly.
+- **Expected output:** A testable representation, observations, and concrete opportunities for refinement.
+- **Limitations:** A prototype may omit important characteristics of the final solution. 
 
 ## Everyday Activities and Inspiration
 
@@ -814,44 +999,51 @@ Choose according to the current bottleneck:
 
 | Exploration bottleneck | Suitable exercises |
 |---|---|
-| Solution-first or unclear problem | Reframe the need |
-| Existing solutions overlooked | Map what exists |
-| Fixed assumptions | Reverse an assumption |
-| Narrow or repetitive ideas | Shift perspective |
-| Familiar approaches dominate | Borrow an analogy; Shift perspective |
+| Solution-first or unclear need | Reframe the need |
+| Existing solutions or workarounds overlooked | Map what exists |
+| Scope or system boundary unclear | Boundary Examination |
+| Fixed assumptions or dominant conventions | Reverse an assumption; Identify Hidden Assumptions; Challenge Dominant Ideas; Escape the Obvious; Provocation |
+| Narrow, repetitive, or familiar ideas | Shift perspective; Borrow an analogy; Random Association; Random Entry; Connect a random stimulus |
 | Existing concept needs variation | SCAMPER a concept |
-| Complex concept with interacting parts | Decompose and recombine |
+| Complex concept with interacting dimensions | Decompose and recombine; Morphological Matrix |
 | Hidden requirements or failure conditions | Invent the worst fit |
-| Several promising alternatives | Combine concepts |
-| Repeated ideas or mental fatigue | Incubate and return |
+| Several promising ideas need recombination | Combine concepts |
+| Repeated ideas or mental fatigue | Incubate and return; Relaxed Mind-Wandering |
 | Need to rebuild a problem from fundamentals | First-Principles Decomposition |
 | Constraints shape the option space | Constraint-Based Exploration |
-| A consequential factual claim is uncertain | Evidence-Driven Exploration |
-| Outcomes depend on uncertain assumptions | Sensitivity Analysis; Test the Critical Assumption |
-| Need essentials or dealbreakers before comparing | Define Decision Criteria; Screen for Dealbreakers |
-| Need a structured option comparison | Weighted Decision Matrix; Compare Trade-Offs |
-| A promising idea needs stress-testing | Devil's Advocate; Premortem Analysis |
+| Feedback loops or dependencies are unclear | Causal Loop Mapping; Dependency Mapping |
+| Need to anticipate indirect consequences | Second-Order Thinking |
+| Uncertain assumptions strongly affect outcomes | Sensitivity Analysis; Test the Critical Assumption |
+| Competing explanations need testing | Test Competing Explanations; Form and Test Hypotheses |
+| Important unknowns or next investigation unclear | Identify Knowledge Gaps; Identify the Most Informative Next Step |
+| Need a concrete way to examine an idea | Prototype the Concept |
+| Evidence for a consequential claim needs assessment | Evidence-Driven Exploration; Evaluate Evidence Quality; Source Triangulation; Build an Evidence Map |
+| Need to challenge a favored claim or explanation | Search for Disconfirming Evidence |
+| Argument or reasoning is unclear or inconsistent | Map an Argument; Identify Contradictions; Identify Logical Fallacies |
+| A causal claim is uncertain | Distinguish Correlation from Causation |
+| Need to establish success criteria | Define Decision Criteria |
+| Need to screen out unacceptable options | Screen for Dealbreakers |
+| Need to compare criteria and trade-offs | Weighted Decision Matrix; Compare Trade-Offs |
+| Need to rank remaining options | Rank and Prioritize Options |
+| A promising option needs stress-testing | Devil's Advocate; Premortem Analysis |
 | Need a revisable choice based on current evidence | Make a Provisional Decision |
 | Broad topic or connected themes | Mind Map; Lotus Blossom |
 | Many ideas before evaluation | Brainwriting; Freewriting |
-| Independent dimensions or combinations | Morphological Matrix |
-| Sequence, interaction, or experience | Storyboarding |
 | Need questions before answers | Starbursting |
 | Spatial, physical, or visual concept | Brain Sketching |
 | Large, unstructured set of ideas | Affinity Mapping |
-| Familiar ideas or fixation | Random Association; Connect a random stimulus |
+| Sequence, interaction, or experience | Storyboarding |
 | Need low-demand mind-wandering | Take a Shower or Bath; Do a Familiar Household Activity |
 | Need movement and divergent ideas | Go for a Walk or Hike (adapt to the user's capabilities) |
 | Creative exhaustion or loss of curiosity | Take an Artist Date |
 | Need unusual objects, materials, or repurposing ideas | Browse a Thrift Store or Secondhand Shop |
 | Need visual references, techniques, or history | Visit a Museum, Gallery, or Exhibition |
 | Need unfamiliar subjects or research leads | Browse a Bookstore or Library (verify factual claims separately) |
-| Need a change of scenery by car | Go for a Drive (focus on driving; record only when safely stopped) |
-| Symbolic or chance-based prompts | Tarot; I Ching; TRPG Oracle; Let Chance Choose the Rules |
+| Need a change of scenery by car | Go for a Drive (focus on driving; do not brainstorm or record while driving) |
+| Symbolic or chance-based prompts | Draw a Tarot Card; Consult the I Ching; Roll a TRPG Oracle; Let Chance Choose the Rules |
 | Surrealist recombination | Bibliomancy; Cut-Up and Collage; Exquisite Corpse; Interpret a Strange Image |
-| Inspiration from the environment | Psychogeographic Walk (safe, accessible, optional) |
+| Inspiration from the environment | Take a Psychogeographic Walk (safe, accessible, optional) |
 | Dream material or liminal imagery | Dream Association; Dream Journaling and Free Association |
-| Focused analysis has stalled | Relaxed Mind-Wandering |
 | User specifically wants sleep-transition exploration | Hypnagogic Idea Capture; Targeted Dream Incubation (optional; protect normal sleep and follow safeguards) |
 
 The table is guidance, not a rigid mapping. Select the exercise that addresses the actual bottleneck, and adapt or skip it when the user already has sufficient insight.
