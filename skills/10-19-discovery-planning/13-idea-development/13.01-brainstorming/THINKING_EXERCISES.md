@@ -10,9 +10,6 @@ Capture the user's responses, resulting insights, and any decisions in the brain
 
 Do not treat the number of ideas generated as evidence of quality. During divergent exploration, prioritize variety and meaningful differences. Examine feasibility and suitability separately, when appropriate.
 
-### Sensitivity Analysis
-Identify the assumptions or variables that have the greatest influence on an outcome. Change them individually and examine how the results differ.
-
 ## Convergent Thinking Exercises
 
 ### Define Decision Criteria
@@ -32,19 +29,15 @@ List the options and evaluation criteria. Assign importance weights to the crite
 Examine what each option gains and sacrifices. Identify which trade-offs matter most and which are acceptable.
 
 ### Devil's Advocate
+
 Construct the strongest reasonable argument against a promising idea. Look for weaknesses, overlooked risks, and unsupported assumptions.
 
-### Premortem Analysis
+### Rank and Prioritize Options
 
-Imagine that the chosen solution has failed. Work backward to identify plausible causes of failure and ways to prevent them.
+Compare the remaining options against the established decision criteria. Rank them, explain the most important differences, and identify whether any options are effectively tied. Distinguish between a clear winner and a provisional preference.
+### Evaluate Evidence Quality
 
-### Test the Critical Assumption
-
-Identify the assumption on which an idea depends most heavily. Design a small experiment or investigation to test it before committing further resources.
-
-### Make a Provisional Decision
-
-Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
+Examine the evidence supporting each option or claim. Consider its relevance, reliability, quantity, consistency, and limitations. Distinguish strong evidence from weak evidence and identify where further investigation is warranted.
 
 ## Analytical and Investigative Exercises
 
@@ -68,9 +61,11 @@ Identify the assumptions or variables that have the greatest influence on an out
 Imagine that the chosen solution has failed. Work backward to identify plausible causes of failure and ways to prevent them.
 
 ### Test the Critical Assumption
+
 Identify the assumption on which an idea depends most heavily. Design a small experiment or investigation to test it before committing further resources.
 
 ### Make a Provisional Decision
+
 Choose the strongest available option based on current evidence. State what would cause you to reconsider, and treat the decision as revisable when new information appears.
 
 ### Reframe the need
@@ -152,6 +147,32 @@ Choose the strongest available option based on current evidence. State what woul
 - **Suitable situations:** The user is mentally stuck, repeating the same ideas, or has exhausted immediate exploration.
 - **Expected output:** New associations, revised assumptions, or a clearer understanding of the problem.
 - **Limitations:** Incubation does not guarantee insight. It requires time and is not a substitute for research, deliberate exploration, or verification. Do not force a delay when the user wants to continue.
+
+### Identify Hidden Assumptions
+
+List the assumptions underlying a claim, proposal, or problem framing. Separate established facts from things being taken for granted. Examine which assumptions are uncertain and how the conclusions would change if they were false.
+
+### Test Competing Explanations
+
+Develop multiple plausible explanations for an observation or problem. Identify what evidence would support or weaken each explanation. Look for ways to distinguish between explanations rather than simply collecting evidence that supports the first one considered.
+
+### Identify the Most Informative Next Step
+
+Identify the most important unresolved question. Consider which experiment, investigation, observation, or conversation would reduce the most uncertainty. Prefer steps that distinguish between competing possibilities.
+
+## Critical Thinking and Evaluation
+
+### Identify Contradictions
+Look for statements, assumptions, evidence, or conclusions that conflict with one another. Determine whether the contradiction is genuine or whether differences in definitions, context, or scope explain it.
+
+### Distinguish Correlation from Causation
+When two things appear related, consider whether one causes the other, whether both have a common cause, or whether the relationship is coincidental. Identify alternative explanations and what evidence would establish a causal relationship.
+
+### Map an Argument
+Represent an argument by identifying its main conclusion, supporting premises, intermediate conclusions, and underlying assumptions. Show how the individual claims relate and identify unsupported steps in the reasoning.
+
+### Identify Logical Fallacies
+Examine an argument for common errors in reasoning, such as false dilemmas, hasty generalizations, straw man arguments, circular reasoning, and appeals to authority. Explain why the reasoning is flawed rather than merely labeling it.
 
 ## Pen-and-Paper Techniques
 
