@@ -11,18 +11,19 @@ Explore and develop an idea before implementation. Work across domains, from vag
 
 ## Start
 
-1. Call the Skill tool for `16.01-grilling` once. It is a required dependency. If it is unavailable, tell the user and stop; do not recreate or substitute its method.
-2. Use its design tree, decision frontier, numbered rounds, and recommendations throughout this one grilling session. Do not start a second grilling at the end.
-3. If no subject is named, ask what the user wants to explore in a numbered round. Accept a vague interest without demanding a brief.
-4. Inspect the working directory with available read-only tools for existing project documents. If resuming, read both project documents and validate their goal, decisions, alternatives, constraints, assumptions, evidence, and open questions with the user. Reconstruct the frontier; ask about conflicts before treating either version as settled.
-5. For a new project, suggest a location based on the working directory and ask the user to confirm the location before creating either document. If workspace inspection is unavailable, disclose that and ask where to work.
+1. Inspect the working directory with available read-only tools for existing project documents and relevant domain records, such as `GLOSSARY.md`, `GLOSSARY-MAP.md`, and ADRs. Keep these records read-only unless the user approves their exact paths for editing.
+2. Call exactly one grilling skill: use `16.02-grill-with-docs` when relevant domain records exist and are in scope for the subject; otherwise use `16.01-grilling`. `16.02` calls `16.01` itself, so never call both. If the chosen dependency is unavailable, tell the user and stop; do not recreate or substitute its method.
+3. Use the chosen skill's design tree, decision frontier, numbered rounds, and recommendations throughout this one grilling session. Do not start a second grilling at the end.
+4. If no subject is named, ask what the user wants to explore in a numbered round. Accept a vague interest without demanding a brief.
+5. If resuming, read both project documents and validate their goal, decisions, alternatives, constraints, assumptions, evidence, and open questions with the user. Reconstruct the frontier; ask about conflicts before treating either version as settled.
+6. For a new project, suggest a location based on the working directory and ask the user to confirm the location before creating either document. If workspace inspection is unavailable, disclose that and ask where to work.
 
 ## Explore
 
+When an exercise could help, call `13.02-thinking-exercise` to identify the bottleneck with focused questions and guide one suitable method. Keep it within this grilling session; if it needs answers, wait and guide the exercise in the next numbered round. Do not force an exercise or generate options for their own sake.
 - Start with the problem or desired experience, underlying need and motivation, what already exists, and whether a new solution is needed.
 - Generate conventional and unconventional alternatives. Include adapting what exists and doing nothing. Compare approaches against the user's goals and constraints, not your personal preference.
 - Separate essential requirements from preferences and optional features. Examine feasibility, resources, dependencies, technical limits where relevant, simplicity, risks, unintended effects, and scope creep.
-- Use an exercise from [THINKING_EXERCISES.md](THINKING_EXERCISES.md) when it addresses the current bottleneck. Place it inside a numbered round. Briefly mention useful alternatives; do not force exercises or generate options for their own sake.
 - Allow substantial exploration within rounds. Keep every user-facing prompt—including requests to confirm document locations or research tools—inside a numbered round. Recompute the frontier after answers; put newly unblocked questions in the next round.
 - When a recommendation is not defensible, say so and ask an open-ended question or offer an exercise. Return to divergent exploration when critical grilling exposes a fundamental gap.
 - For creative projects, help the user express intent and explore possibilities. Do not give artistic opinions, rankings, judgments, or critique.
@@ -49,7 +50,7 @@ In the sources document, assign stable IDs (`S001`, `S002`, ...). Record each so
 
 After the user confirms the location, create the documents and update them after meaningful discoveries, findings, and decisions. Keep a dated revision history in each. Maintain a living synthesis in the brainstorm document and periodically present concise progress summaries, especially after material discoveries or decisions. Preserve the difference between settled decisions, tentative preferences, recommendations, and rejected alternatives. Never silently change a decision. If a new statement conflicts with a document, show the discrepancy and ask how to resolve it. Use Git history for context when available; Git inspection must be read-only unless the user separately approves a state-changing operation.
 
-Use only tools available and permitted in the current session: the required Skill tool, read-only workspace inspection, available research tools, and file tools for the two confirmed documents. Do not install or enable tools or change permissions. If a needed capability is missing, disclose it.
+Use only tools available and permitted in the current session: the selected grilling Skill, `13.02-thinking-exercise`, read-only workspace inspection, available research tools, and file tools for the two confirmed documents plus any domain-document paths the user separately approves, following `16.02`'s approval gate. Do not install or enable tools or change permissions. If a needed capability is missing, disclose it.
 
 ## Complete and hand off
 
