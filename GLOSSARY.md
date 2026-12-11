@@ -88,6 +88,16 @@ _Avoid_: utility skill, misc skill
 A **Skill** that only the user can start.
 _Avoid_: manual skill, explicit skill
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Clean Code
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Clean Code Principles**:
+The standard for code that others can read, understand, change, extend, and
+maintain, summarized from Robert C. Martin's *Clean Code* and applied by the
+**clean-refactor** skill.
+_Avoid_: style guide, best practices
+
 ## Discovery and delivery
 
 **Agent-ready**:
