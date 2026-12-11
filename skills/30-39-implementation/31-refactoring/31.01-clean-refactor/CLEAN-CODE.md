@@ -1,13 +1,10 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Clean Code Principles
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 This is a practical summary of Robert C. Martin's *Clean Code*, based on
 [wojteklu's summary](https://gist.githubusercontent.com/wojteklu/73c6914cc446146b8b533c0988cf8d29/raw/c7a44d774fc3b09a0d5f0f58888550ba0ac694b9/clean_code.md).
 Use these principles as heuristics, not rigid rules. Project conventions,
 language idioms, behavior-preservation requirements, and scope take precedence.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## General Rules
 
 - Follow standard conventions.
@@ -15,7 +12,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Leave the touched area cleaner than you found it.
 - Find and address root causes.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Design Rules
 
 - Keep configurable data at a high level.
@@ -26,7 +22,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Use dependency injection where it fits the existing design.
 - Follow the Law of Demeter: know only direct dependencies.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Understandability Tips
 
 - Be consistent across similar code.
@@ -36,7 +31,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Avoid logical dependencies between methods.
 - Prefer positive conditionals.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Names Rules
 
 - Choose descriptive, unambiguous, meaningful names.
@@ -44,7 +38,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Replace magic numbers with named constants.
 - Avoid encoded names, such as unnecessary prefixes or type information.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Functions Rules
 
 - Keep functions small and focused on one thing.
@@ -52,7 +45,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Prefer functions without side effects; keep necessary effects explicit.
 - Avoid flag arguments; use distinct functions for distinct behaviors.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Comments Rules
 
 - Prefer clear code over explanatory comments.
@@ -60,7 +52,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Do not add comments to closing braces or keep commented-out code.
 - Use comments to explain intent, clarify code, or warn about consequences.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Source Code Structure
 
 - Separate concepts vertically; keep related code close.
@@ -69,7 +60,6 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Keep lines short, avoid horizontal alignment, and use whitespace meaningfully.
 - Preserve consistent indentation.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Objects and Data Structures
 
 - Hide internal structure; prefer data structures where appropriate.
@@ -79,13 +69,11 @@ language idioms, behavior-preservation requirements, and scope take precedence.
 - Prefer focused functions over passing code to select behavior.
 - Prefer non-static methods when behavior or dependencies belong to an instance.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Tests
 
 - Keep tests readable, fast, independent, and repeatable.
 - Use one assertion per test.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Code Smells
 
 Review for rigidity, fragility, immobility, needless complexity, needless
