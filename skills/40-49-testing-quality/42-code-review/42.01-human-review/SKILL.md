@@ -3,7 +3,7 @@ name: human-review
 description: Prepare a human-review packet for spec files and review AI-generated code or documentation against repository marker rules. Use when reviewing specs, checking AI-generated work, or handing artifacts to a human reviewer; makes no edits unless explicitly approved.
 ---
 
-# Human review workflow
+# Human Review Workflow
 
 Support the human reviewer; never replace their judgment. Gather evidence, report
 findings, and leave decisions to the reviewer. Do not edit reviewed artifacts
