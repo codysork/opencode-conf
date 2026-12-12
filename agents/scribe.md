@@ -46,7 +46,7 @@ permissions:
     effect: ask
   - action: shell
     resource: "*"
-    effect: deny
+    effect: ask
   - action: subagent
     resource: "*"
     effect: ask
