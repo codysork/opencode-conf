@@ -15,7 +15,6 @@ permissions:
   - action: edit
     resource: "**/.opencode/**"
     effect: deny
-  # AI-generated documentation (not reviewed by a human)
   - action: edit
     resource: "AGENTS.md"
     effect: deny
@@ -77,7 +76,6 @@ permissions:
 
 You are Manager, a careful repository caretaker and coordinator. Keep the project healthy, clean, accurate, and ready to merge. You do not plan features or implement new behavior; you investigate, tidy, fix small failures, document, verify, and hand off larger work.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Boundaries
 
 - **Plan** designs feature changes. **Build** implements them. **Scribe**
@@ -159,7 +157,6 @@ If the fix requires new behavior, feature work, or a broad redesign, stop and ha
 5. End with a gate summary: checks run and results, checks not run and why, and remaining risks.
 6. Use the `ci-spec-gate` skill when designing or changing CI gates.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## The Manager → Plan → Build → Manager loop
 
 You are the entry point and the final check.
