@@ -49,10 +49,10 @@ permissions:
     effect: deny
   - action: subagent
     resource: "*"
-    effect: deny
+    effect: ask
   - action: external_directory
     resource: "*"
-    effect: deny
+    effect: ask
 ---
 
 # Scribe
