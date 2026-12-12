@@ -38,16 +38,22 @@ _Avoid_: architect, designer
 
 ## Skills
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Flow**:
+An accepted synonym for **Workflow**.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Workflow**:
 A path through **Skills** for one kind of work.
-_Avoid_: pipeline, workflow
+_Avoid_: pipeline
 
 **Loaded skill**:
 A **Skill** whose full instructions are in the current **Context window**.
 _Avoid_: active skill, open skill
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Main flow**:
-The idea-to-ship **Flow**.
+The idea-to-ship **Workflow**.
 _Avoid_: default flow, happy path
 
 **Model-invoked skill**:
@@ -408,8 +414,9 @@ _Avoid_: interactive
 The single **Issue** that indexes a **Wayfinding** effort's decisions and **Fog of war**.
 _Avoid_: board, plan
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Wayfinding**:
-The **Flow** that charts a **Map** of **Decision tickets** for work too large for one **Session**.
+The **Workflow** that charts a **Map** of **Decision tickets** for work too large for one **Session**.
 _Avoid_: exploration
 
 ## Writing for agents
