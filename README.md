@@ -18,10 +18,11 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## Agents
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
 | [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and hands feature work to Plan or Build. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
-| [meta](agents/meta.md) | Changes this repo's AGENTS.md and OpenCode configuration safely. | Reads applicable files, plans scoped edits, requests approval, and verifies only allowed paths changed. | Creating or updating agents, skills, commands, permissions, and instruction files. |
+| [scribe](agents/scribe.md) | Writes specifications and documentation, comments, and approved OpenCode configuration. | Edits approved docs, specs, comments/docstrings, and agent-environment configuration after impact review. | Standalone docs/specs, comments, `AGENTS.md`, and OpenCode configuration. |
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 ## 00-09 System

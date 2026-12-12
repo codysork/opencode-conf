@@ -14,12 +14,18 @@ A small, predictable set of agents is easier to understand and maintain than a l
 
 The setup stays minimal:
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 - **Manager** — housekeeping, debugging, documentation, quality gates, and final verification. Entry point of the loop.
 - **Plan** — designs changes.
 - **Build** — implements changes.
-- **Meta** — changes OpenCode configuration: `AGENTS.md` files and `.opencode/` files.
+- **Scribe** — handles standalone specifications and documentation, source comments/docstrings, and approved `AGENTS.md` and OpenCode configuration changes.
 
-The working loop is **Manager → Plan → Build → Manager**: Manager finds and scopes work, Plan designs, Build implements, and Manager verifies and closes the loop. Handoffs are human-switched.
+<!-- AI-generated documentation (not reviewed by a human) -->
+The working loop remains **Manager → Plan → Build → Manager**: Manager finds
+and scopes work, Plan designs, Build implements, and Manager verifies and
+closes the loop. Scribe is a separate primary agent, selected only by
+deliberate user choice; Manager tells the user to switch rather than launching
+Scribe.
 
 ## Success looks like
 
@@ -29,8 +35,9 @@ The working loop is **Manager → Plan → Build → Manager**: Manager finds an
 
 ## Boundaries
 
-- Manager does not plan features, implement new behavior, or change OpenCode configuration.
+<!-- AI-generated documentation (not reviewed by a human) -->
+- Manager does not plan features, implement new behavior, or edit `AGENTS.md` or OpenCode configuration.
 - Plan does not implement.
 - Build does not plan or perform final verification.
-- Meta only changes OpenCode configuration.
+- Scribe may change OpenCode behavior only with per-file approval and an impact review; application-code behavior remains out of scope.
 - Manager asks before edits and shell commands; destructive Git actions stay denied.

@@ -26,9 +26,11 @@ _Avoid_: developer, coder
 The **Agent** responsible for housekeeping, verification, and the final check.
 _Avoid_: orchestrator, supervisor
 
-**Meta**:
-The **Agent** responsible for OpenCode configuration.
-_Avoid_: config agent, admin
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Scribe**:
+The **Agent** responsible for standalone specifications and documentation,
+source comments/docstrings, and approved OpenCode configuration.
+_Avoid_: writer, config agent
 
 **Plan**:
 The **Agent** responsible for design.
