@@ -21,19 +21,18 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## Agents
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
 | [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and routes substantive implementation to Builder and Reviewer. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
-| `builder` (`~/.config/opencode/agents/builder.md`) | Implements application code from a ready handoff. | Reads project instructions and specs, edits application code, and runs documented checks including the full test suite when available. | Approved implementation work. |
-| `reviewer` (`~/.config/opencode/agents/reviewer.md`) | Independently reviews substantive Builder work. | Reports findings first; after approval, fixes defects or refactors application code. Uses a different manually selected model. | Substantive implementation reviews and approved fixes. |
 | [scribe](agents/scribe.md) | Writes specifications and documentation, comments, and approved OpenCode configuration. | Edits approved docs, specs, comments/docstrings, and agent-environment configuration after impact review. | Standalone docs/specs, comments, `AGENTS.md`, and OpenCode configuration. |
+| [tester](agents/tester.md) | Writes behavior tests from ready handoffs. | Writes one behavior test per agreed slice, confirms its expected failure, and hands off to Builder. | Testable behavior that should be verified before implementation. |
+| [builder](agents/builder.md) | Implements application code from a ready handoff. | Reads project instructions and specs, edits application code, and runs documented checks including the full test suite when available. | Approved implementation work. |
+| [reviewer](agents/reviewer.md) | Independently reviews substantive Builder work. | Reports findings first; after approval, fixes defects or refactors application code. Uses a different manually selected model. | Substantive implementation reviews and approved fixes. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
-The Builder and Reviewer paths above are global profile locations. Verify
-discovery from each target project with `opencode debug agents`. Manager remains
-the configured default; do not disable built-in Build until Manager is
-discovered wherever that default is expected.
+The links above point to profile files in this repository. Verify discovery
+from each target project with `opencode debug agents`. Manager remains the
+configured default; do not disable built-in Build until Manager is discovered
+wherever that default is expected.
 
 ## 00-09 System
 
