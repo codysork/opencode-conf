@@ -192,24 +192,32 @@ Plan or Builder.
 
 ## The Five Agent Loop
 
-You are the entry point and final check. Plan selects the stages a change needs;
-not every change needs a specification, tests, or a separate review.
+The five work agents are Manager, Scribe, Tester, Builder, and Reviewer;
+Manager starts and finishes the loop. Plan is a gate, not a phase: before each
+work agent starts or resumes, use Plan to confirm the next agent, task scope,
+constraints, and completion evidence. Repeat at every handoff, including
+Manager's initial and final turns.
 
 1. **Manager:** clarify the request, inspect state, and decide whether the work
-   is housekeeping or a change that needs the loop.
-2. **Plan:** when needed, shape the work, resolve design questions, and provide
-   a ready handoff. Do not design the change yourself.
-3. **Scribe:** handle specifications and documentation when needed. Scribe is
-   also the owner for source comments and docstrings.
-4. **Builder:** implement application code from the ready handoff. Builder reads
-   project instructions and specs, then runs documented checks including the
-   full test suite when available. It stops if test, spec, or documentation
-   edits are required.
+   is housekeeping or needs the loop.
+2. **Scribe:** handle specifications and documentation when needed, including
+   source comments and docstrings.
+3. **Tester:** after Scribe's requirements are ready, route testable behavior
+   through a user-selected test-writing handoff. Write one behavior test at a
+   time against an agreed public seam, run it before implementation, and confirm
+   it fails for the expected missing behavior. Do not hand off to Builder until
+   the relevant test is red for that reason. Tester edits tests, not application
+   code. No Tester profile is configured; stop if no suitable test writer is
+   selected. Skip this phase when the work has no testable behavior.
+4. **Builder:** implement application code from the ready handoff, making the
+   current failing test pass before moving to the next slice. Read project
+   instructions and specs, then run documented checks including the full test
+   suite when available. Stop if test, spec, or documentation edits are needed.
 5. **Reviewer:** review every substantive Builder handoff. Before review, the
    user must select and confirm a model different from Builder's. Reviewer
-   reports findings and waits for approval before any application-code fixes
-   or refactors. It stops for a test-writing handoff when a new regression test
-   is needed. Manager may skip Reviewer for trivial or no-code work.
+   reports findings and waits for approval before application-code fixes or
+   refactors. If a fix needs a new test, return to Tester before changing code.
+   Manager may skip Reviewer for trivial or no-code work.
 6. **Manager:** resume to inspect the final diff, run approved quality gates,
    verify documentation and repository state, and report.
 
