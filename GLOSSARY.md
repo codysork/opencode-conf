@@ -2,7 +2,6 @@
 
 The shared language for this OpenCode configuration: the agents, skills, and workflows used to make software.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Organization
 
 The glossary is organized into **Platform**, **Agents**, and **Skills**, followed by topic sections in alphabetical order. Entries within each section are alphabetical.
@@ -56,20 +55,13 @@ _Avoid_: writer, config agent
 
 ## Skills
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Flow**:
 An accepted synonym for **Workflow**.
-
-<!-- AI-generated documentation (not reviewed by a human) -->
-**Workflow**:
-A path through **Skills** for one kind of work.
-_Avoid_: pipeline
 
 **Loaded skill**:
 A **Skill** whose full instructions are in the current **Context window**.
 _Avoid_: active skill, open skill
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Main flow**:
 The idea-to-ship **Workflow**.
 _Avoid_: default flow, happy path
@@ -114,10 +106,12 @@ _Avoid_: utility skill, misc skill
 A **Skill** that only the user can start.
 _Avoid_: manual skill, explicit skill
 
-<!-- AI-generated documentation (not reviewed by a human) -->
+**Workflow**:
+A path through **Skills** for one kind of work.
+_Avoid_: pipeline
+
 ## Clean Code
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Clean Code Principles**:
 The standard for code that others can read, understand, change, extend, and
 maintain, summarized from Robert C. Martin's *Clean Code* and applied by the
@@ -432,7 +426,6 @@ _Avoid_: interactive
 The single **Issue** that indexes a **Wayfinding** effort's decisions and **Fog of war**.
 _Avoid_: board, plan
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Wayfinding**:
 The **Workflow** that charts a **Map** of **Decision tickets** for work too large for one **Session**.
 _Avoid_: exploration
