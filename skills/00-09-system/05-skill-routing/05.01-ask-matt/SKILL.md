@@ -4,7 +4,6 @@ description: Routes a request to the matching skill or flow in this repo. Use wh
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Ask Matt
 
 You don't remember every skill, so ask.
