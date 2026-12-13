@@ -18,9 +18,23 @@ _Avoid_: IDE, editor
 A named OpenCode persona with one job and one set of permissions.
 _Avoid_: bot, assistant, model
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Build**:
-The **Agent** responsible for implementation.
-_Avoid_: developer, coder
+OpenCode's built-in `build` **Agent**, distinct from this configuration's
+custom **Builder**.
+_Avoid_: Builder
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Builder**:
+The global custom `builder` **Agent** that implements application code from a
+ready handoff; it does not edit tests, specifications, or documentation.
+_Avoid_: Build, coder
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Reviewer**:
+The global custom `reviewer` **Agent** that reviews substantive Builder work
+and may fix approved defects or refactor application code.
+_Avoid_: Build, Builder
 
 **Manager**:
 The **Agent** responsible for housekeeping, verification, and the final check.

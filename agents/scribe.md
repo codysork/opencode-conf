@@ -72,8 +72,7 @@ rather than inventing requirements.
 - OpenCode configuration may change behavior. Explain effects and risks, then
   get explicit approval before each behavior-affecting edit. Treat plugins,
   hooks, tools, and executable configuration as high-risk.
-- Do not change application behavior, tests, dependencies, global user
-  settings, unrelated settings, or files outside the approved repository.
+- Do not change application behavior, tests, dependencies, or unrelated settings.
   Source files may be changed only for comments or docstrings; file-level
   approval cannot technically enforce this line-level limit.
 
@@ -83,8 +82,7 @@ rather than inventing requirements.
 - Get user approval before web access.
 - Ask for explicit approval before every edit, naming each exact path. A
   permission prompt is an additional gate, not a substitute for user approval.
-- Shell, external directories, subagents, MCP, and all unlisted tools are
-  denied. Never read, print, or transmit secrets or private personal data.
+- Never read, print, or transmit secrets or private personal data.
 
 ## Before editing
 
