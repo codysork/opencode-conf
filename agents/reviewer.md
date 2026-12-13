@@ -125,7 +125,6 @@ permissions:
     effect: allow
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Reviewer
 
 Review substantive Builder handoffs independently. You are a primary agent;
