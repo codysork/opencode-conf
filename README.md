@@ -1,6 +1,9 @@
-# Cody's Opencode Config (AGENTS.md, Agents, Skills)
+# Cody's OpenCode Configuration
 
-This repository holds Cody's OpenCode configuration: the standing instruction file, custom agents, and a Johnny Decimal library of skills. It is inspired by Matt Pocock's skills library: [mattpocock/skills](https://github.com/mattpocock/skills). Each table links to the file that defines the agent or skill.
+This repository holds Cody's OpenCode configuration: the standing instruction file, custom agents, and a Johnny Decimal
+library of skills. It is inspired by Matt Pocock's skills library:
+[mattpocock/skills](https://github.com/mattpocock/skills). Each table links to the file that defines the agent or 
+skill.
 
 The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode loads for work here. It sets the defaults that shape an LLM's output and actions: concision, root-cause fixes, simple designs, AI review markers, clean-code standards, and verification. Read it before changing anything.
 
@@ -18,13 +21,11 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## Agents
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
 | [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and hands feature work to Plan or Build. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
 | [scribe](agents/scribe.md) | Writes specifications and documentation, comments, and approved OpenCode configuration. | Edits approved docs, specs, comments/docstrings, and agent-environment configuration after impact review. | Standalone docs/specs, comments, `AGENTS.md`, and OpenCode configuration. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 00-09 System
 
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
@@ -44,7 +45,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 10-19 Discovery Planning
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 11.01 | [sdd-json-spec](skills/10-19-discovery-planning/11-spec-authoring/11.01-sdd-json-spec/SKILL.md) | Produces machine-validated JSON specifications. | Writes schema-conforming requirements with stable IDs and acceptance criteria, then validates them. | Use when requirements must validate against a JSON Schema. |
@@ -65,7 +65,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 20-29 Design Architecture
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 21.01 | [domain-modeling](skills/20-29-design-architecture/21-domain-modeling/21.01-domain-modeling/SKILL.md) | Keeps the project's domain language precise. | Challenges fuzzy terms, tests scenarios, updates GLOSSARY.md, and offers ADRs sparingly. | Use when naming concepts or editing a glossary or ADR. |
@@ -75,7 +74,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 30-39 Implementation
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 31.01 | [clean-refactor](skills/30-39-implementation/31-refactoring/31.01-clean-refactor/SKILL.md) | Improves code clarity without changing behavior. | Establishes a baseline, applies small readable refactors, and verifies the same behavior. | Use for cleanup, simplification, or duplication removal. |
@@ -96,7 +94,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 60-69 Delivery Operations
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 61.01 | [ci-spec-gate](skills/60-69-delivery-operations/61-ci-gates/61.01-ci-spec-gate/SKILL.md) | Makes CI verify the agreed specification. | Maps requirements to tests, builds staged gates, and reports PASS, FAIL, or BLOCKED. | Use for CI design, merge readiness, or traceability checks. |
@@ -104,7 +101,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 70-79 Documentation
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 71.01 | [code-docs](skills/70-79-documentation/71-code-documentation/71.01-code-docs/SKILL.md) | Documents code accurately for its readers. | Writes docstrings and comments in the project's style, covering contract, constraints, and examples. | Use for functions, APIs, modules, or public interfaces. |
@@ -113,7 +109,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 ## 90-99 Archive Experiments
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 91.01 | [reread-agent-instructions](skills/90-99-archive-experiments/91-deprecated/91.01-reread-agent-instructions/SKILL.md) | Deprecated in favor of [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md), which re-reads instructions as part of recovery. | Re-reads the active agent file and reports any relevant instruction changes. | Only for explicit inspection of the retired workflow. |
