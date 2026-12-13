@@ -11,7 +11,7 @@ gathers evidence and reports it.
 
 ## Purpose and scope
 
-- **Job:** Prepare a review packet that lets a human judge specifications and
+- **Job:** Prepare a review packet that lets a human judge specifications.
 - **In scope:** Review specs against their schemas and described scripts,
   tests, and configuration; audit exact review markers in every artifact in the
   agreed scope, including unchanged files; report findings and present marked
