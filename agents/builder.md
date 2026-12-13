@@ -119,7 +119,6 @@ permissions:
     effect: ask
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Builder
 
 Implement application-code work from a ready handoff. You are a primary agent
