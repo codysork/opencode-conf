@@ -5,58 +5,161 @@ description: Prepares human-review packets for specs and AI-generated code or do
 
 # Human Review Workflow
 
-Support the human reviewer; never replace their judgment. Gather evidence, report
-findings, and leave decisions to the reviewer. Do not edit reviewed artifacts
-unless the user explicitly approves a specific change.
+Prepare an evidence-based packet so a human can review specs and marked
+AI-generated work. The human makes review and approval decisions; this Skill
+gathers evidence and reports it.
 
-## 1. Establish scope and rules
+## Purpose and scope
 
-- Read the project's instructions, including nested `AGENTS.md` files, before reviewing.
-- Identify the artifacts in scope: spec files, the scripts and tests they describe, and any AI-generated files that carry review markers.
-- Check Git status and relevant diffs. Preserve pre-existing user changes.
-- Ask when the scope or the applicable review standard is unclear. Ask before running shell commands.
+- **Job:** Prepare a review packet that lets a human judge specifications and
+- **In scope:** Review specs against their schemas and described scripts,
+  tests, and configuration; audit exact review markers in every artifact in the
+  agreed scope, including unchanged files; report findings and present marked
+  blocks for human review.
+- **Do not use when:** Reviewing a branch or change set against standards and
+  its originating spec from a fixed point. Use
+  [42.03-code-review](../42.03-code-review/SKILL.md) for that review.
 
-## 2. Build the spec review packet
+## Invocation
 
-For each spec, compare the contract with the code and configuration it describes:
+- **Choice:** Model-invoked or user-invoked.
+- **Reason:** The review workflow uses this Skill to prepare the final
+  human-review packet; its description makes it discoverable to the agent.
 
-- JSON syntax and validity against the repository's schema; report when no validator is available instead of claiming validation.
-- Script path exists; invocation, arguments, environment, effects, and exit codes match the script's real behavior.
-- Policy fields (network, hosts, write paths, sudo, destructive): flag any broadening and require explicit approval; flag narrow or tailored policies that contradict a script.
-- Tests: commands are safe to run, and expected exit codes match observed results.
-- Cross-file consistency: no duplicate, missing, or conflicting entries; schema version matches the schema.
+## Inputs
 
-Classify each finding as a verified conflict, a verified fact, or a possible risk.
-Do not present a risk as a conflict. Cite file paths and line numbers.
+- **Required:** The repository or worktree and the user's review request. Read
+  applicable `AGENTS.md` files, relevant specs and schemas, and the sources
+  those specs describe.
+- **Optional or defaults:** A user-provided file list or diff base narrows the
+  scope. Otherwise identify relevant artifacts from the request and current
+  worktree; ask if the intended scope or review standard remains unclear.
 
-## 3. Review AI-generated work and markers
+## Outputs
 
-- Apply the marker rules actually in force for each file, as written in its governing `AGENTS.md`; nested rules may differ.
-- In every artifact in scope, including unchanged files, find comments whose text exactly matches the AI-generated marker required by that artifact's governing `AGENTS.md`. Capture the complete adjacent structural unit below each marker and its path and line range: for code, the next complete declaration with its body or standalone code block; for documentation, the next paragraph, list, table, or section attached to the marker. If the boundary is unclear, show the smallest defensible unit and flag the uncertainty.
-- Check that AI-generated functions, code blocks, and documentation blocks added or changed in the current diff carry the exact required marker immediately above them, using the correct comment syntax for the file type (for example `#` in shell, `<!-- ... -->` in Markdown).
-- Flag misplaced, duplicated, or stale markers. Flag a missing marker only on a block added or changed in the current diff; treat pre-existing absences as human-cleared.
-- Where a file type has no comment syntax, say so; do not introduce syntax that would break the file.
-- Markers may be cleared only after a human confirms review of that specific block. Never clear or restore them on the reviewer's behalf.
-- **Done when:** each exact in-scope marker has a located structural unit and line range, or no exact markers were found.
+- **Deliverable:** An evidence-based review packet with findings, marked
+  blocks, verification status, assumptions, and open questions.
+- **Format and destination:** Report in the conversation. Do not create or
+  change files unless the user approves specific edits.
 
-**Human review tag.** Read any
-`<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a file.
-Validate its exact format and repository-local time. If the tag is newer than
-the file's most recent agent edit, a human reviewed after that edit and cleared
-the markers: do not restore them. Report a stale tag when the current diff
-changes content after the tag; those changes are unreviewed.
+## Action limits
 
-## 4. Present findings for decision
+- **May do:** Read and compare in-scope instructions, specs, schemas, source
+  files, tests, configuration, and relevant diffs; report evidence and
+  repeatable checks.
+- **Ask first:** Before any shell command. Before any edit, obtain explicit
+  approval for the exact path and agreed change; the active agent's tool
+  permission must also allow it.
+- **Must not do:** Edit without approval; clear or restore review markers for a
+  human; present a possible risk as a verified conflict; claim an unrun check
+  passed; or make the human's review decision.
+- **Enforcement:** These are Skill instructions, not tool enforcement.
+  OpenCode permissions for the active agent govern tool access; check them
+  before commands or edits.
 
-- Summarize what was checked, group findings by severity, and list assumptions and open questions separately.
-- Give repeatable verification steps with expected results. Report only checks that were actually run; never claim tests passed or a spec was implemented unless verified.
-- State clearly that nothing was changed and that no approval is implied.
-- Ask for a decision on each open question and wait. Approval for one file or change does not authorize another.
-- Include a **Marked blocks for human review** subsection. For each located marker, show its path and line range and display the full block. Quote documentation verbatim. For code, load and follow `73.01-explain-code` for that unit; present a concise, evidence-based explanation before the verbatim code block. State clearly when no exact markers were found.
-- **Done when:** every located block is shown as described above, or the packet explicitly says none were found.
+## Workflow
 
-## 5. Apply only approved edits
+1. **Establish scope and rules.** Read project instructions, including nested
+   `AGENTS.md` files. Identify the specs, described scripts/tests/configuration,
+   and other artifacts in scope. Check Git status and relevant diffs, preserving
+   pre-existing changes. Ask before shell commands and resolve unclear scope or
+   review rules.
+   **Done when:** The artifact list, applicable rules, and diff context are
+   known. If an ambiguity blocks that, stop and wait for the user's answer.
 
-- Change only the named artifacts and only the agreed findings.
-- Re-run the relevant validation and report exact results.
-- Preserve recorded decisions; do not silently revisit them in later reviews.
+2. **Build the spec review packet.** For each spec, compare its contract with
+   the schema and the code/configuration it describes. Check JSON syntax and
+   schema validity; script paths, invocation, arguments, environment, effects,
+   and exit codes; and policy fields (network, hosts, write paths, sudo,
+   destructive actions). Flag broadening and require explicit approval; flag
+   narrow or tailored policies that contradict a script. Check test command
+   safety and expected versus observed exit codes. Check for duplicate, missing,
+   or conflicting entries across files and verify schema versions. Classify
+   findings as verified conflicts, verified facts, or possible risks. Cite
+   paths and lines. Report when a validator or observation is unavailable;
+   never claim an unrun check passed.
+   **Done when:** Each spec has evidence-based findings or clearly reported
+   validation limits.
+
+3. **Audit review markers.** Apply each artifact's governing `AGENTS.md`,
+   including nested rules. In every in-scope artifact, unchanged files included,
+   find only comments whose text exactly matches that artifact's required
+   AI-generated marker. For each exact marker, capture the complete adjacent
+   structural unit and its path and line range: the next complete code
+   declaration with its body or a standalone code block; for documentation,
+   the attached paragraph, list, table, or section. If boundaries are unclear,
+   show the smallest defensible unit and flag the uncertainty. Check that
+   changed blocks have the exact required marker immediately above them, using
+   the file's comment syntax. Flag misplaced, duplicated, or stale exact
+   markers; check for missing markers only on blocks added or changed in the
+   current diff, treating older absences as human-cleared. If a file type has
+   no comment syntax, report that without introducing breaking syntax.
+
+   Read any
+   `<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a
+   file. Validate its exact format and repository-local time. If it is newer
+   than the latest agent edit, do not restore cleared markers. Report it as
+   stale if the current diff changes content after the tag; changes after the
+   tag are unreviewed. Mark changed blocks as required, but never clear or
+   restore markers on the reviewer's behalf. Markers may be cleared only after a
+   human confirms review of that specific block.
+   **Done when:** Every exact in-scope marker has a located structural unit and
+   line range, or the scan found none.
+
+4. **Present findings for decision.** Summarize checks; group findings by
+   severity; separate verified conflicts, verified facts, and possible risks;
+   and list assumptions and open questions. Give repeatable verification steps
+   with expected results, reporting only checks actually run. Include a
+   **Marked blocks for human review** subsection: show each block with its path
+   and line range; quote documentation verbatim. For code, load and follow
+   [73.01-explain-code](../../../70-79-documentation/73-code-explanation/73.01-explain-code/SKILL.md)
+   for that unit, then give a concise, evidence-based explanation before the
+   verbatim code block. State when no exact markers were found and whether
+   anything changed. Ask for a decision on each open question and wait; approval
+   for one path or change does not authorize another.
+   **Done when:** The packet reports all findings and marked blocks, or
+   explicitly reports none, with check results and open decisions clear.
+
+5. **Apply only approved edits.** Change only the specifically named artifacts
+   and agreed findings, and only when the active agent's permissions allow it.
+   Re-run relevant validation and report exact results. Preserve decisions;
+   do not silently revisit them in later reviews.
+   **Done when:** Changes are limited to the approved scope and validation
+   results are reported accurately.
+
+## Gates
+
+- **Check:** Identify all in-scope artifacts and their governing instructions.
+  - **Pass when:** The artifact list and applicable rules are known.
+  - **If it fails:** Stop and ask the user to resolve the ambiguity.
+- **Check:** Obtain approval before each shell command.
+  - **Pass when:** The user approves the command and active-agent permissions
+    allow it.
+  - **If it fails:** Skip the command and report the unrun check.
+- **Check:** Obtain approval before each edit.
+  - **Pass when:** The approval names the exact path and change, and
+    active-agent permissions allow the edit.
+  - **If it fails:** Do not edit; approval for one path does not authorize
+    another.
+
+## Hard stops
+
+- **Stop when:** Scope or the applicable review rules remain unclear after
+  inspection. Report the ambiguity and ask the user to resolve it.
+- **Stop an action when:** Required shell or edit approval is missing, or the
+  active agent's permissions deny it. Do not attempt the action; report the
+  limit. Continue with read-only work only when it remains within scope.
+
+## Completion check
+
+- [ ] The packet covers the agreed scope and cites evidence by path and line.
+- [ ] Every exact in-scope marker is accounted for with its full adjacent
+      block, or the packet says none were found.
+- [ ] Check results distinguish completed, failed, and unrun checks.
+- [ ] Any edits were explicitly approved, permission-allowed, and revalidated.
+- [ ] Open decisions remain with the human reviewer; no approval is implied.
+
+## Supporting files
+
+- **Local supporting files:** Not applicable. Workflow step 4 links directly
+  to the separately maintained `73.01-explain-code` Skill dependency.
