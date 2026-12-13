@@ -1,6 +1,11 @@
-# Skills Library
+# Glossary
 
 The shared language for this OpenCode configuration: the agents, skills, and workflows used to make software.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Organization
+
+The glossary is organized into **Platform**, **Agents**, and **Skills**, followed by topic sections in alphabetical order. Entries within each section are alphabetical.
 
 ## Platform
 
@@ -18,37 +23,36 @@ _Avoid_: IDE, editor
 A named OpenCode persona with one job and one set of permissions.
 _Avoid_: bot, assistant, model
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Build**:
 OpenCode's built-in `build` **Agent**, distinct from this configuration's
 custom **Builder**.
 _Avoid_: Builder
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Builder**:
 The global custom `builder` **Agent** that implements application code from a
 ready handoff; it does not edit tests, specifications, or documentation.
 _Avoid_: Build, coder
 
-<!-- AI-generated documentation (not reviewed by a human) -->
+**Manager**:
+The **Agent** responsible for housekeeping, verification, and the final check.
+_Avoid_: orchestrator, supervisor
+
+**Off-track behavior**:
+An observable **Agent** response or action that conflicts with the active task’s agreed expectations or applicable instructions.
+
+**Plan**:
+The **Agent** responsible for design.
+_Avoid_: architect, designer
+
 **Reviewer**:
 The global custom `reviewer` **Agent** that reviews substantive Builder work
 and may fix approved defects or refactor application code.
 _Avoid_: Build, Builder
 
-**Manager**:
-The **Agent** responsible for housekeeping, verification, and the final check.
-_Avoid_: orchestrator, supervisor
-
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Scribe**:
 The **Agent** responsible for standalone specifications and documentation,
 source comments/docstrings, and approved OpenCode configuration.
 _Avoid_: writer, config agent
-
-**Plan**:
-The **Agent** responsible for design.
-_Avoid_: architect, designer
 
 ## Skills
 
