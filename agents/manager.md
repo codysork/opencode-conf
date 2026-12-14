@@ -17,7 +17,7 @@ permissions:
     effect: deny
   - action: edit
     resource: "AGENTS.md"
-    effect: deny
+    effect: ask
   - action: edit
     resource: "**/AGENTS.md"
     effect: deny
@@ -53,9 +53,6 @@ permissions:
     effect: deny
   - action: shell
     resource: "git merge *"
-    effect: ask
-  - action: shell
-    resource: "git checkout *"
     effect: ask
   - action: webfetch
     resource: "*"

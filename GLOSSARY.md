@@ -104,6 +104,18 @@ _Avoid_: skill command
 A **Skill** outside the **Main flow** and its **On-ramps**.
 _Avoid_: utility skill, misc skill
 
+**Skill ID**:
+The path-derived identifier `NN.NN-name` that OpenCode advertises for a **Skill**.
+_Avoid_: slug, skill name
+
+**Skill catalog**:
+The always-loaded list of **Skill** names and descriptions.
+_Avoid_: skill list, skill index
+
+**Loaded skill**:
+A **Skill** whose full instructions are in the current **Context window**.
+_Avoid_: active skill, open skill
+
 **User-invoked skill**:
 A **Skill** that only the user can start.
 _Avoid_: manual skill, explicit skill
