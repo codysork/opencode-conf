@@ -1,12 +1,15 @@
 # Human-review packet template
 
-Fill applicable sections, replace bracketed prompts, and report absent checks as
-`not run` or `unavailable`. Keep the packet in the conversation. In the
-marked-content section, list references only: inspect full adjacent units
-internally, but do not quote or summarize their content.
+Fill applicable sections, replace bracketed prompts, and report absent checks
+as `not run` or `unavailable`. Save the complete packet in the reviewed
+repository's `docs/reviews/` using the naming rule in `SKILL.md`; report a short
+summary and exact path in chat. In the marked-content section, list references
+only: inspect full adjacent units internally, but do not quote or summarize
+their content.
 
 ## Review scope
 
+- **Packet file:** [Exact repo-relative output path]
 - **Request:** [User's review request]
 - **Repository/worktree:** [Path or identifier]
 - **Scope/diff base:** [Artifact list, unchanged files included where applicable, and diff base]

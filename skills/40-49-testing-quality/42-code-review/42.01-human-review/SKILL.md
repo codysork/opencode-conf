@@ -1,17 +1,19 @@
 ---
 name: human-review
-description: Prepares evidence-based human-review packets for specs and AI-generated code or documentation, listing marked blocks by path and line range. Use for spec reviews, marker audits, and reviewer handoffs; it makes no edits unless explicitly approved.
+description: Prepares evidence-based review packets for specs and marked AI content, saves them in the reviewed repository's docs/reviews, and reports the path. Use for spec reviews, marker audits, and reviewer handoffs.
 ---
 
 # Human Review Workflow
 
-Prepare an evidence-based packet so a human can review specs and marked
-AI-generated work. The human makes review and approval decisions; this Skill
-gathers evidence and reports it.
+Prepare an evidence-based packet so a human can review in-scope specs and
+marked AI-generated work. Save the complete packet as a Markdown file; report
+a brief summary and exact path. The human makes review and approval decisions;
+this Skill gathers evidence and reports it.
 
 ## Purpose and scope
 
-- **Job:** Prepare a review packet that lets a human judge specifications.
+- **Job:** Prepare a file-backed review packet that lets a human judge
+  in-scope artifacts.
 - **In scope:** Review specs against their schemas and described scripts,
   tests, and configuration; audit exact review markers in every artifact in the
   agreed scope, including unchanged files; report findings and references to
@@ -37,25 +39,31 @@ gathers evidence and reports it.
 
 ## Outputs
 
-- **Deliverable:** An evidence-based review packet with findings, marked
-  block references, verification status, assumptions, and open questions.
-- **Format and destination:** Report in the conversation. Do not create or
-  change files unless the user approves specific edits.
+- **Deliverable:** An evidence-based Markdown packet file with findings,
+  marked-block references, verification status, assumptions, and open
+  questions; plus a brief chat summary and the exact file path.
+- **Format and destination:** Save under the reviewed repository's
+  `docs/reviews/` as
+  `human-review-YYYY-MM-DD-<slug>.md`. Create the directory if needed. Never
+  overwrite; add a numeric suffix when the proposed name already exists.
 
 ## Action limits
 
 - **May do:** Read and compare in-scope instructions, specs, schemas, source
   files, tests, configuration, and relevant diffs; report evidence and
-  repeatable checks.
-- **Ask first:** Before any shell command. Before any edit, obtain explicit
-  approval for the exact path and agreed change; the active agent's tool
-  permission must also allow it.
-- **Must not do:** Edit without approval; clear or restore review markers for a
-  human; present a possible risk as a verified conflict; claim an unrun check
-  passed; or make the human's review decision.
-- **Enforcement:** These are Skill instructions, not tool enforcement.
-  OpenCode permissions for the active agent govern tool access; check them
-  before commands or edits.
+  repeatable checks; create one new packet file at the standard destination.
+- **Ask first:** Before any shell command. Before edits to reviewed artifacts
+  or any file other than the packet, obtain approval for the exact path and
+  agreed change. If the active agent lacks permission to write the packet,
+  stop and report; do not broaden permissions.
+- **Must not do:** Edit reviewed artifacts without approval; create additional
+  output files; overwrite a packet; clear or restore review markers for a
+  human; include secrets or unredacted private personal data; present a
+  possible risk as a verified conflict; claim an unrun check passed; or make
+  the human's review decision.
+- **Enforcement:** The standing packet-output instruction does not grant tool
+  access. OpenCode permissions for the active agent still govern file writes
+  and shell commands.
 
 ## Workflow
 
@@ -107,9 +115,9 @@ gathers evidence and reports it.
    **Done when:** Every exact in-scope marker has a located structural unit and
    line range, or the scan found none.
 
-4. **Present findings for decision.** Summarize checks; group findings by
-   severity; separate verified conflicts, verified facts, and possible risks;
-   and list assumptions and open questions. Use the
+4. **Present findings and save the packet.** Summarize checks; group findings
+   by severity; separate verified conflicts, verified facts, and possible
+   risks; and list assumptions and open questions. Use the
    [human-review packet template](./HUMAN-REVIEW-PACKET-TEMPLATE.md) and give
    repeatable verification steps with expected results, reporting only checks
    actually run. Include a **Marked AI-content references** subsection with a
@@ -117,15 +125,22 @@ gathers evidence and reports it.
    content type (code or documentation). Do not reproduce, quote, summarize, or
    explain marked content; inspect each complete adjacent unit internally to
    establish its reference. State when no exact markers were found and whether
-   anything changed. Ask for a decision on each open question and wait; approval
-   for one path or change does not authorize another.
-   **Done when:** The packet reports all findings and marked-block references,
-   or explicitly reports none, with check results and open decisions clear.
+   anything changed. Redact sensitive details.
 
-5. **Apply only approved edits.** Change only the specifically named artifacts
-   and agreed findings, and only when the active agent's permissions allow it.
-   Re-run relevant validation and report exact results. Preserve decisions;
-   do not silently revisit them in later reviews.
+   Save the complete packet as a new Markdown file under the repository's
+   `docs/reviews/`, using `human-review-YYYY-MM-DD-<slug>.md`. Create the
+   directory if needed; if the name exists, add a numeric suffix and never
+   overwrite. Report a brief summary and exact path in chat. If the file cannot
+   be written, stop and report that it was not saved; do not claim completion.
+   Ask for a decision on each open question and wait.
+   **Done when:** The packet file exists, its path is reported, and open
+   decisions are clear.
+
+5. **Apply separately approved edits.** The packet-file output does not
+   authorize changes to reviewed artifacts. Edit only specifically named
+   artifacts and agreed findings, and only when the active agent's permissions
+   allow it. Re-run relevant validation and report exact results. Preserve
+   decisions; do not silently revisit them in later reviews.
    **Done when:** Changes are limited to the approved scope and validation
    results are reported accurately.
 
@@ -138,11 +153,16 @@ gathers evidence and reports it.
   - **Pass when:** The user approves the command and active-agent permissions
     allow it.
   - **If it fails:** Skip the command and report the unrun check.
-- **Check:** Obtain approval before each edit.
-  - **Pass when:** The approval names the exact path and change, and
-    active-agent permissions allow the edit.
-  - **If it fails:** Do not edit; approval for one path does not authorize
-    another.
+- **Check:** The packet destination is unique and the active agent can write
+  one new file there.
+  - **Pass when:** The packet is saved without overwriting an existing file.
+  - **If it fails:** Stop and report the blocker; do not broaden permissions or
+    silently fall back to chat-only output.
+- **Check:** Obtain approval before any non-packet edit.
+  - **Pass when:** Approval names the exact path and change, and active-agent
+    permissions allow it.
+  - **If it fails:** Do not edit; approval for one path or change does not
+    authorize another.
 
 ## Hard stops
 
@@ -151,6 +171,8 @@ gathers evidence and reports it.
 - **Stop an action when:** Required shell or edit approval is missing, or the
   active agent's permissions deny it. Do not attempt the action; report the
   limit. Continue with read-only work only when it remains within scope.
+- Stop if no reviewed-repository root can be identified or the packet file
+  cannot be saved under the active agent's existing permissions.
 
 ## Completion check
 
@@ -160,7 +182,9 @@ gathers evidence and reports it.
 - [ ] Check results distinguish completed, failed, and unrun checks.
 - [ ] Any edits were explicitly approved, permission-allowed, and revalidated.
 - [ ] Open decisions remain with the human reviewer; no approval is implied.
+- [ ] The complete packet file exists at the reported path.
+- [ ] The chat response contains a short summary and exact path.
 
 ## Supporting files
 
-- [HUMAN-REVIEW-PACKET-TEMPLATE.md](./HUMAN-REVIEW-PACKET-TEMPLATE.md) — Agent-filled packet skeleton; packets remain in the conversation and marked content is referenced only.
+- [HUMAN-REVIEW-PACKET-TEMPLATE.md](./HUMAN-REVIEW-PACKET-TEMPLATE.md) — Packet template for the saved Markdown review file; the marked-content section lists references only.
