@@ -23,11 +23,11 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
-| [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, debugs, documents, runs quality gates, and routes substantive implementation to Builder and Reviewer. | Housekeeping, debugging, docs, audits, and verifying a finished change. |
+| [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, triages requests, routes defect investigation to Reviewer and authored docs to Scribe, audits docs, and verifies integrated changes without repeating evidenced checks. | Housekeeping, triage, documentation audits, and final verification. |
 | [scribe](agents/scribe.md) | Writes specifications and documentation, comments, and approved OpenCode configuration. | Edits approved docs, specs, comments/docstrings, and agent-environment configuration after impact review. | Standalone docs/specs, comments, `AGENTS.md`, and OpenCode configuration. |
 | [tester](agents/tester.md) | Writes behavior tests from ready handoffs. | Writes one behavior test per agreed slice, confirms its expected failure, and hands off to Builder. | Testable behavior that should be verified before implementation. |
 | [builder](agents/builder.md) | Implements application code from a ready handoff. | Reads project instructions and specs, edits application code, and runs documented checks including the full test suite when available. | Approved implementation work. |
-| [reviewer](agents/reviewer.md) | Independently reviews substantive Builder work. | Reports findings first; after approval, fixes defects or refactors application code. Uses a different manually selected model. | Substantive implementation reviews and approved fixes. |
+| [reviewer](agents/reviewer.md) | Independently reviews substantive Builder work and investigates routed defects. | Reproduces and diagnoses defects, reports findings first, and fixes approved application-code defects or refactors. Uses a different manually selected model for substantive reviews. | Substantive reviews, routed debugging, and approved fixes. |
 
 The links above point to profile files in this repository. Verify discovery
 from each target project with `opencode debug agents`. Manager remains the

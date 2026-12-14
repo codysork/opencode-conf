@@ -33,7 +33,8 @@ ready handoff; it does not edit tests, specifications, or documentation.
 _Avoid_: Build, coder
 
 **Manager**:
-The **Agent** responsible for housekeeping, verification, and the final check.
+The **Agent** responsible for housekeeping, handoffs, integration, and final
+verification.
 _Avoid_: orchestrator, supervisor
 
 **Off-track behavior**:
@@ -44,8 +45,9 @@ The **Agent** responsible for design.
 _Avoid_: architect, designer
 
 **Reviewer**:
-The global custom `reviewer` **Agent** that reviews substantive Builder work
-and may fix approved defects or refactor application code.
+The global custom `reviewer` **Agent** that reviews substantive Builder work,
+investigates routed defects, and may fix approved defects or refactor
+application code.
 _Avoid_: Build, Builder
 
 **Scribe**:
