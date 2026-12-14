@@ -106,6 +106,7 @@ wherever that default is expected.
 | --- | --- | --- | --- | --- |
 | 61.01 | [ci-spec-gate](skills/60-69-delivery-operations/61-ci-gates/61.01-ci-spec-gate/SKILL.md) | Makes CI verify the agreed specification. | Maps requirements to tests, builds staged gates, and reports PASS, FAIL, or BLOCKED. | Use for CI design, merge readiness, or traceability checks. |
 | 62.01 | [version-changelog](skills/60-69-delivery-operations/62-release-notes/62.01-version-changelog/SKILL.md) | Prepares release notes and a version recommendation. | Reviews changes, proposes a version, updates approved metadata and changelogs, and verifies. | Use for release notes, changelog updates, or version bumps. |
+| 63.01 | [wizard](skills/60-69-delivery-operations/63-wizards/63.01-wizard/SKILL.md) | Guides a human through steps only they can perform. | Scopes the procedure, maps each stage, then authors and verifies a bash wizard from the template. | Use for provisioning, credentials or CI secrets, third-party dashboards, migrations, or cutovers. |
 
 ## 70-79 Documentation
 
