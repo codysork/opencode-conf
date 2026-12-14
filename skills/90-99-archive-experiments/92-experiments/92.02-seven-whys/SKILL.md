@@ -3,7 +3,6 @@ name: seven-whys
 description: Guides a reflective journaling exercise of up to seven open-ended why questions. Use when the user wants to explore one situation, thought, choice, or goal gently.
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Skill: Seven Whys Deep
 
 ## Purpose

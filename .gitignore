@@ -1,0 +1,3 @@
+# Local OpenCode config and secrets — never commit
+cli.json
+service.json

@@ -1,14 +1,97 @@
 ---
 name: the-fuck
-description: Get back on track when an agent ignores instructions, drifts, repeats failed work, or is confused.
+description: User-invoked light reset for an agent's initial or isolated drift.
+disable-model-invocation: true
 ---
 
-When invoked:
+# The-fuck
 
-1. Assume you may have switched agents or prompts and could be reading stale input.
-2. Stop. Re-read the latest user request and applicable project instructions.
-3. Identify the specific requirement missed—or the exact ambiguity blocking you.
-4. Do the task, following the highest-priority applicable instructions.
-5. Verify the result against the request; report any remaining blocker.
+This is a light reset for an initial or isolated drift. It does not start a
+stronger recovery; if failure continues after correction or a clear repeated
+pattern emerges, the user may separately invoke
+[what-in-the-actual-fuck](../02.03-what-in-the-actual-fuck/SKILL.md).
 
-Don’t defend or repeat the failed approach, invent requirements, claim work you didn’t do, or override higher-priority instructions. If genuinely blocked, ask one focused question.
+## Purpose and scope
+
+- **Job:** Restore task alignment after one initial or isolated drift,
+  task misread, or missed requirement.
+- **In scope:** Re-read the latest request and applicable instructions,
+  identify the specific miss or blocking ambiguity, make a correction within
+  the original authorization, and verify it.
+- **Do not use when:** Failure continues after a clear correction or a repeated
+  pattern is evident; the user may choose the stronger recovery instead.
+
+## Invocation
+
+- **Choice:** User-invoked; `disable-model-invocation: true`.
+- **Reason:** The user chooses when to run a light reset. Neither the model nor
+  another Skill starts it.
+
+## Inputs
+
+- **Required:** The latest user request, applicable project instructions, and
+  current task or work state.
+- **Optional or defaults:** Relevant earlier session turns when needed to
+  identify the miss; otherwise, not applicable.
+
+## Outputs
+
+- **Deliverable:** A corrected task result and its verification status, or one
+  focused question and a clear blocker.
+- **Format and destination:** The current session and authorized work area; no
+  separate artifact.
+
+## Action limits
+
+- **May do:** Re-read the request and instructions, correct the specific miss
+  within the original authorization, and verify the result.
+- **Ask first:** If the correction would exceed the original authorization.
+- **Must not do:** Defend or repeat the failed approach, invent requirements,
+  claim work not done, override higher-priority instructions, or start a
+  stronger recovery automatically.
+- **Enforcement:** `disable-model-invocation: true` makes this user-invoked.
+  Other action limits are instructions; this Skill adds no tool permissions.
+
+## Workflow
+
+1. **Re-read** — Assume prior context may be stale; stop and read the latest
+   user request and applicable instructions. **Done when:** The active request
+   and constraints are clear.
+2. **Find the miss** — Identify the specific requirement missed or the exact
+   ambiguity blocking progress. **Done when:** The miss is grounded in the
+   request or instructions; if none is found, do not invent one.
+3. **Correct** — Make the smallest correction within the original
+   authorization. If genuinely blocked, ask one focused question instead.
+   **Done when:** The correction is complete or the question is asked.
+4. **Verify and stop** — Check the result against the request and report any
+   blocker. If failure continues, stop and leave the choice of stronger
+   recovery to the user. **Done when:** The result and any remaining blocker
+   are reported accurately.
+
+## Gates
+
+- **Evidence gate:** The missed requirement must be grounded in the active
+  request or instructions.
+  - **Pass when:** A specific miss or blocking ambiguity is identified.
+  - **If it fails:** Do not invent a miss; ask one focused question only if the
+    user can resolve the uncertainty.
+- **Authorization gate:** The correction must fit the original task
+  authorization.
+  - **Pass when:** No broader scope or permission is needed.
+  - **If it fails:** Stop and ask for approval before continuing.
+
+## Hard stops
+
+- Stop if instructions conflict, the blocking ambiguity remains unresolved, or
+  the correction would exceed the original authorization.
+- Stop after the light correction if the failure continues; report it and let
+  the user choose whether to invoke a stronger recovery.
+
+## Completion check
+
+- [ ] Report either the corrected result and verification or the blocker.
+- [ ] Do not automatically start another recovery.
+
+## Supporting files
+
+- **Not applicable.** No supporting files are required beside this `SKILL.md`.
