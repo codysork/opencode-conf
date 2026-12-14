@@ -2,13 +2,13 @@
 name: skill-creation
 description: >-
   Guides OpenCode Skill creation and review. Use when creating a Skill or
-  revising its scope, triggers, invocation, placement, tests, or review.
+  revising its scope, triggers, invocation, placement, or review.
 ---
 
 # Skill Creation
 
-Create one coherent, discoverable, bounded, and testable OpenCode Skill. This
-Skill owns the creation lifecycle; [writing-for-agents](../03.02-writing-for-agents/SKILL.md)
+Create one coherent, discoverable, and bounded OpenCode Skill. This Skill owns
+the creation lifecycle; [writing-for-agents](../03.02-writing-for-agents/SKILL.md)
 owns writing mechanics. Their overlap is intentional.
 
 ## Rules
@@ -86,19 +86,7 @@ owns writing mechanics. Their overlap is intentional.
    separate approval.
    **Done when:** every limit is labeled as instruction or verified
    enforcement.
-8. **Test real tasks.** Test each Skill on three real tasks. For a
-   model-invoked Skill, use natural prompts and check activation and
-   behavior; include a real near-miss when available. For a user-invoked Skill,
-   invoke it directly and check behavior; do not expect automatic activation.
-   Record each outcome. Never invent tasks or results. If tasks are
-   unavailable, report `Testing pending`; the Skill is not ready.
-   If a model-invoked Skill has high-cost trigger errors, optionally test
-   about 20 realistic positive and near-miss prompts across repeated runs.
-   When a Skill is ignored or misapplied, revise its description or rule
-   prominence, then rerun affected tests.
-   **Done when:** the three outcomes and any near-miss outcome are recorded,
-   or testing is explicitly pending.
-9. **Verify the draft.** Check the path-derived ID, collision or override,
+8. **Verify the draft.** Check the path-derived ID, collision or override,
    frontmatter, description, required fields, and direct supporting-file
    links. Remove bracketed template prompts and preserve `Not applicable`
    fields for human cleanup. Confirm the body is under 500 lines; aim for
@@ -106,17 +94,18 @@ owns writing mechanics. Their overlap is intentional.
    count was not measured.
    **Done when:** each available check passes and every unrun check is
    reported.
-10. **Pass the human review gate.** Hand off the final tested draft. The
-    human removes `Not applicable` fields, checks the contract, test outcomes,
-    and any enforcement claims, then explicitly accepts or requests changes.
-    The Agent cannot pass this gate. Follow `AGENTS.md` review-marker rules;
-    never add the human review tag or clear markers yourself. The tag records
-    review, not acceptance. Any later edit reopens the gate and requires
-    relevant tests and review again.
-    **Done when:** a human explicitly accepts the final revision.
+
+9. **Pass the human review gate.** Hand off the final verified draft. The
+   human removes `Not applicable` fields, checks the contract and any
+   enforcement claims, then explicitly accepts or requests changes.
+   The Agent cannot pass this gate. Follow `AGENTS.md` review-marker rules;
+   never add the human review tag or clear markers yourself. The tag records
+   review, not acceptance. Any later edit reopens the gate and requires
+   relevant verification and review again.
+   **Done when:** a human explicitly accepts the final revision.
 
 ## Report
 
 Report the Skill path and path-derived ID, scan limitations or intentional
-override, test outcomes, verification results, and human-review status. Do not
-claim checks or tests that were not run.
+override, verification results, and human-review status. Do not claim checks
+that were not run.
