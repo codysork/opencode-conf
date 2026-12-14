@@ -104,14 +104,16 @@ this Skill gathers evidence and reports it.
    human-cleared. If a file type has no comment syntax, report that without
    introducing breaking syntax.
 
-   Read any
-   `<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a
-   file. Validate its exact format and repository-local time. If it is newer
-   than the latest agent edit, do not restore cleared markers. Report it as
-   stale if the current diff changes content after the tag; changes after the
-   tag are unreviewed. Mark changed blocks as required, but never clear or
-   restore markers on the reviewer's behalf. Markers may be cleared only after a
-   human confirms review of that specific block.
+   <!-- AI-generated documentation (not reviewed by a human) -->
+   Read any `human-review-conducted-on: YYYY-MM-DD HH:MM:SS` entry in the YAML
+   frontmatter at the top of a file. In a file that already has YAML frontmatter,
+   the entry belongs inside that existing block. Validate its exact format and
+   repository-local time. If it is newer than the latest agent edit, do not
+   restore cleared markers. Report it as stale if the current diff changes
+   content after the tag; changes after the tag are unreviewed. Mark changed
+   blocks as required, but never clear or restore markers on the reviewer's
+   behalf. Markers may be cleared only after a human confirms review of that
+   specific block.
    **Done when:** Every exact in-scope marker has a located structural unit and
    line range, or the scan found none.
 

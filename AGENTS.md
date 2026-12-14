@@ -24,7 +24,19 @@
 - Mark only content created or changed by the agent. Do not add markers to untouched content or restore markers removed after human review.
 - Treat a documentation block as the smallest coherent section of prose, such as a paragraph, list, or heading with its content. If an edit spans multiple blocks, mark each changed block.
 
-A human review tag is exactly `<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` at the top of the file, using repository-local time. If it is newer than the most recent agent edit, treat the file as human-reviewed and do not restore removed markers. Any later agent edits are unreviewed and require markers on changed content.
+A human review tag is exactly this YAML frontmatter block at the top of the file, using repository-local time:
+
+```yaml
+---
+human-review-conducted-on: YYYY-MM-DD HH:MM:SS
+---
+```
+
+In a file that already has YAML frontmatter, add the `human-review-conducted-on` key inside that existing block
+instead of creating a second block.
+
+If it is newer than the most recent agent edit, treat the file as human-reviewed and do not restore removed
+markers. Any later agent edits are unreviewed and require markers on changed content.
 
 ## Specs and code quality
 
