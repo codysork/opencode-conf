@@ -1,6 +1,7 @@
 ---
 description: "Reviews substantive Builder work, investigates routed defects, and fixes approved application-code defects or refactors."
 mode: primary
+color: "#E11D48"
 permissions:
   - action: edit
     resource: "*"

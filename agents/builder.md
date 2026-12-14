@@ -2,6 +2,7 @@
 # AI-generated documentation (not reviewed by a human)
 description: "Implements application changes from a ready handoff and runs the project's documented checks."
 mode: primary
+color: "#2563EB"
 permissions:
   - action: edit
     resource: "*"

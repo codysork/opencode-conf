@@ -1,6 +1,7 @@
 ---
 description: "Writes specifications and documentation, comments, and approved OpenCode configuration."
 mode: primary
+color: "#0D9488"
 permissions:
   - action: "*"
     resource: "*"
