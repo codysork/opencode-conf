@@ -1,6 +1,6 @@
 ---
 name: human-review
-description: Prepares human-review packets for specs and AI-generated code or documentation, surfacing marked blocks with code explanations for the human reviewer. It is used for spec reviews, marker checks, and reviewer handoffs; it makes no edits unless explicitly approved.
+description: Prepares evidence-based human-review packets for specs and AI-generated code or documentation, listing marked blocks by path and line range. Use for spec reviews, marker audits, and reviewer handoffs; it makes no edits unless explicitly approved.
 ---
 
 # Human Review Workflow
@@ -14,8 +14,8 @@ gathers evidence and reports it.
 - **Job:** Prepare a review packet that lets a human judge specifications.
 - **In scope:** Review specs against their schemas and described scripts,
   tests, and configuration; audit exact review markers in every artifact in the
-  agreed scope, including unchanged files; report findings and present marked
-  blocks for human review.
+  agreed scope, including unchanged files; report findings and references to
+  marked blocks for human review.
 - **Do not use when:** Reviewing a branch or change set against standards and
   its originating spec from a fixed point. Use
   [42.03-code-review](../42.03-code-review/SKILL.md) for that review.
@@ -38,7 +38,7 @@ gathers evidence and reports it.
 ## Outputs
 
 - **Deliverable:** An evidence-based review packet with findings, marked
-  blocks, verification status, assumptions, and open questions.
+  block references, verification status, assumptions, and open questions.
 - **Format and destination:** Report in the conversation. Do not create or
   change files unless the user approves specific edits.
 
@@ -84,16 +84,17 @@ gathers evidence and reports it.
 3. **Audit review markers.** Apply each artifact's governing `AGENTS.md`,
    including nested rules. In every in-scope artifact, unchanged files included,
    find only comments whose text exactly matches that artifact's required
-   AI-generated marker. For each exact marker, capture the complete adjacent
-   structural unit and its path and line range: the next complete code
+   AI-generated marker. For each exact marker, locate the complete adjacent
+   structural unit and record its path and line range: the next complete code
    declaration with its body or a standalone code block; for documentation,
    the attached paragraph, list, table, or section. If boundaries are unclear,
-   show the smallest defensible unit and flag the uncertainty. Check that
-   changed blocks have the exact required marker immediately above them, using
-   the file's comment syntax. Flag misplaced, duplicated, or stale exact
-   markers; check for missing markers only on blocks added or changed in the
-   current diff, treating older absences as human-cleared. If a file type has
-   no comment syntax, report that without introducing breaking syntax.
+   record the smallest defensible unit internally and flag the uncertainty in
+   the findings. Check that changed blocks have the exact required marker
+   immediately above them, using the file's comment syntax. Flag misplaced,
+   duplicated, or stale exact markers; check for missing markers only on blocks
+   added or changed in the current diff, treating older absences as
+   human-cleared. If a file type has no comment syntax, report that without
+   introducing breaking syntax.
 
    Read any
    `<!-- Human review conducted YYYY-MM-DD HH:MM:SS. -->` tag at the top of a
@@ -108,17 +109,18 @@ gathers evidence and reports it.
 
 4. **Present findings for decision.** Summarize checks; group findings by
    severity; separate verified conflicts, verified facts, and possible risks;
-   and list assumptions and open questions. Give repeatable verification steps
-   with expected results, reporting only checks actually run. Include a
-   **Marked blocks for human review** subsection: show each block with its path
-   and line range; quote documentation verbatim. For code, load and follow
-   [73.01-explain-code](../../../70-79-documentation/73-code-explanation/73.01-explain-code/SKILL.md)
-   for that unit, then give a concise, evidence-based explanation before the
-   verbatim code block. State when no exact markers were found and whether
+   and list assumptions and open questions. Use the
+   [human-review packet template](./HUMAN-REVIEW-PACKET-TEMPLATE.md) and give
+   repeatable verification steps with expected results, reporting only checks
+   actually run. Include a **Marked AI-content references** subsection with a
+   table of each block's path and complete line range, exact marker type, and
+   content type (code or documentation). Do not reproduce, quote, summarize, or
+   explain marked content; inspect each complete adjacent unit internally to
+   establish its reference. State when no exact markers were found and whether
    anything changed. Ask for a decision on each open question and wait; approval
    for one path or change does not authorize another.
-   **Done when:** The packet reports all findings and marked blocks, or
-   explicitly reports none, with check results and open decisions clear.
+   **Done when:** The packet reports all findings and marked-block references,
+   or explicitly reports none, with check results and open decisions clear.
 
 5. **Apply only approved edits.** Change only the specifically named artifacts
    and agreed findings, and only when the active agent's permissions allow it.
@@ -153,13 +155,12 @@ gathers evidence and reports it.
 ## Completion check
 
 - [ ] The packet covers the agreed scope and cites evidence by path and line.
-- [ ] Every exact in-scope marker is accounted for with its full adjacent
-      block, or the packet says none were found.
+- [ ] Every exact in-scope marker has a reference to its complete adjacent unit,
+      or the packet says none were found.
 - [ ] Check results distinguish completed, failed, and unrun checks.
 - [ ] Any edits were explicitly approved, permission-allowed, and revalidated.
 - [ ] Open decisions remain with the human reviewer; no approval is implied.
 
 ## Supporting files
 
-- **Local supporting files:** Not applicable. Workflow step 4 links directly
-  to the separately maintained `73.01-explain-code` Skill dependency.
+- [HUMAN-REVIEW-PACKET-TEMPLATE.md](./HUMAN-REVIEW-PACKET-TEMPLATE.md) — Agent-filled packet skeleton; packets remain in the conversation and marked content is referenced only.
