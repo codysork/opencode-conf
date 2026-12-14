@@ -1,11 +1,9 @@
 ---
 name: the-fuck
-# AI-generated documentation (not reviewed by a human)
 description: User-invoked light reset for an agent's initial or isolated drift.
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # The-fuck
 
 This is a light reset for an initial or isolated drift. It does not start a
@@ -13,7 +11,6 @@ stronger recovery; if failure continues after correction or a clear repeated
 pattern emerges, the user may separately invoke
 [what-in-the-actual-fuck](../02.03-what-in-the-actual-fuck/SKILL.md).
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Purpose and scope
 
 - **Job:** Restore task alignment after one initial or isolated drift,
@@ -24,14 +21,12 @@ pattern emerges, the user may separately invoke
 - **Do not use when:** Failure continues after a clear correction or a repeated
   pattern is evident; the user may choose the stronger recovery instead.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Invocation
 
 - **Choice:** User-invoked; `disable-model-invocation: true`.
 - **Reason:** The user chooses when to run a light reset. Neither the model nor
   another Skill starts it.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Inputs
 
 - **Required:** The latest user request, applicable project instructions, and
@@ -39,7 +34,6 @@ pattern emerges, the user may separately invoke
 - **Optional or defaults:** Relevant earlier session turns when needed to
   identify the miss; otherwise, not applicable.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Outputs
 
 - **Deliverable:** A corrected task result and its verification status, or one
@@ -47,7 +41,6 @@ pattern emerges, the user may separately invoke
 - **Format and destination:** The current session and authorized work area; no
   separate artifact.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Action limits
 
 - **May do:** Re-read the request and instructions, correct the specific miss
@@ -59,7 +52,6 @@ pattern emerges, the user may separately invoke
 - **Enforcement:** `disable-model-invocation: true` makes this user-invoked.
   Other action limits are instructions; this Skill adds no tool permissions.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
 1. **Re-read** — Assume prior context may be stale; stop and read the latest
@@ -76,7 +68,6 @@ pattern emerges, the user may separately invoke
    recovery to the user. **Done when:** The result and any remaining blocker
    are reported accurately.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Gates
 
 - **Evidence gate:** The missed requirement must be grounded in the active
@@ -89,7 +80,6 @@ pattern emerges, the user may separately invoke
   - **Pass when:** No broader scope or permission is needed.
   - **If it fails:** Stop and ask for approval before continuing.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Hard stops
 
 - Stop if instructions conflict, the blocking ambiguity remains unresolved, or
@@ -97,13 +87,11 @@ pattern emerges, the user may separately invoke
 - Stop after the light correction if the failure continues; report it and let
   the user choose whether to invoke a stronger recovery.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Completion check
 
 - [ ] Report either the corrected result and verification or the blocker.
 - [ ] Do not automatically start another recovery.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Supporting files
 
 - **Not applicable.** No supporting files are required beside this `SKILL.md`.
