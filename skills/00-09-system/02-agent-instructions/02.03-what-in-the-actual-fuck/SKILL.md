@@ -1,11 +1,9 @@
 ---
 name: what-in-the-actual-fuck
-# AI-generated documentation (not reviewed by a human)
 description: User-controlled recovery for diagnosing and correcting one off-track agent response or action.
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # What-in-the-actual-fuck
 
 After you invoke this Skill, it pauses task work, requests an independent diagnosis, waits for your compaction or a new-session handoff, then guides one verified correction.
