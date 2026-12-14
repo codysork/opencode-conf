@@ -1,5 +1,4 @@
 ---
-# AI-generated documentation (not reviewed by a human)
 description: "Writes test-first behavior tests from ready handoffs without changing implementation, specifications, or documentation."
 mode: primary
 color: "#D97706"
