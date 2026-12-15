@@ -32,28 +32,57 @@ The global custom `builder` **Agent** that implements application code from a
 ready handoff; it does not edit tests, specifications, or documentation.
 _Avoid_: Build, coder
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Manager**:
-The **Agent** responsible for housekeeping, handoffs, integration, and final
-verification.
+The **Agent** responsible for housekeeping, routing, integration, and final
+verification; it routes substantive review to Reviewer.
 _Avoid_: orchestrator, supervisor
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Model council**:
+A design workflow that solicits independent proposals on distinct models, has
+fresh blind judges score anonymized proposals, and returns the choice to the user
+or **Synthesizer**.
+_Avoid_: debate, panel
 
 **Off-track behavior**:
 An observable **Agent** response or action that conflicts with the active task’s agreed expectations or applicable instructions.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Plan**:
-The **Agent** responsible for design.
-_Avoid_: architect, designer
+OpenCode's built-in `plan` **Agent**, disabled in this configuration.
+_Avoid_: Planner
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Planner**:
+The global custom `planner` **Agent** that shapes design decisions and runs an
+on-demand **Model council** when no check distinguishes viable alternatives.
+_Avoid_: Plan, architect, designer
+
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Reviewer**:
-The global custom `reviewer` **Agent** that reviews substantive Builder work,
-investigates routed defects, and may fix approved defects or refactor
-application code.
+The global custom `reviewer` **Agent** that runs a **Team of reviewers** for
+substantive Builder work, investigates routed defects read-only, writes the
+human-review packet, and routes approved fixes to Builder and tests to Tester.
 _Avoid_: Build, Builder
 
 **Scribe**:
 The **Agent** responsible for standalone specifications and documentation,
 source comments/docstrings, and approved OpenCode configuration.
 _Avoid_: writer, config agent
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Synthesizer**:
+The read-only subagent that merges **Model council** proposals and judge
+results into one design proposal.
+_Avoid_: judge, merger
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Team of reviewers**:
+The set of fresh read-only `explore` subagents launched by Reviewer, each with
+one review job; Standards and Spec are default lenses, with risk-based
+specialists and fresh rechecks.
+_Avoid_: review panel, reviewer swarm
 
 ## Skills
 

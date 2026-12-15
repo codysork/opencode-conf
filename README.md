@@ -19,20 +19,28 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 - [70-79 Documentation](#70-79-documentation)
 - [90-99 Archive Experiments](#90-99-archive-experiments)
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Agents
 
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- |
-| [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, triages requests, routes defect investigation to Reviewer and authored docs to Scribe, audits docs, and verifies integrated changes without repeating evidenced checks. | Housekeeping, triage, documentation audits, and final verification. |
+| [manager](agents/manager.md) | Keeps repositories healthy as the entry point and final check. | Sweeps repository state, triages requests, routes review and defect investigation to Reviewer and authored docs to Scribe, audits docs, and verifies integrated changes without repeating evidenced checks. | Housekeeping, triage, documentation audits, and final verification. |
+| [planner](agents/planner.md) | Designs changes and runs an on-demand model council when no check can distinguish alternatives. | Inspects the repository, compares options, confirms the council trigger, runs proposals and blind judging, and hands the decision to the user. | Design decisions, plan drafts, and unresolved tradeoffs. |
+| [reviewer](agents/reviewer.md) | Runs a team of read-only reviewers for substantive Builder work and investigates routed defects. | Launches fresh read-only `explore` reviewers with Standards and Spec lenses plus risk-based specialists, reports findings first, and routes approved fixes to Builder, tests to Tester, and docs to Scribe. Uses a different manually selected model for substantive reviews. | Substantive reviews, routed debugging, and review verification. |
 | [scribe](agents/scribe.md) | Writes specifications and documentation, comments, and approved OpenCode configuration. | Edits approved docs, specs, comments/docstrings, and agent-environment configuration after impact review. | Standalone docs/specs, comments, `AGENTS.md`, and OpenCode configuration. |
 | [tester](agents/tester.md) | Writes behavior tests from ready handoffs. | Writes one behavior test per agreed slice, confirms its expected failure, and hands off to Builder. | Testable behavior that should be verified before implementation. |
 | [builder](agents/builder.md) | Implements application code from a ready handoff. | Reads project instructions and specs, edits application code, and runs documented checks including the full test suite when available. | Approved implementation work. |
-| [reviewer](agents/reviewer.md) | Independently reviews substantive Builder work and investigates routed defects. | Reproduces and diagnoses defects, reports findings first, and fixes approved application-code defects or refactors. Uses a different manually selected model for substantive reviews. | Substantive reviews, routed debugging, and approved fixes. |
+| [synthesizer](agents/synthesizer.md) | Merges model-council proposals and judge results. | Read-only subagent that combines proposals into one design with disagreements, risks, and open questions. | User-requested synthesis after council judging. |
+| [council-one](agents/council-one.md) | Model-council proposal or blind judge on DeepSeek V4.1 Flash. | Produces an independent proposal or scores anonymized proposals read-only. | Council proposals and blind judging. |
+| [council-two](agents/council-two.md) | Model-council proposal or blind judge on GPT-6 Luna. | Produces an independent proposal or scores anonymized proposals read-only. | Council proposals and blind judging. |
+| [council-three](agents/council-three.md) | Model-council proposal or blind judge on Claude Haiku 5.5. | Produces an independent proposal or scores anonymized proposals read-only. | Council proposals and blind judging. |
 
-The links above point to profile files in this repository. Verify discovery
-from each target project with `opencode debug agents`. Manager remains the
-configured default; do not disable built-in Build until Manager is discovered
-wherever that default is expected.
+Planner replaces OpenCode's built-in `plan` agent, which is disabled in
+`opencode.jsonc`; built-in `build` is also disabled. The links above point to
+profile files in this repository. Verify discovery from each target project
+with `opencode debug agents`. Manager remains the configured default; do not
+disable built-in Build until Manager is discovered wherever that default is
+expected.
 
 ## 00-09 System
 

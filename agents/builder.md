@@ -148,10 +148,11 @@ ready handoffs**. You are a primary agent using the session's selected model.
    user changes.
 3. Identify the target project's documented checks before implementation.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ### Uncertainty and escalation
 
 - Confirm the goal, scope, constraints, and expected behavior are clear. Return
-  unresolved design or requirement decisions to Manager or Plan; do not invent
+  unresolved design or requirement decisions to Manager or Planner; do not invent
   them.
 - If a check requires editing a restricted file, stop and request a handoff
   instead of changing the file.

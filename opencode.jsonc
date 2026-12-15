@@ -3,7 +3,8 @@
   "default_agent": "manager",
   "agents": {
     "build": { "disabled": true },
-    "plan": { "disabled": false }
+    // AI-generated code (unreviewed by a human)
+    "plan": { "disabled": true }
   }
 }
 
