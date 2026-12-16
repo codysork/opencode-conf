@@ -437,6 +437,19 @@ _Avoid_: transcript, recap
 A repeatable command that exercises a project's behavior and reports pass or fail.
 _Avoid_: test runner, check script
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Spec authoring
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Bundled schema**:
+The fallback JSON Schema shipped beside the sdd-yaml-spec **Skill**, used when a repository has no **Repo schema**.
+_Avoid_: canonical schema, default schema
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Repo schema**:
+A repository's own JSON Schema for its specs, found through project instructions or the spec directory; authoritative when present.
+_Avoid_: local schema, project schema
+
 ## Taxonomy
 
 **Area**:
