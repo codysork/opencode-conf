@@ -2,8 +2,9 @@
 # ADR 0002: Session-Definition Skill
 
 <!-- AI-generated documentation (not reviewed by a human) -->
-**Status:** Accepted  
-**Date:** 2026-12-15
+- **Status:** Accepted
+- **Date:** 2026-12-15
+- **Amended:** 2026-12-16
 
 ## Context
 
@@ -32,10 +33,12 @@ after switching to an implementation agent.
   of current role identity; earlier assistant turns are historical work, not
   current identity.
 - Point `the-fuck` at the session definition as the authoritative expectation
-  and update `what-in-the-actual-fuck` so a fresh read-only subagent reads the
-  definition and repository/work state directly from the definition path and
-  verbatim user messages, not the off-track agent's evidence packet or
-  conclusion.
+  and require it to re-read the active agent profile from its source; update
+  `what-in-the-actual-fuck` so a fresh read-only subagent reads the definition,
+  the calling agent's **Agent instructions** (active profile, AGENTS.md, loaded
+  skills), and repository/work state directly from supplied paths and verbatim
+  user messages, not the off-track agent's evidence packet, instruction
+  summary, or conclusion.
 - Add a short `AGENTS.md` session-start rule; Planner stops when no definition
   exists and subagents never create or change one.
 
@@ -45,6 +48,9 @@ after switching to an implementation agent.
 - Recovery checks have a user-approved source outside an off-track agent's
   narration, and agent switches re-anchor on the active profile and
   definition.
+- Recovery re-reads source instructions independently, so stale context or an
+  off-track instruction summary cannot replace the active profile or loaded
+  skill text.
 - The definition adds one temp file per session, a permission rule in five
   primary-agent profiles, and an approval step at session start. Model-invoked
   invocation is still a strong convention, not a hard hook; read-only after
