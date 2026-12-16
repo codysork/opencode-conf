@@ -16,7 +16,6 @@
 4. Run documented checks. If none exist, perform manual smoke checks.
 5. Keep lines to 120 characters or fewer and use consistent formatting, unless project conventions specify otherwise.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Session start
 
 - Before substantive work in a new session, a primary agent other than Planner loads the `session-definition`
