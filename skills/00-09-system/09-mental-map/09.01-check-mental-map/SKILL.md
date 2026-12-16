@@ -6,13 +6,11 @@ description: >-
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 Test a developer's mental map of the repository to track cognitive debt: the gap
 between what the developer expects the repository to do and what its documentation,
 specifications, tests, and code establish. Ask one multiple-choice question at a time,
 score it against repository evidence, and route each gap to one of three alignments.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Purpose and scope
 
 - **Job:** Surface gaps between a developer's working mental model of the repository
@@ -24,13 +22,11 @@ score it against repository evidence, and route each gap to one of three alignme
   code change (`/code-review`), or sharpen a design before implementation
   (`/grill-with-docs`). Those skills have different jobs.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Invocation
 
 - **Choice:** User-invoked.
 - **Reason:** This skill quizzes the developer and should not fire autonomously.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Inputs
 
 - **Required:** The repository to check; default to the current working directory.
@@ -38,7 +34,6 @@ score it against repository evidence, and route each gap to one of three alignme
 - **Optional or defaults:** A focus area, topic, source layer, or question count.
   A path for saving the report.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Outputs
 
 - **Deliverable:** A quiz session and a report of questions, evidence, gaps, selected
@@ -46,7 +41,6 @@ score it against repository evidence, and route each gap to one of three alignme
 - **Format and destination:** Report in the conversation. Save Markdown to a
   user-approved path only when the developer asks to track results over time.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Action limits
 
 - **May do:** Read repository files; build and ask multiple-choice questions; cite
@@ -60,7 +54,6 @@ score it against repository evidence, and route each gap to one of three alignme
 - **Enforcement:** These limits are instructional except where OpenCode permissions
   enforce them. Check effective permissions before claiming a limit is enforced.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
 1. **Ground the repository map.** Read the repository instructions and available
@@ -124,7 +117,6 @@ score it against repository evidence, and route each gap to one of three alignme
    the Markdown report there. **Done when:** the report is delivered and any optional
    file is saved only at the approved path.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Gates
 
 - **Check:** A question has one unambiguous answer supported by agreeing sources.
@@ -141,7 +133,6 @@ score it against repository evidence, and route each gap to one of three alignme
   - **Pass when:** the effects and exact path are approved.
   - **If it fails:** do not edit.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Hard stops
 
 - **Stop when:** no usable source-backed questions can be built. Report missing or
@@ -153,7 +144,6 @@ score it against repository evidence, and route each gap to one of three alignme
 - **Stop when:** an OpenCode setting change cannot be approved, verified, or kept
   within existing permissions. Explain the risk and stop.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Completion check
 
 - [ ] Every question, answer, evidence citation, and remediation branch is reported
@@ -165,7 +155,6 @@ score it against repository evidence, and route each gap to one of three alignme
   automatically.
 - [ ] Unrun checks and limitations are stated.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Supporting files
 
 Not applicable.
