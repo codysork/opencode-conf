@@ -89,11 +89,11 @@ _Avoid_: link, reference
 ### Domain Model
 
 **Domain model**:
-A **Context**'s precise language and the relationships between its concepts.
+A **Domain**'s precise language and the relationships between its concepts.
 _Avoid_: ontology, data model
 
 **Glossary**:
-A **Context**'s vocabulary artifact, at `GLOSSARY.md`.
+A **Domain**'s vocabulary artifact, at `GLOSSARY.md`.
 _Avoid_: dictionary, vocabulary list
 
 **Multi-context**:
@@ -366,7 +366,7 @@ _Avoid_: stage, step
 The instructions that tell a **Chatbot** what to write back and in what order.
 _Avoid_: output format, response template
 
-### Work and Felivery
+### Work and Delivery
 
 **Flow**:
 An accepted synonym for **Workflow**.
@@ -396,6 +396,11 @@ _Avoid_: Builder
 
 ## Context and Session Mechanics
 
+**Agent instructions**:
+The active **Agent** profile, applicable **AGENTS.md**, and **Skill**
+instructions loaded for the **Session** that shape an **Agent**'s behavior.
+_Avoid_: system prompt, rules
+
 **Context load**:
 The cost of always-loaded material on the **Context window**.
 _Avoid_: overhead, token cost
@@ -412,7 +417,7 @@ _Avoid_: helper agent, worker, background agent
 A condensed account of the current **Context window**.
 _Avoid_: transcript, recap
 
-## Discovery and Felivery
+## Discovery and Delivery
 
 **Issue**:
 An item in the **Issue tracker** that may be raw, triaged, or turned into **Tickets**.
