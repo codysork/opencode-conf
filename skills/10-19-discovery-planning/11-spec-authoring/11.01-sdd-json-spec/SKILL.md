@@ -10,6 +10,7 @@ created with this skill.
 
 ## Workflow
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 1. Inspect project instructions and any existing specs or conventions. Reuse
    the project's spec location and naming if established.
 2. Establish the problem, intended users or systems, goals, non-goals, constraints,
@@ -26,9 +27,29 @@ created with this skill.
    user approval. Preserve unrelated changes.
 8. Validate against the JSON Schema if a compatible validator is available and
    the user approves running it. A JSON syntax check alone does not establish
-   schema validity. If schema validation cannot be performed, say so.
-9. Report the spec path, validation method and result, and any unresolved
-   assumptions or questions.
+   schema validity. If schema validation cannot be performed, say so. If
+   `check_spec_order.sh` beside this skill can run and the user approves, run it
+   as well.
+9. Report the spec path, validation method and result, order-check result, and
+   any unresolved assumptions or questions.
+
+## Field order
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+- Order fields inside each requirement item by dependency depth, then
+  alphabetically: `id`, `priority`, `statement`, `acceptanceCriteria` (`id`,
+  `priority`, and `statement` have depth 0; `acceptanceCriteria` has depth 1).
+- Order fields inside each acceptance criterion item by dependency depth, then
+  alphabetically: `given`, `id`, `when`, `then` (`given` and `id` have depth 0,
+  `when` has depth 1, `then` has depth 2).
+- Sort `requirements` and `acceptanceCriteria` items alphabetically by `id`.
+- Leave top-level field order as `spec.schema.json` declares.
+- `spec.schema.json` mirrors this order in its `properties`, `required`, and
+  `$defs` lists; `$defs` lists `acceptanceCriterion` before `requirement`.
+- `check_spec_order.sh` beside this skill checks a spec against
+  `spec.schema.json`'s declared key order and array `id` sorting. It needs
+  Python 3; run it with user approval and include its result in the final
+  report.
 
 ## Boundaries
 

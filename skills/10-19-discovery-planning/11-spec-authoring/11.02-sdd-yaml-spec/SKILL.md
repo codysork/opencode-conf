@@ -9,6 +9,7 @@ Load the schema for the current repository before writing or validating specs. P
 
 ## Workflow
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 1. Inspect project instructions and any existing specs or conventions. Reuse the project's spec location and naming if established.
 2. Locate and load the repo schema in this order: a schema named by project instructions, then `spec/schema.yaml` or `spec/spec.schema.yaml` in the repo's established spec directory. If more than one candidate is found, stop and ask the user which to use. If none exists, load the bundled schema at `spec.schema.yaml` beside this skill. If a repo schema exists but is unreadable or not a valid JSON Schema, stop and report the schema path and error without falling back.
 3. Establish the problem, intended users or systems, goals, non-goals, constraints, assumptions, and open questions.
@@ -21,8 +22,23 @@ Load the schema for the current repository before writing or validating specs. P
    - Use only fields permitted by the loaded schema.
    - Avoid duplicate mapping keys, custom tags, and YAML features that do not map cleanly to JSON data.
 8. Before editing project files, list the files to be created or changed and get user approval. Preserve unrelated changes.
-9. If a compatible validator is available and the user approves running it, parse the loaded schema and the spec YAML, then validate the spec data against the loaded schema. A YAML syntax check alone does not establish schema validity. If schema validation cannot be performed, say so.
-10. Report the spec path, the schema path actually loaded, validation method and result, and any unresolved assumptions or questions.
+9. If a compatible validator is available and the user approves running it, parse the loaded schema and the spec YAML, then validate the spec data against the loaded schema. A YAML syntax check alone does not establish schema validity. If schema validation cannot be performed, say so. If `check_spec_order.sh` beside this skill can run and the user approves, run it as well.
+10. Report the spec path, the schema path actually loaded, validation method and result, order-check result, and any unresolved assumptions or questions.
+
+## Field order
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+- Order fields inside each requirement item by dependency depth, then alphabetically:
+  `id`, `when`, `then` (`id` and `when` have depth 0; `then` has depth 1).
+- Order fields inside each acceptance item by dependency depth, then alphabetically:
+  `given`, `id`, `when`, `then` (`given` and `id` have depth 0, `when` has depth 1,
+  `then` has depth 2).
+- Sort `requirements` and `acceptance` items alphabetically by `id`.
+- Leave top-level field order as the loaded schema declares.
+- The bundled `spec.schema.yaml` mirrors this order in its `properties` and `required` lists.
+- `check_spec_order.sh` beside this skill checks a spec against the loaded schema's declared
+  key order and array `id` sorting. It needs Python 3 with PyYAML; run it with user approval
+  and include its result in the final report.
 
 ## Boundaries
 

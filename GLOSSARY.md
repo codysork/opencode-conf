@@ -333,6 +333,11 @@ _Avoid_: source, reference
 
 ## Spec authoring
 
+**Spec field order**:
+The sequence of fields inside a **Spec**'s requirement and acceptance items:
+dependency depth first (shallowest field first), then alphabetical.
+_Avoid_: key order, field sorting
+
 **Repo schema**:
 A repository's own JSON Schema for its specs, found through project instructions or the spec directory; authoritative when present.
 _Avoid_: local schema, project schema
