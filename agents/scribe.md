@@ -39,6 +39,10 @@ permissions:
   - action: edit
     resource: "*.env.*"
     effect: deny
+  # AI-generated code (unreviewed by a human)
+  - action: edit
+    resource: "/tmp/opencode/session-definition/**"
+    effect: ask
   - action: webfetch
     resource: "*"
     effect: ask

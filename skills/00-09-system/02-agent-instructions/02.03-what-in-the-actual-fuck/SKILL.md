@@ -31,31 +31,40 @@ handoff, then guides one verified correction.
 - **Choice:** User-invoked; `disable-model-invocation: true`.
 - **Reason:** The user chooses when to suspend the active task and begin recovery.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Inputs
 
-- **Required:** The original request, applicable instructions and agreed
-  decisions, relevant session turns, current work state, and known partial
-  changes or side effects. The Agent gathers evidence under the Evidence
-  standard and sends it to the subagent; do not assume the subagent can see
-  the parent session.
+- **Required:** The original request, the approved session definition at
+  `/tmp/opencode/session-definition/<session-id>.md`, applicable instructions,
+  verbatim relevant user turns, current work state, and known partial changes
+  or side effects. The Agent supplies only the definition path, work-state/diff
+  locations, and verbatim user messages to the subagent; it labels its own
+  claims unverified and does not author the evidence packet or diagnosis. Do
+  not assume the subagent can see the parent session. If no approved session
+  definition exists, stop and ask the user to create one with
+  [session-definition](../02.01-session-definition/SKILL.md).
 - **Optional or defaults:** Use a different subagent model when one is readily
   available; this is encouraged, not required.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Evidence standard
 
-- **Sufficient evidence:** The packet is sufficient for independent diagnosis
-  when a fresh, read-only subagent can verify the active expectation and its
+- **Sufficient evidence:** The supplied material is sufficient for independent
+  diagnosis when a fresh, read-only subagent can read the session definition
+  and repository/work state directly, verify the active expectation and its
   source, the observed behavior, either further **Off-track behavior** after a
   clear correction or at least two distinct, related instances showing a
   repeated pattern, and the current work state and known effects. The
   instances need not repeat the exact same mistake. This supports diagnosis,
   not an assumed cause; any reported cause must also be supported by evidence.
-- **Provide evidence:** The Agent inspects accessible session and work-state
-  records, then puts the minimum relevant, redacted excerpts in the subagent
-  prompt. Include the expectation's source, relevant events in order, and
-  useful outputs, diffs, or state, with file and line references where
-  available. Separate observations from inferences. If a needed source is
-  inaccessible, report the blocker; do not ask the user to provide evidence.
+- **Provide evidence:** The Agent passes the subagent the session-definition
+  path, current work-state and diff locations, and relevant user messages
+  verbatim, including the original request and the clear correction. The
+  subagent reads the definition and repository state itself. The Agent labels
+  any of its own claims unverified and does not include its own diagnosis or
+  conclusion. Separate observations from inferences, with file and line
+  references where available. If a needed source is inaccessible, report the
+  blocker; do not ask the user to provide evidence.
 
 ## Outputs
 
@@ -67,75 +76,93 @@ handoff, then guides one verified correction.
   directory, report its exact path, and direct the user to start a new session
   and invoke [pickup-handoff](../../04-session-handoff/04.02-pickup-handoff/SKILL.md).
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Action limits
 
 - **May do:** Inspect session and work-state evidence without changing it;
-  dispatch one fresh-context, read-only subagent; after the user explicitly
-  resumes, make one smallest correction within the original authorization and
-  verify it.
-- **Ask first:** If a suitable read-only subagent or sufficient evidence is
-  unavailable, report the limitation. Ask only for explicit authorization
-  before a manual-diagnosis fallback.
-- **Must not do:** Infer a mismatch or cause without evidence; change task scope
-  or discard existing work; compact or make task changes before the user
-  explicitly resumes; start another recovery after the one retry; change
-  permissions or OpenCode configuration; claim unverified success.
+  dispatch one fresh-context, read-only subagent with the definition path,
+  work-state/diff locations, and verbatim user messages; after the user
+  explicitly resumes, make one smallest correction within the original
+  authorization and verify it.
+- **Ask first:** If no approved session definition exists, report it and ask
+  the user to create one. If a suitable read-only subagent or sufficient
+  evidence is unavailable, report the limitation. Ask only for explicit
+  authorization before a manual-diagnosis fallback.
+- **Must not do:** Author the evidence packet or supply the Agent's own
+  diagnosis or conclusion to the subagent; infer a mismatch or cause without
+  evidence; change task scope or discard existing work; compact or make task
+  changes before the user explicitly resumes; start another recovery after
+  the one retry; change permissions or OpenCode configuration; claim
+  unverified success.
 - **Enforcement:** These are workflow instructions, not tool restrictions.
   Confirm the selected subagent's existing permissions prevent edits and
   task-changing commands. If that cannot be confirmed, stop and ask. This Skill
   changes no agent permissions or configuration.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
-1. **Pause and gather evidence** — Stop task-changing actions. Re-read the
-   active request, applicable instructions, and agreed decisions; inspect
-   current work and known effects using read-only methods. Preserve existing
-   work. Record either a clear correction followed by failure to regain task
-   trajectory, or a clear repeated pattern; the exact same mistake need not
-   recur. **Done when:** the original expectation, evidence of continued
-   failure, current state, and any partial changes or side effects are
-   recorded.
+1. **Pause and gather inputs** — Stop task-changing actions. Re-read the
+   active request, approved session definition, applicable instructions, and
+   current work with read-only methods; preserve existing work. Record either
+   a clear correction followed by failure to regain task trajectory, or a
+   clear repeated pattern; the exact same mistake need not recur. Do not
+   author an evidence packet or diagnosis. **Done when:** The definition path,
+   relevant user messages verbatim (including original request and
+   correction), work-state/diff locations, current state, and any partial
+   changes or side effects are recorded; if no definition exists, stop.
 2. **Request independent diagnosis** — Send one fresh-context, read-only
-   subagent a relevant, redacted evidence packet: the source of the
-   expectation, the correction and subsequent behavior or evidence of a
-   repeated pattern, applicable instructions and decisions, and current work
-   state. Ask it to report the expected behavior and source, observed
-   continued failure and evidence, supported root cause, partial work or
-   effects, smallest correction, and verification. Prefer a different model
-   when available, but do not require one.**Done when:** The report supports continued mismatch and its cause with
-   evidence. If no suitable subagent or sufficient evidence is available, or
-   the report does not support the mismatch and cause, stop and state what is
-   unsupported. Ask only for explicit authorization before manual diagnosis.
-   After authorization, analyze accessible evidence and label the result as
-   non-independent. If it still does not support the mismatch and cause, stop;
-   do not ask the user to provide evidence.
-3. **Present the compaction gate** — Show the diagnosis and a carry-forward note containing the original task,
-   expectation and source, observed continued pattern and relevant deviations, supported cause and evidence, partial
-   work or side effects, one proposed correction, verification, and relevant files or instructions. Redact secrets and
-   private personal data. Stop and wait for the user to compact and explicitly resume; do not compact or retry
-   yourself. If the user reports compaction is unavailable or failed, create a redacted handoff in the OS temporary
-   directory using the conventions in [handoff](../../04-session-handoff/04.01-handoff/SKILL.md), report its exact
-   path, and direct the user to a new session with `04.02-pickup-handoff`. **Done when:** the user explicitly resumes
-   after compaction, or the fallback handoff is ready and its path is reported.
-4. **Make one correction and verify** — After explicit resume, reread the carry-forward note, applicable instructions,
-   and current work state. Confirm the diagnosis still fits. If it does not, stop and report the conflict. Otherwise,
-   make one smallest correction within the original authorization and run an existing authorized check or inspect a
-   directly observable result. **Done when:** the correction and its result are evidenced. If verification fails, stop 
-   and report; do not loop or make another correction.
+   subagent the definition path, work-state/diff locations, and verbatim user
+   messages, and ask it to read the definition and repository state directly.
+   Do not include the Agent's own diagnosis or conclusion; label any Agent
+   claim unverified. Ask it to report the expected behavior and source,
+   observed continued failure and evidence, supported root cause, partial work
+   or effects, smallest correction, and verification. Prefer a different model
+   when available, but do not require one. **Done when:** The report supports
+   continued mismatch and its cause with evidence. If no suitable subagent or
+   sufficient evidence is available, or the report does not support the
+   mismatch and cause, stop and state what is unsupported. Ask only for
+   explicit authorization before manual diagnosis. After authorization,
+   analyze accessible evidence and label the result as non-independent. If it
+   still does not support the mismatch and cause, stop; do not ask the user to
+   provide evidence.
+3. **Present the compaction gate** — Show the diagnosis and a carry-forward
+   note containing the original task, expectation and source including the
+   session definition path, observed continued pattern and relevant
+   deviations, supported cause and evidence, partial work or side effects, one
+   proposed correction, verification, and relevant files or instructions.
+   Redact secrets and private personal data. Stop and wait for the user to
+   compact and explicitly resume; do not compact or retry yourself. If the
+   user reports compaction is unavailable or failed, create a redacted handoff
+   in the OS temporary directory using the conventions in
+   [handoff](../../04-session-handoff/04.01-handoff/SKILL.md), report its exact
+   path, and direct the user to a new session with `04.02-pickup-handoff`.
+   **Done when:** The user explicitly resumes after compaction, or the fallback
+   handoff is ready and its path is reported.
+4. **Make one correction and verify** — After explicit resume, reread the
+   carry-forward note, approved session definition, applicable instructions,
+   and current work state. Confirm the diagnosis still fits the session
+   definition. If it does not, stop and report the conflict. Otherwise, make
+   one smallest correction within the original authorization and run an
+   existing authorized check or inspect a directly observable result. **Done
+   when:** The correction and its result are evidenced. If verification fails,
+   stop and report; do not loop or make another correction.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Gates
 
 - **Continued-failure gate:** Evidence must show failure to regain task
   trajectory after a clear correction or a clear repeated pattern; one
   isolated event is insufficient.
-  - **Pass when:** The evidence packet includes the correction and subsequent
-    behavior or enough related behavior to establish a repeated pattern.
+  - **Pass when:** The subagent directly verifies the correction and
+    subsequent behavior or enough related behavior to establish a repeated
+    pattern.
   - **If it fails:** Stop before diagnosis or correction. Explain that the
     evidence shows only an isolated event; the user may choose the-fuck for a
     light reset.
 - **Diagnosis gate:** The independent report, or a manual diagnosis explicitly
-  authorized by the user, must cite evidence for the expectation, continued
-  mismatch, and supported cause.
+  authorized by the user, must cite evidence from the session definition or
+  another source for the expectation, continued mismatch, and supported cause.
   - **Pass when:** All three are clear and current work or effects are accounted for.
   - **If it fails:** Stop before compaction or correction. State which claim
     remains unsupported. If manual diagnosis has not been authorized, ask only
@@ -148,23 +175,28 @@ handoff, then guides one verified correction.
   - **Pass when:** One correction meets the original expectation under an authorized check.
   - **If it fails:** Stop, report the unmet condition, and do not retry again.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Hard stops
 
-- Stop if independent diagnosis is unavailable or inconclusive and manual
-  diagnosis has not been authorized, or an authorized manual diagnosis still
-  cannot support the mismatch and cause; instructions conflict or remain
-  unclear; sensitive evidence cannot be safely redacted; or the proposed
-  correction exceeds the original authorization. Report what cannot be
-  confirmed; do not ask the user to provide evidence.
+- Stop if no approved session definition exists; ask the user to create one
+  with session-definition. Also stop if independent diagnosis is unavailable
+  or inconclusive and manual diagnosis has not been authorized, or an
+  authorized manual diagnosis still cannot support the mismatch and cause;
+  instructions conflict or remain unclear; sensitive evidence cannot be
+  safely redacted; or the proposed correction exceeds the original
+  authorization. Report what cannot be confirmed; do not ask the user to
+  provide evidence.
 - Stop if the resumed work contradicts the diagnosis, the one correction fails
   verification, or a safe temporary handoff cannot be created. Report the
   blocker and ask for input only when the user must make a decision; do not ask
   the user to provide evidence.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Completion check
 
-- [ ] Report the expectation and source, evidence of continued or repeated
-  failure, evidence-supported cause, and known partial work or effects.
+- [ ] Report the expectation and source including the session definition
+      path, evidence of continued or repeated failure, evidence-supported
+      cause, and known partial work or effects.
 - [ ] Wait for user-controlled compaction and explicit resume, or report the fallback handoff path and pickup instruction.
 - [ ] End with either one authorized, verified correction or a clear hard stop; never start a second recovery loop.
 

@@ -16,6 +16,14 @@
 4. Run documented checks. If none exist, perform manual smoke checks.
 5. Keep lines to 120 characters or fewer and use consistent formatting, unless project conventions specify otherwise.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Session start
+
+- Before substantive work in a new session, a primary agent other than Planner loads the `session-definition`
+  skill and follows its approval and missing-definition rules. Planner with no approved session definition stops
+  and asks the user to switch.
+- Subagents do not invoke `session-definition`; they receive the definition path from the parent.
+
 ## AI review markers
 
 - Add `AI-generated code (unreviewed by a human)` immediately above each AI-created or AI-edited function or code block, including tests.

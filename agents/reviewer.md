@@ -37,6 +37,10 @@ permissions:
   - action: edit
     resource: "**/docs/reviews/**"
     effect: ask
+  # AI-generated code (unreviewed by a human)
+  - action: edit
+    resource: "/tmp/opencode/session-definition/**"
+    effect: ask
   - action: shell
     resource: "*"
     effect: ask

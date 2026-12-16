@@ -246,6 +246,10 @@ permissions:
   - action: edit
     resource: "**/*.cmd"
     effect: deny
+  # AI-generated code (unreviewed by a human)
+  - action: edit
+    resource: "/tmp/opencode/session-definition/**"
+    effect: ask
   - action: shell
     resource: "*"
     effect: ask

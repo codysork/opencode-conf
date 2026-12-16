@@ -44,11 +44,13 @@ expected.
 
 ## 00-09 System
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 01.01 | [wait-what](skills/00-09-system/01-communication/01.01-wait-what/SKILL.md) | Recovers a message that did not land. | Re-pitches the last message with context, in Simplified Technical English and glossary terms. | Use after confusion, unexplained jargon, or a lost thread. |
-| 02.02 | [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md) | User-invoked light reset for initial or isolated agent drift. | Re-reads the request and instructions, corrects the specific miss, and verifies; leaves stronger recovery to the user. | Use after an initial drift, task misread, or missed instruction. |
-| 02.03 | [what-in-the-actual-fuck](skills/00-09-system/02-agent-instructions/02.03-what-in-the-actual-fuck/SKILL.md) | User-invoked recovery for continued agent failure. | Pauses work, gathers evidence, requests independent diagnosis, waits for user-controlled recovery, then guides one verified correction. | Use when the agent remains off track after correction or a clear repeated pattern emerges. |
+| 02.01 | [session-definition](skills/00-09-system/02-agent-instructions/02.01-session-definition/SKILL.md) | Establishes a user-approved session definition at session start. | Drafts the definition, gets explicit user approval, writes or revises the session-scoped file, applies the role rule, and stops when a definition is missing. | Use at the start of a new session, when no approved definition exists, or to revise one. |
+| 02.02 | [the-fuck](skills/00-09-system/02-agent-instructions/02.02-the-fuck/SKILL.md) | User-invoked light reset for initial or isolated agent drift. | Re-reads the request, instructions, and session definition, corrects the specific miss, and verifies; leaves stronger recovery to the user. | Use after an initial drift, task misread, or missed instruction. |
+| 02.03 | [what-in-the-actual-fuck](skills/00-09-system/02-agent-instructions/02.03-what-in-the-actual-fuck/SKILL.md) | User-invoked recovery for continued agent failure. | Pauses work, gives a fresh subagent the definition path and verbatim user messages, requests independent diagnosis, waits for user-controlled recovery, then guides one verified correction. | Use when the agent remains off track after correction or a clear repeated pattern emerges. |
 |  03.01 | [skill-creation](skills/00-09-system/03-agent-authoring/03.01-skill-creation/SKILL.md) | Creates discoverable, low-cost OpenCode skills. | Drafts the description first, places the skill in a Johnny Decimal slot, writes a concise body, verifies structure, and hands it off for human review. | Use to add a skill, sharpen a description, or tighten a SKILL.md. |
 | 03.02 | [writing-for-agents](skills/00-09-system/03-agent-authoring/03.02-writing-for-agents/SKILL.md) | Makes documents agents consume predictable. | Explains context pointers, information hierarchy, completion criteria, leading words, and pruning. | Use when writing skills, AGENTS.md or CLAUDE.md, or pointed-at docs. |
 | 03.03 | [agent-creation](skills/00-09-system/03-agent-authoring/03.03-agent-creation/SKILL.md) | Creates and revises OpenCode V2 agent profiles. | Drafts Markdown agent files or requested JSONC entries, gates behavior changes, and checks discovery, effective access, and role/risk-selected scenarios. | Use to create or revise an OpenCode agent profile. |
@@ -117,6 +119,7 @@ expected.
 | 62.01 | [version-changelog](skills/60-69-delivery-operations/62-release-notes/62.01-version-changelog/SKILL.md) | Prepares release notes and a version recommendation. | Reviews changes, proposes a version, updates approved metadata and changelogs, and verifies. | Use for release notes, changelog updates, or version bumps. |
 | 63.01 | [wizard](skills/60-69-delivery-operations/63-wizards/63.01-wizard/SKILL.md) | Guides a human through steps only they can perform. | Scopes the procedure, maps each stage, then authors and verifies a bash wizard from the template. | Use for provisioning, credentials or CI secrets, third-party dashboards, migrations, or cutovers. |
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## 70-79 Documentation
 
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
@@ -126,6 +129,7 @@ expected.
 | 73.01 | [explain-code](skills/70-79-documentation/73-code-explanation/73.01-explain-code/SKILL.md) | Explains existing code from repository evidence. | Bounds the target, traces callers and effects, and explains in layers with path:line citations. | Use to walk through a file, function, module, or flow. |
 | 74.01 | [concise-docs](skills/70-79-documentation/74-document-compression/74.01-concise-docs/SKILL.md) | Shortens existing documentation while preserving standard grammar and material meaning. | Drafts a concise candidate, audits coverage with a subagent, and flags suspected source errors. | Use for grammar-preserving documentation compression. |
 |  74.02 | [extreme-concise-docs](skills/70-79-documentation/74-document-compression/74.02-extreme-concise-docs/SKILL.md) | Makes existing documentation extremely concise without losing material meaning or clarity. | Allows clear fragments and shorthand, then checks coverage independently. | Use when explicitly invoking extreme compression. |
+| 75.01 | [show-me](skills/70-79-documentation/75-visual-explanation/75.01-show-me/SKILL.md) | Makes a concept or plan clear through an SVG visual. | Bounds the idea, chooses a diagram form, writes a self-contained SVG in temp, renders and inspects it, then opens it and reports the path. | Use when an explanation needs a picture or diagram. |
 
 ## 90-99 Archive Experiments
 

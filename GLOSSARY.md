@@ -203,6 +203,15 @@ _Avoid_: sorting, backlog grooming
 A narrow end-to-end path through every layer; a **Tracer bullet** is one.
 _Avoid_: horizontal slice
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+## Documentation
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Visual explanation**:
+A diagram or schematic picture that makes a concept's or plan's structure,
+flow, or relationships easier to understand.
+_Avoid_: chart, infographic, visual aid
+
 ## Domain docs
 
 **ADR**:
@@ -400,6 +409,13 @@ _Avoid_: pre-flight, questionnaire
 **Session**:
 One OpenCode conversation with its own **Context window**.
 _Avoid_: chat, thread
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Session definition**:
+The user-approved, session-scoped record of a **Session**'s goal, scope,
+success criteria, stop conditions, constraints, and context pointers. Later
+**Agents** use it as the authoritative expectation for the **Session**.
+_Avoid_: prompt, plan, brief
 
 **Smart zone**:
 The part of the **Context window** where the model still reasons sharply.
