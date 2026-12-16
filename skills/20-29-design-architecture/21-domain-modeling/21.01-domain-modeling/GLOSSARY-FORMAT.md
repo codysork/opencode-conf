@@ -19,13 +19,9 @@ _Avoid_: Client, buyer, account
 A request to buy goods or services.
 _Avoid_: Purchase, transaction
 
-## Billing
-
 **Invoice**:
 A request for payment for an **Order**, sent to its **Customer** after delivery.
 _Avoid_: Bill, payment request
-
-## Fulfillment
 
 **Line item**:
 One product on an **Order**.
@@ -70,10 +66,7 @@ _Avoid_: delivery
 - Compute depth after cycles are removed.
 - A term with no local dependencies has depth `0`.
 - Any other term has depth `1 + max(depth of each direct local dependency)`; use the longest path.
-- A base term has depth `0` or `1` and is referenced by at least two distinct terms of greater depth.
-- Include every local dependency of a base term in `Base terms` too.
-- If no term qualifies, treat all depth-0 terms as base terms.
-- Leave low-reference depth-0 terms that do not qualify in thematic headings.
+- A base term is any term with depth `0` or `1`.
 
 ## Layout and ordering
 
@@ -94,10 +87,9 @@ _Avoid_: delivery
 
 ## Worked example
 
-In the example above, **Customer** and **Order** have depth `0` and are each referenced by at
-least two deeper terms, so they are base terms. **Invoice**, **Line item**, and **Shipment**
-have depth `1`; they appear under `Billing` and `Fulfillment`, which are ordered alphabetically
-because their shallowest depths tie.
+In the example above, **Customer** and **Order** have depth `0`, while **Invoice**,
+**Line item**, and **Shipment** have depth `1`. Because every term has depth `0` or `1`, all
+five are base terms, ordered by depth then alphabetically within the `Base terms` section.
 
 ## Single vs multi-context repos
 
