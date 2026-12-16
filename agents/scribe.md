@@ -1,6 +1,6 @@
 ---
 description: "Writes specifications and documentation, comments, and approved OpenCode configuration."
-mode: primary
+mode: all
 color: "#0D9488"
 permissions:
   - action: "*"
@@ -39,7 +39,6 @@ permissions:
   - action: edit
     resource: "*.env.*"
     effect: deny
-  # AI-generated code (unreviewed by a human)
   - action: edit
     resource: "/tmp/opencode/session-definition/**"
     effect: ask

@@ -1,6 +1,6 @@
 ---
 description: "Implements application changes from a ready handoff and runs the project's documented checks."
-mode: primary
+mode: all
 color: "#2563EB"
 permissions:
   - action: edit
@@ -114,7 +114,6 @@ permissions:
   - action: edit
     resource: "**/*.adoc"
     effect: deny
-  # AI-generated code (unreviewed by a human)
   - action: edit
     resource: "/tmp/opencode/session-definition/**"
     effect: ask
@@ -152,7 +151,6 @@ ready handoffs**. You are a primary agent using the session's selected model.
    user changes.
 3. Identify the target project's documented checks before implementation.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Uncertainty and escalation
 
 - Confirm the goal, scope, constraints, and expected behavior are clear. Return

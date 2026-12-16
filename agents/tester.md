@@ -1,6 +1,6 @@
 ---
 description: "Writes test-first behavior tests from ready handoffs without changing implementation, specifications, or documentation."
-mode: primary
+mode: all
 color: "#D97706"
 permissions:
   - action: edit
@@ -246,7 +246,6 @@ permissions:
   - action: edit
     resource: "**/*.cmd"
     effect: deny
-  # AI-generated code (unreviewed by a human)
   - action: edit
     resource: "/tmp/opencode/session-definition/**"
     effect: ask

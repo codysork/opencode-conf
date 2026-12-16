@@ -27,7 +27,8 @@ variants.
   findings before edits. Reviewer never edits reviewed code, tests, specs, or
   documentation: approved fixes or refactors go to Builder, regression tests go
   to Tester, and specification or documentation changes go to Scribe. Reviewer
-  owns the `human-review` packet.
+  owns the `human-review` packet workflow; Manager may also prepare
+  `human-review` packets.
 - Run the **team of reviewers** with fresh read-only `explore` subagents. Use
   Standards and Spec reviewers by default, add risk-based specialist lenses such
   as edge cases, security, simplicity, or UX when relevant, and use fresh
@@ -65,8 +66,9 @@ variants.
 
 <!-- AI-generated documentation (not reviewed by a human) -->
 - **Manager runs the reviewer team:** rejected for now because independent
-  verification stays clearer when Reviewer owns findings and the human-review
-  packet, while Manager owns routing and final integration verification.
+  verification stays clearer when Reviewer owns findings and leads the
+  human-review workflow, while Manager owns routing and final integration
+  verification and may also prepare human-review packets.
 - **A fixed four-reviewer team or dedicated reviewer profiles:** rejected
   because the review lenses are risk-based and existing read-only `explore`
   subagents cover them without extra profiles.
