@@ -1,10 +1,7 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Human-review packet: documentation accuracy and consistency review
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Review scope
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 - **Packet file:** `docs/reviews/human-review-2026-12-15-documentation-accuracy-consistency.md`
 - **Request:** Create a review packet for all documentation accuracy and consistency findings from this session.
 - **Repository/worktree:** `/home/cody/.config/opencode`
@@ -15,10 +12,8 @@
   `skills/40-49-testing-quality/42-code-review/42.01-human-review/HUMAN-REVIEW-PACKET-TEMPLATE.md`; and
   `docs/reviews/human-review-2026-12-15-repository-marker-audit.md`.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Summary
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 No repository files were changed during the review. The review found one verified source-tier conflict, one broken
 relative glossary link, stale or inconsistent OpenCode home-path references, unresolved routing references to absent
 skills or commands, a Planner scope ambiguity, a missing navigation block for `docs/agents`, duplicate/malformed
@@ -31,10 +26,8 @@ skill file was read line by line. External URLs and external CLI behavior were n
 The full exact-marker inventory is referenced from the existing 2026-12-15 marker audit rather than duplicated here,
 as agreed for this packet.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Findings
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | Severity | Classification | Finding | Evidence |
 | --- | --- | --- | --- |
 | Medium | Verified conflict | WEF is classified as T1 in the current-job-search brief but as T2 in the source-pack and protocol document. | `docs/research/current-job-search-practice.md:8,60,121`; `docs/research/source-pack-and-research-protocol.md:16,34`; `research/source-pack-and-research-protocol.md:16,34` |
@@ -46,19 +39,15 @@ as agreed for this packet.
 | Low | Verified fact | `GLOSSARY.md` repeats three entries and has a malformed heading. | `GLOSSARY.md:92-94,116-118,120-122,136-146,245`; organization rule at `GLOSSARY.md:7` |
 | Low | Verified fact | `HARM-REDUCTION.md` contains a stray escape and an apparent spelling error. | `prompts/HARM-REDUCTION.md:9,11` |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Specification review
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 Not applicable. No local specification instances are in scope. The existing 2026-12-15 marker audit records two
 spec-authoring schemas but no specification instance and no schema validation run
 (`docs/reviews/human-review-2026-12-15-repository-marker-audit.md:38,53-54`). No schema validator was run for this
 review.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Verification checks
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | Check | Expected result | Observed result | Status | Evidence |
 | --- | --- | --- | --- | --- |
 | Working-tree state | Identify repository changes before review. | Earlier read-only `git status --short` returned no output; no repository files were changed by this review. | passed | Read-only `git status --short`; this packet is the only repository write |
@@ -72,20 +61,16 @@ review.
 | Schema validation | Validate applicable specs against schemas. | Not run; no spec instances in scope. | not run | Existing marker audit at `docs/reviews/human-review-2026-12-15-repository-marker-audit.md:38,53-54` |
 | Runtime checks | Exercise repository behavior. | Not run; documentation-only review. | not run | No runtime command run |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Review-marker audit
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 The full exact-marker inventory for the repository snapshot is recorded in
 `docs/reviews/human-review-2026-12-15-repository-marker-audit.md`. That audit records 204 exact marker comments across
 46 files: 192 documentation markers (188 HTML comments and 4 YAML `#` comments in frontmatter) and 12 code markers
 (11 YAML `#` comments and 1 JSONC `//` comment), with one reference per marker at lines 72-277.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 Per the approved scope for this packet, the 204-row reference table is not duplicated here. No exact markers were
 cleared, restored, or changed by this documentation review. Existing open marker findings remain:
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 - The 2026-12-14 packet uses `human-review-conducted:` instead of the required `human-review-conducted-on:` key
   (`docs/reviews/human-review-2026-12-14-repository-marker-audit.md:1-3`; `AGENTS.md:39`).
 - The three research files are byte-identical duplicates under `research/` and `docs/research/`, duplicating 22
@@ -93,20 +78,16 @@ cleared, restored, or changed by this documentation review. Existing open marker
 - Six agent-profile frontmatter markers and four skill frontmatter markers have ambiguous structural boundaries
   (`docs/reviews/human-review-2026-12-15-repository-marker-audit.md:29-30,297`).
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Marker references
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | Reference | Location | Content type |
 | --- | --- | --- |
 | Full exact-marker reference table | `docs/reviews/human-review-2026-12-15-repository-marker-audit.md:72-277` | Documentation and code references as recorded there |
 | Valid human-review tag search | `docs/reviews/human-review-2026-12-15-repository-marker-audit.md:51` | No valid tags found by existing audit |
 | Duplicate research check | `docs/reviews/human-review-2026-12-15-repository-marker-audit.md:52` | Three byte-identical research files |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Assumptions
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 - The existing 2026-12-15 marker audit applies to the current documentation snapshot; it was not rerun for this
   packet.
 - The reviewed Markdown set is the repository Markdown inventory; non-Markdown configuration and external sources
@@ -114,10 +95,8 @@ cleared, restored, or changed by this documentation review. Existing open marker
 - External URLs and external CLI behavior were not verified.
 - No secrets or private personal data are included in this packet.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Open questions and decisions
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | Question | Decision needed | Exact paths/change requiring approval |
 | --- | --- | --- |
 | Should WEF be T1 or T2 in the shared research protocol? | Choose one tier and update all references consistently. | `docs/research/current-job-search-practice.md`; `docs/research/source-pack-and-research-protocol.md`; `research/source-pack-and-research-protocol.md` |
@@ -129,10 +108,8 @@ cleared, restored, or changed by this documentation review. Existing open marker
 | May the low-risk corrections be applied? | Approve exact edits for duplicates, malformed heading, and typos. | `GLOSSARY.md`; `prompts/HARM-REDUCTION.md`; `docs/research/GLOSSARY.md` if canonical |
 | Should the 2026-12-14 packet's invalid key be corrected or kept as a historical snapshot? | Decide edit or archive. | `docs/reviews/human-review-2026-12-14-repository-marker-audit.md` |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Changes
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 - Created this packet at `docs/reviews/human-review-2026-12-15-documentation-accuracy-consistency.md`.
 - No reviewed artifacts were changed by this review.
 - Checks run: Markdown inventory, grep scans for relative links, path references, source tiers, and skill/command
