@@ -85,7 +85,7 @@ _Avoid_: pack, export, context dump
 A chunk of work inside a **Session**.
 _Avoid_: stage, step
 
-### Work and delivery
+### Work and Felivery
 
 **Issue tracker**:
 The system that holds incoming **Issues** and **Spec** records and tracks work.
@@ -165,7 +165,7 @@ A diagram or schematic picture that makes a concept's or plan's structure,
 flow, or relationships easier to understand.
 _Avoid_: chart, infographic, visual aid
 
-## Domain docs
+## Domain Docs
 
 **Circular definition**:
 A definition that depends directly or indirectly on itself through other terms in the same
@@ -200,7 +200,7 @@ _Avoid_: monorepo, multi-repo
 A repository layout with one **Glossary** at the root and no **Glossary map**.
 _Avoid_: simple repo
 
-## Evidence and protocol
+## Evidence and Protocol
 
 **Explicit evidence**:
 A claim stated directly in a source.
@@ -226,7 +226,7 @@ _Avoid_: comparison
 The rules for **Source tier**, **Recency threshold**, **Citation**, and **Unresolved conflict**.
 _Avoid_: research guide
 
-## Generated content
+## Generated Content
 
 **Deletion marker**:
 The AI-generated annotation left where generated content is deleted.
@@ -254,7 +254,7 @@ _Avoid_: queue, backlog, next up
 The branching structure of decisions in a **Grilling**.
 _Avoid_: decision map
 
-## Harness and environment
+## Harness and Environment
 
 **Test runner**:
 A repeatable command that exercises a project's behavior and reports pass or fail.
@@ -278,7 +278,7 @@ _Avoid_: IDE, editor
 A language model that an **Agent** runs on.
 _Avoid_: agent, bot
 
-## Session runtime
+## Session Runtime
 
 **Context budget**:
 The amount of material a destination can accept.
@@ -336,7 +336,7 @@ _Avoid_: source list, bibliography
 A lossy write-up or summary of a **Primary source**.
 _Avoid_: source, reference
 
-## Spec authoring
+## Spec Authoring
 
 **Spec field order**:
 The sequence of fields inside a **Spec**'s requirement and acceptance items:
@@ -403,7 +403,7 @@ _Avoid_: subtask
 The outcome a **Map** is finding its way to.
 _Avoid_: goal, target
 
-## Writing for agents
+## Writing for Agents
 
 **Cognitive load**:
 The cost on a human of knowing which document to reach for.
@@ -429,7 +429,7 @@ _Avoid_: link, reference
 Moving material behind a **Context pointer** so the main document stays legible.
 _Avoid_: lazy loading, deferral
 
-## Discovery and delivery
+## Discovery and Felivery
 
 **Vertical slice**:
 A narrow end-to-end path through every layer; a **Tracer bullet** is one.
@@ -459,7 +459,7 @@ _Avoid_: implementation ticket
 The state machine that turns incoming **Issues** into **Agent-ready** work.
 _Avoid_: sorting, backlog grooming
 
-## Handoffs and replies
+## Handoffs and Replies
 
 **Reply contract**:
 The instructions that tell a **Chatbot** what to write back and in what order.
@@ -485,7 +485,7 @@ _Avoid_: topic, task
 The part of a **Handoff** that carries the **Send-grill** answers and the task-relevant `AGENTS.md` text.
 _Avoid_: prompt, system prompt
 
-## Research notes
+## Research Notes
 
 **Evidence brief**:
 A **Research note** that summarizes evidence for a design decision.
@@ -499,7 +499,7 @@ _Avoid_: research worktree, scratch branch
 A **Research note** that records a resolved method for a future **Skill**.
 _Avoid_: guide, manual
 
-## Skill types and flow
+## Skill Types and Flow
 
 **Flow**:
 An accepted synonym for **Workflow**.
@@ -524,7 +524,7 @@ _Avoid_: utility skill, misc skill
 A **Skill** that only the user can start.
 _Avoid_: manual skill, explicit skill
 
-## Skill loading and files
+## Skill Loading and Files
 
 **Loaded skill**:
 A **Skill** whose full instructions are in the current **Context window**.
