@@ -1,6 +1,6 @@
 ---
 name: domain-modeling
-description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
+description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing, editing, organizing, or auditing a GLOSSARY.md, or recording or editing an ADR.
 ---
 
 # Domain Modeling
@@ -57,11 +57,25 @@ When domain relationships are being discussed, stress-test them with specific sc
 
 When the user states how something works, check whether the code agrees. If you find a contradiction, surface it: "Your code cancels entire Orders, but you just said partial cancellation is possible. Which is right?"
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ### Update GLOSSARY.md inline
 
 When a term is resolved, update `GLOSSARY.md` right there. Don't batch these up: capture them as they happen. Use the format in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
 
 `GLOSSARY.md` should be totally devoid of implementation details. Do not treat `GLOSSARY.md` as a spec, a scratch pad, or a repository for implementation decisions. It is a glossary and nothing else.
+
+<!-- AI-generated documentation (not reviewed by a human) -->
+### Audit and organize the glossary
+
+Before finishing any create or edit of `GLOSSARY.md`, audit and organize it with [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md):
+
+1. Build the local dependency graph from bold terms in definition bodies that are defined in the same glossary.
+2. Find cycles and rewrite definitions to break them. Ask for approval when a rewrite changes meaning, and stop if a term cannot be defined without the cycle.
+3. Merge duplicate entries whose meanings agree; stop for user review when they conflict.
+4. Compute longest-path depth after the glossary is acyclic.
+5. Select base terms, place them first, and group deeper terms under thematic headings by depth and alphabet.
+
+**Done when:** no cycles or unresolved duplicates remain, and the glossary matches the layout and worked example in [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md).
 
 ### Offer ADRs sparingly
 
