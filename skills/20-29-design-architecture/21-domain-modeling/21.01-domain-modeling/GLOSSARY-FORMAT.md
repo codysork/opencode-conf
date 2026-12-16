@@ -1,4 +1,3 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # GLOSSARY.md Format
 
 ## Structure
