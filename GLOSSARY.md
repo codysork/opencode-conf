@@ -171,6 +171,11 @@ _Avoid_: chart, infographic, visual aid
 A definition that depends directly or indirectly on itself through other terms in the same
 glossary.
 
+**Cognitive debt**:
+The gap between a developer's working mental model of a repository and its documented
+or implemented behavior.
+_Avoid_: knowledge debt, understanding debt
+
 **Definition depth**:
 The longest local dependency chain under a term's definition; `0` when it references no
 other term in the same glossary.

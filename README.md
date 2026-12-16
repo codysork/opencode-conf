@@ -19,7 +19,6 @@ The repo's [AGENTS.md](AGENTS.md) is the standing instruction file OpenCode load
 - [70-79 Documentation](#70-79-documentation)
 - [90-99 Archive Experiments](#90-99-archive-experiments)
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Agents
 
 | AGENT | PURPOSE | WHAT IT DOES | USE CASES |
@@ -44,7 +43,6 @@ expected.
 
 ## 00-09 System
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 01.01 | [wait-what](skills/00-09-system/01-communication/01.01-wait-what/SKILL.md) | Recovers a message that did not land. | Re-pitches the last message with context, in Simplified Technical English and glossary terms. | Use after confusion, unexplained jargon, or a lost thread. |
@@ -61,6 +59,7 @@ expected.
 | 06.01 | [johnny-decimal](skills/00-09-system/06-taxonomy/06.01-johnny-decimal/SKILL.md) | Keeps numbered folders findable and stable. | Assigns area, category, and ID slots, names directories, and updates references without renumbering gaps. | Use to place a new item, merge categories, or rename a numbered directory. |
 | 07.01 | [retro](skills/00-09-system/07-retrospectives/07.01-retro/SKILL.md) | Improves the agent's environment after a session. | Reviews primary sources and proposes navigation, automated-check, standards, and tooling fixes by severity. | Use after a build, a sideways session, or repeated mistakes. |
 | 08.01 | [setup-matt-pocock-skills](skills/00-09-system/08-skill-setup/08.01-setup-matt-pocock-skills/SKILL.md) | Configures a repo for the engineering skills. | Records the issue tracker, triage labels, and domain-doc layout in docs/agents/. | Use once before the first engineering flow or when switching trackers. |
+| 09.01 | [check-mental-map](skills/00-09-system/09-mental-map/09.01-check-mental-map/SKILL.md) | Tests a developer's mental map of the repo. | Asks 5 multiple-choice questions grounded in docs, specs, tests, and code, then routes gaps to the mental map, the repo, or OpenCode settings. | Use to track cognitive debt or check understanding after changes. |
 
 ## 10-19 Discovery Planning
 
@@ -84,7 +83,6 @@ expected.
 
 ## 20-29 Design Architecture
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 21.01 | [domain-modeling](skills/20-29-design-architecture/21-domain-modeling/21.01-domain-modeling/SKILL.md) | Keeps the project's domain language precise. | Challenges fuzzy terms, tests scenarios, updates and organizes GLOSSARY.md, audits cycles and duplicates, and offers ADRs sparingly. | Use when naming concepts or editing, auditing, or organizing a glossary or ADR. |
@@ -120,7 +118,6 @@ expected.
 | 62.01 | [version-changelog](skills/60-69-delivery-operations/62-release-notes/62.01-version-changelog/SKILL.md) | Prepares release notes and a version recommendation. | Reviews changes, proposes a version, updates approved metadata and changelogs, and verifies. | Use for release notes, changelog updates, or version bumps. |
 | 63.01 | [wizard](skills/60-69-delivery-operations/63-wizards/63.01-wizard/SKILL.md) | Guides a human through steps only they can perform. | Scopes the procedure, maps each stage, then authors and verifies a bash wizard from the template. | Use for provisioning, credentials or CI secrets, third-party dashboards, migrations, or cutovers. |
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## 70-79 Documentation
 
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
