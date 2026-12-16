@@ -31,7 +31,6 @@ handoff, then guides one verified correction.
 - **Choice:** User-invoked; `disable-model-invocation: true`.
 - **Reason:** The user chooses when to suspend the active task and begin recovery.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Inputs
 
 - **Required:** The original request, the approved session definition at
@@ -46,7 +45,6 @@ handoff, then guides one verified correction.
 - **Optional or defaults:** Use a different subagent model when one is readily
   available; this is encouraged, not required.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Evidence standard
 
 - **Sufficient evidence:** The supplied material is sufficient for independent
@@ -76,7 +74,6 @@ handoff, then guides one verified correction.
   directory, report its exact path, and direct the user to start a new session
   and invoke [pickup-handoff](../../04-session-handoff/04.02-pickup-handoff/SKILL.md).
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Action limits
 
 - **May do:** Inspect session and work-state evidence without changing it;
@@ -99,7 +96,6 @@ handoff, then guides one verified correction.
   task-changing commands. If that cannot be confirmed, stop and ask. This Skill
   changes no agent permissions or configuration.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
 1. **Pause and gather inputs** — Stop task-changing actions. Re-read the
@@ -148,7 +144,6 @@ handoff, then guides one verified correction.
    when:** The correction and its result are evidenced. If verification fails,
    stop and report; do not loop or make another correction.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Gates
 
 - **Continued-failure gate:** Evidence must show failure to regain task
@@ -175,7 +170,6 @@ handoff, then guides one verified correction.
   - **Pass when:** One correction meets the original expectation under an authorized check.
   - **If it fails:** Stop, report the unmet condition, and do not retry again.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Hard stops
 
 - Stop if no approved session definition exists; ask the user to create one
@@ -191,7 +185,6 @@ handoff, then guides one verified correction.
   blocker and ask for input only when the user must make a decision; do not ask
   the user to provide evidence.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Completion check
 
 - [ ] Report the expectation and source including the session definition
