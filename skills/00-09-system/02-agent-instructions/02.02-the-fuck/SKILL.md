@@ -11,7 +11,6 @@ stronger recovery; if failure continues after correction or a clear repeated
 pattern emerges, the user may separately invoke
 [what-in-the-actual-fuck](../02.03-what-in-the-actual-fuck/SKILL.md).
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Purpose and scope
 
 - **Job:** Restore task alignment after one initial or isolated drift,
@@ -29,7 +28,6 @@ pattern emerges, the user may separately invoke
 - **Reason:** The user chooses when to run a light reset. Neither the model nor
   another Skill starts it.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Inputs
 
 - **Required:** The latest user request, the approved session definition,
@@ -47,7 +45,6 @@ pattern emerges, the user may separately invoke
 - **Format and destination:** The current session and authorized work area; no
   separate artifact.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Action limits
 
 - **May do:** Re-read the request, instructions, and approved session
@@ -62,7 +59,6 @@ pattern emerges, the user may separately invoke
 - **Enforcement:** `disable-model-invocation: true` makes this user-invoked.
   Other action limits are instructions; this Skill adds no tool permissions.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
 1. **Re-read** — Assume prior context may be stale; stop and read the latest
@@ -83,7 +79,6 @@ pattern emerges, the user may separately invoke
    and leave the choice of stronger recovery to the user. **Done when:** The
    result and any remaining blocker are reported accurately.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Gates
 
 - **Evidence gate:** The missed requirement must be grounded in the active
@@ -96,7 +91,6 @@ pattern emerges, the user may separately invoke
   - **Pass when:** No broader scope or permission is needed.
   - **If it fails:** Stop and ask for approval before continuing.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Hard stops
 
 - Stop if no approved session definition exists, instructions conflict, the
@@ -105,7 +99,6 @@ pattern emerges, the user may separately invoke
 - Stop after the light correction if the failure continues; report it and let
   the user choose whether to invoke a stronger recovery.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Completion check
 
 - [ ] Report either the corrected result and verification against the request
