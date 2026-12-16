@@ -35,11 +35,11 @@ A human review tag is exactly this YAML frontmatter block at the top of the file
 
 ```yaml
 ---
-human-review-conducted-on: YYYY-MM-DD HH:MM:SS
+human-review-conducted: YYYY-MM-DD HH:MM:SS
 ---
 ```
 
-In a file that already has YAML frontmatter, add the `human-review-conducted-on` key inside that existing block
+In a file that already has YAML frontmatter, add the `human-review-conducted` key inside that existing block
 instead of creating a second block.
 
 If it is newer than the most recent agent edit, treat the file as human-reviewed and do not restore removed
