@@ -6,7 +6,6 @@ Base terms come first, then deeper terms ordered by depth and thematic heading. 
 
 ## Base Terms
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Agent Reviews and Behavior
 
 **Team of reviewers**:
@@ -22,7 +21,6 @@ An observable **Agent** response or action that conflicts with the active taskâ€
 OpenCode's built-in `plan` **Agent**, disabled in this configuration.
 _Avoid_: Planner
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Clean Code
 
 **Clean Code Principles**:
@@ -31,7 +29,6 @@ maintain, summarized from Robert C. Martin's *Clean Code* and applied by the
 **clean-refactor** skill.
 _Avoid_: style guide, best practices
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Core Concepts
 
 **ADR**:
@@ -62,7 +59,6 @@ _Avoid_: requirements doc, design doc
 A path through **Skills** for one kind of work.
 _Avoid_: pipeline
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Documentation and Agent Writing
 
 **Cognitive load**:
@@ -90,7 +86,6 @@ _Avoid_: rules file, config, steering file
 A **Context pointer** that helps an **Agent** find a file.
 _Avoid_: link, reference
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Domain Model
 
 **Domain model**:
@@ -109,7 +104,6 @@ _Avoid_: monorepo, multi-repo
 A repository layout with one **Glossary** at the root and no **Glossary map**.
 _Avoid_: simple repo
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Evidence and Protocol
 
 **Explicit evidence**:
@@ -132,7 +126,6 @@ _Avoid_: assumption, guess
 The first test for an **Unresolved conflict**: whether two claims address the same question, population, geography, and time window.
 _Avoid_: comparison
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Generated Content
 
 **Deletion marker**:
@@ -151,7 +144,6 @@ _Avoid_: watermark, stamp
 Low-value generated content that adds cost without earning its place.
 _Avoid_: cruft, bloat
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Glossary Audits
 
 **Circular definition**:
@@ -170,7 +162,6 @@ other term in the same glossary.
 **Base term**:
 A glossary term with a **Definition depth** of `0` or `1`; base terms appear first in `GLOSSARY.md`.
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Grilling
 
 **Frontier**:
@@ -185,7 +176,6 @@ _Avoid_: interview, Q&A
 The branching structure of decisions in a **Grilling**.
 _Avoid_: decision map
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Harness and Platform
 
 **OpenCode**:
@@ -208,7 +198,6 @@ _Avoid_: runtime, setup
 A language model that an **Agent** runs on.
 _Avoid_: agent, bot
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Research and Design
 
 **Model council**:
@@ -240,7 +229,6 @@ _Avoid_: report, summary
 A throwaway Git branch that holds a **Research note**, pushed but never merged.
 _Avoid_: research worktree, scratch branch
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Session Runtime
 
 **Context budget**:
@@ -257,7 +245,6 @@ success criteria, stop conditions, constraints, and context pointers. Later
 **Agents** use it as the authoritative expectation for the **Session**.
 _Avoid_: prompt, plan, brief
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Sources
 
 **Anecdotal source**:
@@ -284,7 +271,6 @@ _Avoid_: source, reference
 A named set of sources organized by **Source slot** and **Source tier** for one research domain.
 _Avoid_: source list, bibliography
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Spec Authoring
 
 **Repo schema**:
@@ -296,7 +282,6 @@ The sequence of fields inside a **Spec**'s requirement and acceptance items:
 dependency depth first (shallowest field first), then alphabetical.
 _Avoid_: key order, field sorting
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Taxonomy
 
 **Area**:
@@ -311,7 +296,6 @@ _Avoid_: numbering scheme, folder scheme
 A two-digit group of **IDs** inside an **Area**, written `NN-name`.
 _Avoid_: folder, group
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Wayfinding
 
 **Fog of war**:
@@ -322,7 +306,6 @@ _Avoid_: backlog, someday
 The **Workflow** that charts **Decision tickets** for work too large for one **Session**.
 _Avoid_: exploration
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Agent Roles
 
 **Builder**:
@@ -357,7 +340,6 @@ The read-only subagent that merges **Model council** proposals and judge
 results into one design proposal.
 _Avoid_: judge, merger
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Context, Handoff, and Replies
 
 **Context window**:
@@ -384,7 +366,6 @@ _Avoid_: stage, step
 The instructions that tell a **Chatbot** what to write back and in what order.
 _Avoid_: output format, response template
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ### Work and Felivery
 
 **Flow**:
@@ -406,7 +387,6 @@ _Avoid_: command, prompt, tool
 A narrow end-to-end path through every layer; a **Tracer bullet** is one.
 _Avoid_: horizontal slice
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Agents
 
 **Build**:
@@ -414,7 +394,6 @@ OpenCode's built-in `build` **Agent**, distinct from this configuration's
 custom **Builder**.
 _Avoid_: Builder
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Context and Session Mechanics
 
 **Context load**:
@@ -433,7 +412,6 @@ _Avoid_: helper agent, worker, background agent
 A condensed account of the current **Context window**.
 _Avoid_: transcript, recap
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Discovery and Felivery
 
 **Issue**:
@@ -460,7 +438,6 @@ _Avoid_: implementation ticket
 The state machine that turns incoming **Issues** into **Agent-ready** work.
 _Avoid_: sorting, backlog grooming
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Handoffs and Replies
 
 **Clause**:
@@ -483,7 +460,6 @@ _Avoid_: topic, task
 The part of a **Handoff** that carries the **Send-grill** answers and the task-relevant `AGENTS.md` text.
 _Avoid_: prompt, system prompt
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Research Protocol and Sources
 
 **Playbook**:
@@ -498,7 +474,6 @@ _Avoid_: research guide
 A lossy write-up or summary of a **Primary source**.
 _Avoid_: source, reference
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Skill Loading and Files
 
 **Loaded skill**:
@@ -521,7 +496,6 @@ _Avoid_: skill command
 The file that holds a **Skill**'s instructions.
 _Avoid_: skill file, prompt file
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Skill Types and Flow
 
 **Model-invoked skill**:
@@ -544,21 +518,18 @@ _Avoid_: utility skill, misc skill
 A **Skill** that only the user can start.
 _Avoid_: manual skill, explicit skill
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Spec Schemas
 
 **Bundled schema**:
 The fallback JSON Schema shipped beside the sdd-yaml-spec **Skill**, used when a repository has no **Repo schema**.
 _Avoid_: canonical schema, default schema
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Taxonomy IDs
 
 **ID**:
 One thing in a **Category**, written `NN.NN-name`.
 _Avoid_: item number, slot
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 ## Wayfinding
 
 **AFK**:
