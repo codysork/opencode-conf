@@ -387,6 +387,11 @@ _Avoid_: command, prompt, tool
 A narrow end-to-end path through every layer; a **Tracer bullet** is one.
 _Avoid_: horizontal slice
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**WORKFLOW.md**:
+The optional repository file that defines the **Workflow** an **Agent** follows.
+_Avoid_: workflow file, workflow config
+
 ## Agents
 
 **Build**:
