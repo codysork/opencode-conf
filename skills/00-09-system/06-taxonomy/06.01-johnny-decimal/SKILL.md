@@ -17,8 +17,10 @@ Use AC.ID notation: an **area** is two digits plus a range (`10-19`), a **catego
 └── 12-category-name/
 ```
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 - Areas step by ten: `00-09` for system/meta, then `10-19`, `20-29`, and so on.
-- Category numbers start at the area's tens digit plus one (`11`, `12`, ...).
+- Each Area may use its first number (`00`, `10`, `20`, ...) for a meta Category;
+  other Category numbers start at the area's tens digit plus one (`11`, `12`, ...).
 - IDs start at `.01` and increment by `.01`. Keep them stable once assigned.
 - Directory names are `<number>-<kebab-case-name>`. The number carries order; the name carries meaning.
 
@@ -39,8 +41,10 @@ Use AC.ID notation: an **area** is two digits plus a range (`10-19`), a **catego
 
 ## Workflow
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 1. Choose the area by topic. If none fits, propose a new area instead of forcing the item into one.
-2. Pick the next free category in that area, or reuse one whose topic already matches.
+2. Pick the next free category in that area, use its meta Category (`00`, `10`,
+   ...) for area-wide meta items, or reuse one whose topic already matches.
 3. Assign the next free ID in the category, starting at `.01`.
 4. Name directories `<number>-<kebab-name>`; keep supporting files beside `SKILL.md`.
 5. Check IDs are unique and update cross-references before reporting the move.

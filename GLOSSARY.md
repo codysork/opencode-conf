@@ -296,6 +296,11 @@ _Avoid_: numbering scheme, folder scheme
 A two-digit group of **IDs** inside an **Area**, written `NN-name`.
 _Avoid_: folder, group
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Meta category**:
+The optional first number in an **Area** (`00`, `10`, `20`, ...), used for items about the area.
+_Avoid_: meta folder, 00 category
+
 ### Wayfinding
 
 **Fog of war**:
