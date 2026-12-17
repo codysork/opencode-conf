@@ -296,7 +296,6 @@ _Avoid_: numbering scheme, folder scheme
 A two-digit group of **IDs** inside an **Area**, written `NN-name`.
 _Avoid_: folder, group
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Meta category**:
 The optional first number in an **Area** (`00`, `10`, `20`, ...), used for items about the area.
 _Avoid_: meta folder, 00 category
@@ -520,7 +519,6 @@ _Avoid_: automatic skill, auto skill
 A starting situation that generates work and merges onto the **Main flow**.
 _Avoid_: entry point, intake
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **Router skill**:
 A **Skill** that names other **Skills** and when to reach for each.
 _Avoid_: index skill, menu skill
