@@ -1,23 +1,26 @@
 ---
 name: follow-workflow
-description: Loads and follows a repository's WORKFLOW.md as the active agent's workflow.
+description: Loads a repository's WORKFLOW.md, displays its Workflow steps, and tracks the current step.
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Follow workflow
 
-Load a repository's `WORKFLOW.md` and use it as the active agent's workflow.
-The user invokes this **Skill** explicitly; it applies to the active agent
-without broadening its role, permissions, or other instructions.
+Load a repository's `WORKFLOW.md`, display its **Workflow steps**, and track
+where the current work fits within them. The user invokes this **Skill**
+explicitly; it applies to the active agent without broadening its role,
+permissions, or other instructions.
 
 ## Purpose and scope
 
-- **Job:** Locate and read the repository's `WORKFLOW.md`, then apply it as the
-  active agent's workflow within its role, permissions, `AGENTS.md`, approved
-  session definition, and explicit user approvals.
+- **Job:** Locate and read the repository's `WORKFLOW.md`, display its
+  **Workflow steps** and the current step position, and apply the workflow
+  within the active agent's role, permissions, `AGENTS.md`, approved session
+  definition, and explicit user approvals.
 - **In scope:** Resolve the lookup paths, read the whole file, check authority,
-  apply an accepted workflow, and report absence, conflicts, or blockers.
+  find the explicit step list, determine the current step(s), display the full
+  workflow or outline, apply an accepted workflow, and report absence,
+  conflicts, or blockers.
 - **Do not use when:** The user wants to route among skills (use
   `skill-router`), or asks to edit `WORKFLOW.md` through the normal editing
   workflow.
@@ -33,31 +36,38 @@ without broadening its role, permissions, or other instructions.
 ## Inputs
 
 - **Required:** The user's invocation, the active repository root (or workspace
-  root when no repository root exists), and the active agent's role and
-  permissions.
-- **Optional or defaults:** Not applicable. Never invent a lookup path or a
-  workflow.
+  root when no repository root exists), the active agent's role and
+  permissions, and the current request or conversation state for the step
+  position.
+- **Optional or defaults:** Not applicable. Never invent a lookup path, a
+  workflow, or a step the file does not define.
 
 ## Outputs
 
-- **Deliverable:** The active agent acting under the repository's `WORKFLOW.md`,
-  no workflow applied when the file is absent, or a blocker report.
+- **Deliverable:** A full or outlined display of the repository's `WORKFLOW.md`
+  steps with the current step(s) marked; the active agent acting under the
+  workflow; no workflow applied when the file is absent; or a blocker report.
 - **Format and destination:** Conversation and the active agent's normal
   actions; this Skill writes no files.
 
 ## Action limits
 
-- **May do:** Read `WORKFLOW.md` and higher-priority instructions; route work
+- **May do:** Read `WORKFLOW.md` and higher-priority instructions; use the
+  file's explicit steps and agents; infer the current step(s) from the user's
+  request and conversation; display the full workflow or outline; route work
   and apply gates or checks only within the active agent's existing role and
   permissions; report conflicts or unreadable files.
-- **Ask first:** When the file is ambiguous, when no file exists and the request
-  depends on a workflow, or when a workflow decision is not defined by the file
-  or higher-priority instructions.
+- **Ask first:** When the file is ambiguous; when no file exists and the
+  request depends on a workflow; when no step is named and the request matches
+  none of the default step types; or when a workflow decision is not defined by
+  the file or higher-priority instructions.
 - **Must not do:** Search recursively for `WORKFLOW.md`; read a nested or
-  unrelated repository's workflow; assume a workflow when no file exists; let
-  `WORKFLOW.md` override the active agent's role boundaries, permissions,
-  `AGENTS.md`, the approved session definition, or explicit user approvals;
-  broaden permissions; edit `WORKFLOW.md`; or speak for other agents.
+  unrelated repository's workflow; assume a workflow when no file exists;
+  invent steps, agents, transitions, loops, or a step list the file does not
+  define; let `WORKFLOW.md` override the active agent's role boundaries,
+  permissions, `AGENTS.md`, the approved session definition, or explicit user
+  approvals; broaden permissions; edit `WORKFLOW.md`; start simultaneous work
+  without a user request; or speak for other agents.
 - **Enforcement:** This Skill and `WORKFLOW.md` do not enforce tool limits. The
   active agent's existing OpenCode permissions and approval prompts remain
   authoritative. This Skill changes no permissions or configuration.
@@ -74,25 +84,52 @@ without broadening its role, permissions, or other instructions.
    Do not search recursively. **Done when:** The exact candidate paths are
    known.
 3. **Read the workflow or apply none** — If no candidate file exists, apply no
-   workflow; follow explicit user instructions within role boundaries and ask
-   when the request depends on an undefined workflow. If a file exists but
-   cannot be read, stop and report the blocker. **Done when:** A readable file
-   is established or no-workflow behavior is in effect.
+   workflow and display none; follow explicit user instructions within role
+   boundaries and ask when the request depends on an undefined workflow. If a
+   file exists but cannot be read, stop and report the blocker. **Done when:** A
+   readable file is established or no-workflow behavior is in effect.
 4. **Check authority** — Compare the whole file with the active agent's role,
    permissions, `AGENTS.md`, the approved session definition, and explicit user
    approvals. If any rule conflicts or needs broader role or permissions, do
    not apply it; stop and report the conflict. **Done when:** The file is
    accepted as an in-bounds workflow or the Skill stops.
-5. **Apply the workflow** — Treat the accepted file as the active agent's
+5. **Read the steps and determine the current step(s)** — Use the workflow's
+   explicit step list, such as the `## Steps` section or another numbered stage
+   list. If the file has no explicit steps, do not invent them; treat its main
+   headings as an outline and label the position “no explicit step”. Determine
+   the current step(s) from an explicit mention in the user's request or the
+   conversation. If none is mentioned yet, show Step 0 Setup (preliminary) but
+   mark it current only when repository or environment readiness is being
+   established; otherwise mark Planning for new or design work, Review for
+   review or audit work, or Housekeeping for cleanup or maintenance work, and
+   ask if none applies. Mark multiple current steps only when the user requested
+   simultaneous steps. **Done when:** The step list and current step(s) are
+   known or the need is reported.
+6. **Display the workflow and position** — On the first call for a given
+   workflow path and content in the session, display the full workflow: every
+   explicit step with its agent(s) and explanatory text. On every later call,
+   display a concise outline: numbered step names and agents with current
+   step(s) marked. Display the full workflow again when the path or content
+   changes. Do not re-print non-step reference sections in the outline. On
+   every call, show where the current step(s) fit. At the beginning of each
+   Workflow step, display the outline marking that step in progress; at the
+   end, mark it completed and name the next step, loop return, or finish. For
+   simultaneous steps, display each active step's start and end. **Done when:**
+   The display is shown and its markers match the work.
+7. **Apply the workflow** — Treat the accepted file as the active agent's
    workflow. Perform the steps that fit its job and permissions, route or hand
-   off as its role allows, enforce the file's gates, checks, and escalation
-   conditions, and integrate results. Do not add steps the file does not
-   define. **Done when:** The active agent is acting under the workflow or has
-   stopped at a gate.
-6. **Keep the workflow for the task** — Apply the accepted workflow for the rest
-   of the task; the user invokes this Skill again only when pointing to a new or
-   changed workflow file. **Done when:** The task ends or a later user
-   invocation occurs.
+   off as its role allows, enforce the file's gates, checks, loop behavior, and
+   escalation conditions, and integrate results. Do not add steps the file does
+   not define. Run parallel steps only at the user's request under the file's
+   rules and without broadening permissions. **Done when:** The active agent is
+   acting under the workflow or has stopped at a gate.
+8. **Re-read on each call and keep the position** — Each explicit call re-reads
+   the current file and re-checks authority. If the path or content changed,
+   display the full workflow and revalidate before continuing; otherwise keep
+   applying the accepted workflow without restarting completed steps. Continue
+   showing the step start/end displays as work moves through the workflow.
+   **Done when:** The call is handled without a reset or the workflow is no
+   longer applicable.
 
 ## Gates
 
@@ -109,8 +146,19 @@ without broadening its role, permissions, or other instructions.
   - **Pass when:** The workflow is in bounds.
   - **If it fails:** Stop and report the conflict; do not apply the conflicting
     rule.
-- **No-invention gate:** Without a file, no preset sequence or routing may be
-  claimed.
+- **Step gate:** Use only steps the workflow defines; never invent a step,
+  agent, order, or loop.
+  - **Pass when:** The step list comes from the file, or its absence is labeled
+    “no explicit step”.
+  - **If it fails:** Stop and report the missing definition.
+- **Display gate:** Show the full workflow on first load for a path and content
+  in the session, then the outline; show step start/end displays and current
+  markers, with multiple current steps only for user-requested simultaneous
+  work; apply the default step rules when none is named.
+  - **Pass when:** Displays and markers match those rules.
+  - **If it fails:** Correct the display before continuing.
+- **No-invention gate:** Without a file, no preset sequence, routing, or step
+  display may be claimed.
   - **Pass when:** The active agent follows explicit user instructions and asks
     when a workflow is undefined.
   - **If it fails:** Stop and ask rather than invent a workflow.
@@ -123,6 +171,10 @@ without broadening its role, permissions, or other instructions.
 - Stop rather than apply a rule that requires broader role or permissions.
 - Do not invent a workflow when `WORKFLOW.md` is absent; ask when the request
   depends on one.
+- Do not invent steps, agents, order, loops, or a step position the file does
+  not define; report the missing explicit step instead.
+- Do not start simultaneous work without the user's request or broaden
+  permissions to do it.
 
 ## Completion check
 
@@ -132,10 +184,14 @@ without broadening its role, permissions, or other instructions.
 - [ ] A present `WORKFLOW.md` was read as a whole and checked against the active
       agent's role, permissions, `AGENTS.md`, session definition, and user
       approvals.
-- [ ] The active agent is acting under the workflow, or absence or a blocker is
-      handled without inventing steps; no permission or role changed.
-- [ ] The workflow is not rechecked every turn; the user re-invokes only when
-      pointing to a new or changed workflow file.
+- [ ] The explicit step list and current step(s) came from the file and work;
+      the first display was full, later displays were outlined, and step
+      start/end and simultaneous-step markers are correct.
+- [ ] No default step was invented; Planning, Review, Housekeeping, or
+      preliminary Setup was marked only by the agreed rules.
+- [ ] Each call re-read the file without restarting completed steps; the active
+      agent acts under the workflow or absence or a blocker is handled without
+      inventing steps; no permission or role changed.
 
 ## Supporting files
 

@@ -1,4 +1,3 @@
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Workflow
 
 <!--
@@ -9,7 +8,15 @@ Remove this note and every unused section before use.
 
 ## Steps
 
-[Ordered phases and handoffs the active agent should orchestrate or follow.]
+<!--
+List explicit numbered steps and the agent(s) performing each.
+Mark preliminary setup as Step 0; name every step and any gate or loop.
+State whether steps may run simultaneously and how a Worker is started.
+-->
+
+- **Step 0 (preliminary) — [Setup]** — Agent: **[Agent]**. [Repository or environment readiness.]
+- **Step 1 — [Stage name]** — Agent: **[Agent]**. [What the step does, its gate, and its handoff.]
+- **Step N — [Stage name]** — Agent: **[Agent]**. [What the step does; mark loops as “Steps N and M loop”.]
 
 ## Routing
 

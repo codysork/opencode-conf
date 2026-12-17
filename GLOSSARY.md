@@ -56,7 +56,7 @@ The agreed contract for a change.
 _Avoid_: requirements doc, design doc
 
 **Workflow**:
-A path through **Skills** for one kind of work.
+A series of stages involving **Agents** to go from planning to complete, reviewed code.
 _Avoid_: pipeline
 
 ### Documentation and Agent Writing
@@ -392,7 +392,6 @@ _Avoid_: command, prompt, tool
 A narrow end-to-end path through every layer; a **Tracer bullet** is one.
 _Avoid_: horizontal slice
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 **WORKFLOW.md**:
 The optional repository file that defines the **Workflow** an **Agent** follows.
 _Avoid_: workflow file, workflow config
@@ -545,6 +544,17 @@ _Avoid_: canonical schema, default schema
 **ID**:
 One thing in a **Category**, written `NN.NN-name`.
 _Avoid_: item number, slot
+
+## Workflow and Workers
+
+**Workflow step**:
+One stage in a **Workflow**, performed by an **Agent**, with a **Planner** gate where needed.
+_Avoid_: task, stage
+
+**Worker**:
+An **Agent** other than the one **Manager** that performs a **Workflow step**,
+sequential or parallel; one **Manager** coordinates any number of Workers.
+_Avoid_: parallel agent, helper
 
 ## Wayfinding
 
