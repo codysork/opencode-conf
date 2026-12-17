@@ -7,247 +7,172 @@ permissions:
     resource: "*"
     effect: deny
   - action: edit
-    resource: "test/**"
+    resource: "test/*"
     effect: allow
   - action: edit
-    resource: "**/test/**"
+    resource: "*/test/*"
     effect: allow
   - action: edit
-    resource: "tests/**"
+    resource: "tests/*"
     effect: allow
   - action: edit
-    resource: "**/tests/**"
+    resource: "*/tests/*"
     effect: allow
   - action: edit
-    resource: "__tests__/**"
+    resource: "__tests__/*"
     effect: allow
   - action: edit
-    resource: "**/__tests__/**"
+    resource: "*/__tests__/*"
     effect: allow
   - action: edit
-    resource: "test-support/**"
+    resource: "test-support/*"
     effect: allow
   - action: edit
-    resource: "**/test-support/**"
+    resource: "*/test-support/*"
     effect: allow
   - action: edit
-    resource: "test-utils/**"
+    resource: "test-utils/*"
     effect: allow
   - action: edit
-    resource: "**/test-utils/**"
+    resource: "*/test-utils/*"
     effect: allow
   - action: edit
-    resource: "__fixtures__/**"
+    resource: "__fixtures__/*"
     effect: allow
   - action: edit
-    resource: "**/__fixtures__/**"
+    resource: "*/__fixtures__/*"
     effect: allow
   - action: edit
-    resource: "__snapshots__/**"
+    resource: "__snapshots__/*"
     effect: allow
   - action: edit
-    resource: "**/__snapshots__/**"
+    resource: "*/__snapshots__/*"
     effect: allow
   - action: edit
-    resource: "__mocks__/**"
+    resource: "__mocks__/*"
     effect: allow
   - action: edit
-    resource: "**/__mocks__/**"
+    resource: "*/__mocks__/*"
     effect: allow
   - action: edit
     resource: "*.test.*"
     effect: allow
   - action: edit
-    resource: "**/*.test.*"
-    effect: allow
-  - action: edit
     resource: "*.spec.*"
-    effect: allow
-  - action: edit
-    resource: "**/*.spec.*"
     effect: allow
   - action: edit
     resource: "*_test.*"
     effect: allow
   - action: edit
-    resource: "**/*_test.*"
-    effect: allow
-  - action: edit
     resource: "test_*.*"
     effect: allow
   - action: edit
-    resource: "**/test_*.*"
+    resource: "*/test_*.*"
     effect: allow
   - action: edit
-    resource: "doc/**"
+    resource: "doc/*"
     effect: deny
   - action: edit
-    resource: "**/doc/**"
+    resource: "*/doc/*"
     effect: deny
   - action: edit
-    resource: "docs/**"
+    resource: "docs/*"
     effect: deny
   - action: edit
-    resource: "**/docs/**"
+    resource: "*/docs/*"
     effect: deny
   - action: edit
     resource: "*.md"
     effect: deny
   - action: edit
-    resource: "**/*.md"
-    effect: deny
-  - action: edit
     resource: "*.mdx"
-    effect: deny
-  - action: edit
-    resource: "**/*.mdx"
     effect: deny
   - action: edit
     resource: "*.rst"
     effect: deny
   - action: edit
-    resource: "**/*.rst"
-    effect: deny
-  - action: edit
     resource: "*.adoc"
-    effect: deny
-  - action: edit
-    resource: "**/*.adoc"
     effect: deny
   - action: edit
     resource: "*.markdown"
     effect: deny
   - action: edit
-    resource: "**/*.markdown"
+    resource: "spec/*"
     effect: deny
   - action: edit
-    resource: "spec/**"
+    resource: "*/spec/*"
     effect: deny
   - action: edit
-    resource: "**/spec/**"
+    resource: "specs/*"
     effect: deny
   - action: edit
-    resource: "specs/**"
-    effect: deny
-  - action: edit
-    resource: "**/specs/**"
+    resource: "*/specs/*"
     effect: deny
   - action: edit
     resource: "*.spec.json"
     effect: deny
   - action: edit
-    resource: "**/*.spec.json"
-    effect: deny
-  - action: edit
     resource: "*.spec.yaml"
-    effect: deny
-  - action: edit
-    resource: "**/*.spec.yaml"
     effect: deny
   - action: edit
     resource: "*.spec.yml"
     effect: deny
   - action: edit
-    resource: "**/*.spec.yml"
-    effect: deny
-  - action: edit
     resource: "*.schema.*"
-    effect: deny
-  - action: edit
-    resource: "**/*.schema.*"
     effect: deny
   - action: edit
     resource: "*.config.*"
     effect: deny
   - action: edit
-    resource: "**/*.config.*"
-    effect: deny
-  - action: edit
     resource: "*.conf.*"
-    effect: deny
-  - action: edit
-    resource: "**/*.conf.*"
     effect: deny
   - action: edit
     resource: "*.ini"
     effect: deny
   - action: edit
-    resource: "**/*.ini"
-    effect: deny
-  - action: edit
     resource: "*.toml"
-    effect: deny
-  - action: edit
-    resource: "**/*.toml"
     effect: deny
   - action: edit
     resource: "package.json"
     effect: deny
   - action: edit
-    resource: "**/package.json"
+    resource: "*/package.json"
     effect: deny
   - action: edit
     resource: "conftest.py"
     effect: deny
   - action: edit
-    resource: "**/conftest.py"
-    effect: deny
-  - action: edit
-    resource: "pytest.ini"
-    effect: deny
-  - action: edit
-    resource: "**/pytest.ini"
-    effect: deny
-  - action: edit
-    resource: "tox.ini"
-    effect: deny
-  - action: edit
-    resource: "**/tox.ini"
+    resource: "*/conftest.py"
     effect: deny
   - action: edit
     resource: "Makefile"
     effect: deny
   - action: edit
-    resource: "**/Makefile"
+    resource: "*/Makefile"
     effect: deny
   - action: edit
     resource: "Justfile"
     effect: deny
   - action: edit
-    resource: "**/Justfile"
+    resource: "*/Justfile"
     effect: deny
   - action: edit
     resource: "*.sh"
     effect: deny
   - action: edit
-    resource: "**/*.sh"
-    effect: deny
-  - action: edit
     resource: "*.bash"
-    effect: deny
-  - action: edit
-    resource: "**/*.bash"
     effect: deny
   - action: edit
     resource: "*.ps1"
     effect: deny
   - action: edit
-    resource: "**/*.ps1"
-    effect: deny
-  - action: edit
     resource: "*.bat"
-    effect: deny
-  - action: edit
-    resource: "**/*.bat"
     effect: deny
   - action: edit
     resource: "*.cmd"
     effect: deny
   - action: edit
-    resource: "**/*.cmd"
-    effect: deny
-  - action: edit
-    resource: "/tmp/opencode/session-definition/**"
+    resource: "/tmp/opencode/session-definition/*"
     effect: ask
   - action: shell
     resource: "*"

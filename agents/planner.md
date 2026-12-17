@@ -31,7 +31,7 @@ permissions:
     resource: "*"
     effect: allow
   - action: edit
-    resource: "/home/cody/.opencode/plan/**"
+    resource: "/home/cody/.opencode/plan/*"
     effect: ask
   - action: edit
     resource: "*.env"
@@ -60,9 +60,6 @@ permissions:
   - action: websearch
     resource: "*"
     effect: ask
-  - action: subagent
-    resource: "*"
-    effect: deny
   - action: subagent
     resource: "council-one"
     effect: allow

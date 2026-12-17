@@ -40,7 +40,7 @@ permissions:
     resource: "*.env.*"
     effect: deny
   - action: edit
-    resource: "/tmp/opencode/session-definition/**"
+    resource: "/tmp/opencode/session-definition/*"
     effect: ask
   - action: webfetch
     resource: "*"

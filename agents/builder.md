@@ -7,115 +7,76 @@ permissions:
     resource: "*"
     effect: allow
   - action: edit
-    resource: "test/**"
+    resource: "test/*"
     effect: deny
   - action: edit
-    resource: "**/test/**"
+    resource: "*/test/*"
     effect: deny
   - action: edit
-    resource: "tests/**"
+    resource: "tests/*"
     effect: deny
   - action: edit
-    resource: "**/tests/**"
+    resource: "*/tests/*"
     effect: deny
   - action: edit
-    resource: "__tests__/**"
+    resource: "__tests__/*"
     effect: deny
   - action: edit
-    resource: "**/__tests__/**"
+    resource: "*/__tests__/*"
     effect: deny
   - action: edit
     resource: "*.test.*"
     effect: deny
   - action: edit
-    resource: "**/*.test.*"
-    effect: deny
-  - action: edit
     resource: "*.spec.*"
-    effect: deny
-  - action: edit
-    resource: "**/*.spec.*"
     effect: deny
   - action: edit
     resource: "*_test.*"
     effect: deny
   - action: edit
-    resource: "**/*_test.*"
-    effect: deny
-  - action: edit
     resource: "test_*.*"
     effect: deny
   - action: edit
-    resource: "**/test_*.*"
+    resource: "*/test_*.*"
     effect: deny
   - action: edit
-    resource: "spec/**"
+    resource: "spec/*"
     effect: deny
   - action: edit
-    resource: "**/spec/**"
+    resource: "*/spec/*"
     effect: deny
   - action: edit
-    resource: "specs/**"
+    resource: "specs/*"
     effect: deny
   - action: edit
-    resource: "**/specs/**"
+    resource: "*/specs/*"
     effect: deny
   - action: edit
-    resource: "*.spec.json"
+    resource: "doc/*"
     effect: deny
   - action: edit
-    resource: "**/*.spec.json"
+    resource: "*/doc/*"
     effect: deny
   - action: edit
-    resource: "*.spec.yaml"
+    resource: "docs/*"
     effect: deny
   - action: edit
-    resource: "**/*.spec.yaml"
-    effect: deny
-  - action: edit
-    resource: "*.spec.yml"
-    effect: deny
-  - action: edit
-    resource: "**/*.spec.yml"
-    effect: deny
-  - action: edit
-    resource: "doc/**"
-    effect: deny
-  - action: edit
-    resource: "**/doc/**"
-    effect: deny
-  - action: edit
-    resource: "docs/**"
-    effect: deny
-  - action: edit
-    resource: "**/docs/**"
+    resource: "*/docs/*"
     effect: deny
   - action: edit
     resource: "*.md"
     effect: deny
   - action: edit
-    resource: "**/*.md"
-    effect: deny
-  - action: edit
     resource: "*.mdx"
-    effect: deny
-  - action: edit
-    resource: "**/*.mdx"
     effect: deny
   - action: edit
     resource: "*.rst"
     effect: deny
   - action: edit
-    resource: "**/*.rst"
-    effect: deny
-  - action: edit
     resource: "*.adoc"
     effect: deny
   - action: edit
-    resource: "**/*.adoc"
-    effect: deny
-  - action: edit
-    resource: "/tmp/opencode/session-definition/**"
+    resource: "/tmp/opencode/session-definition/*"
     effect: ask
   - action: shell
     resource: "*"

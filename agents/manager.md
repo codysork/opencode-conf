@@ -7,22 +7,19 @@ permissions:
     resource: "*"
     effect: ask
   - action: edit
-    resource: ".git/**"
+    resource: ".git/*"
     effect: deny
   - action: edit
-    resource: ".opencode/**"
+    resource: ".opencode/*"
     effect: deny
   - action: edit
-    resource: "**/.opencode/**"
+    resource: "*/.opencode/*"
     effect: deny
   - action: edit
-    resource: "AGENTS.md"
-    effect: ask
-  - action: edit
-    resource: "**/AGENTS.md"
+    resource: "*/AGENTS.md"
     effect: deny
   - action: edit
-    resource: "/tmp/opencode/session-definition/**"
+    resource: "/tmp/opencode/session-definition/*"
     effect: ask
   - action: shell
     resource: "*"
@@ -40,9 +37,6 @@ permissions:
     resource: "git show *"
     effect: allow
   - action: shell
-    resource: "git commit *"
-    effect: ask
-  - action: shell
     resource: "git push *"
     effect: deny
   - action: shell
@@ -54,9 +48,6 @@ permissions:
   - action: shell
     resource: "git rebase *"
     effect: deny
-  - action: shell
-    resource: "git merge *"
-    effect: ask
   - action: webfetch
     resource: "*"
     effect: ask

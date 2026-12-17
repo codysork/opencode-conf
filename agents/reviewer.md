@@ -31,13 +31,13 @@ permissions:
     resource: "*"
     effect: allow
   - action: edit
-    resource: "docs/reviews/**"
+    resource: "docs/reviews/*"
     effect: ask
   - action: edit
-    resource: "**/docs/reviews/**"
+    resource: "*/docs/reviews/*"
     effect: ask
   - action: edit
-    resource: "/tmp/opencode/session-definition/**"
+    resource: "/tmp/opencode/session-definition/*"
     effect: ask
   - action: shell
     resource: "*"
