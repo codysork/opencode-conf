@@ -1,9 +1,11 @@
 ---
 name: session-definition
-description: Defines and revises the user-approved session definition for a Session. Use at the start of a new session, when a primary agent other than Planner has no approved definition, or when the user asks to revise the definition.
+description: >-
+  Defines and revises the user-approved session definition for a Session. Use
+  at the start of a session for agents whose mode is primary or all except
+  Planner, or when the user asks to revise the definition.
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Session definition
 
 Create one user-approved definition for the current **Session** and keep it as
@@ -12,8 +14,9 @@ definition is a temporary session file, not a repository document.
 
 ## Purpose and scope
 
-- **Job:** Establish one user-approved **Session definition** at the start of
-  a new **Session**, or revise it only with explicit user approval.
+- **Job:** Establish one user-approved **Session definition** when an eligible
+  agent requests a call at the start of a **Session**, or revise it only with
+  explicit user approval.
 - **In scope:** Ask for missing definition fields, draft the definition, get
   explicit user approval, write or update the canonical file, and verify it.
 - **Do not use when:** The user wants application-bug diagnosis, drift recovery
@@ -24,13 +27,15 @@ definition is a temporary session file, not a repository document.
 ## Invocation
 
 - **Choice:** Model-invoked.
-- **Reason:** Every primary agent except Planner must load the approved
-  definition at the beginning of a new session, and any primary agent may load
-  it when the definition is missing or the user asks to revise it. The user
-  can also invoke it directly.
-- **Planner exception:** Planner is read-only for this path. If Planner has no
-  approved definition, stop and ask the user to switch to a non-Planner
-  primary agent.
+- **Reason:** At the start of every session, every agent whose mode is
+  `primary` or `all` except Planner asks the user to start a
+  `session-definition` call, and any eligible agent may load it when the
+  definition is missing or the user asks to revise it. The user can also invoke
+  it directly.
+- **Planner exception:** Planner neither invokes nor needs this Skill; it
+  partners with Manager or gates other agents and uses the active definition as
+  context. If Planner is asked to run it, stop and ask the user to switch to an
+  eligible agent.
 
 ## Inputs
 
@@ -65,18 +70,18 @@ definition is a temporary session file, not a repository document.
   overwrite an existing definition without an approved revision; or proceed
   without explicit approval.
 - **Enforcement:** This Skill is model-invoked. OpenCode permissions give every
-  primary agent except Planner an ordered `edit` `ask` rule for
-  `/tmp/opencode/session-definition/**`; the tool permission prompt is an
-  additional gate, not a substitute for explicit user approval. Read-only after
-  approval is instruction-level plus that prompt, not an OS-level lock. The
-  Skill changes no permissions itself.
+  eligible agent (mode `primary` or `all`, except Planner) an ordered `edit`
+  `ask` rule for `/tmp/opencode/session-definition/**`; the tool permission
+  prompt is an additional gate, not a substitute for explicit user approval.
+  Read-only after approval is instruction-level plus that prompt, not an
+  OS-level lock. The Skill changes no permissions itself.
 
 ## Workflow
 
-1. **Check eligibility** — Confirm the active agent is a primary agent other
-   than Planner. Planner stops and asks the user to switch; a subagent returns
-   to its parent without creating or editing a definition. **Done when:** The
-   active agent is eligible.
+1. **Check eligibility** — Confirm the active agent's mode is `primary` or
+   `all` and it is not Planner. Planner stops and asks the user to switch to an
+   eligible agent; a subagent returns to its parent without creating or editing
+   a definition. **Done when:** The active agent is eligible.
 2. **Locate the canonical path** — Read the current session identifier and
    derive `/tmp/opencode/session-definition/<session-id>.md`. Never guess the
    identifier or reuse another session's file. **Done when:** The exact path
@@ -130,11 +135,11 @@ Use these fixed headings in every definition:
 
 ## Gates
 
-- **Eligibility gate:** The active agent must be a primary agent other than
-  Planner and not a subagent.
+- **Eligibility gate:** The active agent must have mode `primary` or `all`, not
+  be Planner, and not be a subagent.
   - **Pass when:** The active agent is eligible.
-  - **If it fails:** Stop; Planner asks the user to switch, and a subagent
-    returns to its parent.
+  - **If it fails:** Stop; Planner asks the user to switch to an eligible
+    agent, and a subagent returns to its parent.
 - **Approval gate:** The exact definition text must have explicit user approval
   before any write.
   - **Pass when:** The user approves the shown text.
@@ -169,8 +174,9 @@ Use these fixed headings in every definition:
 
 ## Completion check
 
-- [ ] The active agent is an eligible primary agent and the canonical path was
-      derived from the current session identifier.
+- [ ] The active agent is eligible (mode `primary` or `all`, not Planner, not a
+      subagent) and the canonical path was derived from the current session
+      identifier.
 - [ ] The user explicitly approved the exact definition text, and the file
       reads back matching it with the revision log updated.
 - [ ] The exact path and revision are reported; no project file or secret was

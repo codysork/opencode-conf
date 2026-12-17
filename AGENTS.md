@@ -18,10 +18,11 @@
 
 ## Session start
 
-- Before substantive work in a new session, a primary agent other than Planner loads the `session-definition`
-  skill and follows its approval and missing-definition rules. Planner with no approved session definition stops
-  and asks the user to switch.
-- Subagents do not invoke `session-definition`; they receive the definition path from the parent.
+- At the start of every session, an agent whose mode is `primary` or `all`, except Planner, asks the user to
+  start a `session-definition` call and follows its approval and missing-definition rules. Planner neither
+  invokes nor needs `session-definition`; it partners with Manager or gates other agents and uses the active
+  definition as context.
+- Subagents do not invoke `session-definition`; they receive the approved definition path from the parent.
 
 ## AI review markers
 
