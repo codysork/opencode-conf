@@ -43,7 +43,6 @@ expected.
 
 ## 00-09 System
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 | ID | SKILL | PURPOSE | WHAT IT DOES | USE CASES |
 | --- | --- | --- | --- | --- |
 | 01.01 | [wait-what](skills/00-09-system/01-communication/01.01-wait-what/SKILL.md) | Recovers a message that did not land. | Re-pitches the last message with context, in Simplified Technical English and glossary terms. | Use after confusion, unexplained jargon, or a lost thread. |

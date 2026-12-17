@@ -4,7 +4,6 @@ description: Deletes the current session's definition file after explicit confir
 disable-model-invocation: true
 ---
 
-<!-- AI-generated documentation (not reviewed by a human) -->
 # Session cleanup
 
 Delete the **Session definition** file for the current **Session** when the user
