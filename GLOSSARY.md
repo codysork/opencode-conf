@@ -511,8 +511,9 @@ _Avoid_: automatic skill, auto skill
 A starting situation that generates work and merges onto the **Main flow**.
 _Avoid_: entry point, intake
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 **Router skill**:
-A user-invoked **Skill** that names other **Skills** and when to reach for each.
+A **Skill** that names other **Skills** and when to reach for each.
 _Avoid_: index skill, menu skill
 
 **Standalone skill**:
