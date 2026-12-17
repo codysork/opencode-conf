@@ -59,6 +59,10 @@ _Avoid_: requirements doc, design doc
 A series of stages involving **Agents** to go from planning to complete, reviewed code.
 _Avoid_: pipeline
 
+**Primary agent**:
+An **Agent** the user can address directly (mode `primary` or `all`).
+_Avoid_: role agent, top-level agent
+
 ### Documentation and Agent Writing
 
 **Cognitive load**:
