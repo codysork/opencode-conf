@@ -11,6 +11,7 @@ Create one coherent, discoverable, bounded OpenCode Skill. This Skill owns the
 creation lifecycle; [writing-for-agents](../03.02-writing-for-agents/SKILL.md)
 owns writing mechanics. The overlap is intentional.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Rules
 
 - Give each Skill one coherent job; split unrelated jobs or workflows. Define
@@ -19,6 +20,11 @@ owns writing mechanics. The overlap is intentional.
 - The folder path supplies the path-derived ID (for example, `NN.NN-name`);
   frontmatter `name` is its display label. See
   [OpenCode Skills docs](https://opencode.ai/docs/skills/).
+- Every non-deprecated Skill appears once in the repository-root `ROUTING.md`
+  with its Skill ID, owning primary agents, brief purpose, and invocation
+  reach. Update `ROUTING.md` when creating, renaming, or deprecating a Skill,
+  and keep its Invocation equal to the `SKILL.md` frontmatter; report any
+  mismatch instead of claiming success.
 - For model-invoked Skills, use the description as the discovery pointer: write
   a third-person statement of the work and trigger branches; add exclusions
   only when useful. For user-invoked Skills, set
@@ -37,6 +43,7 @@ owns writing mechanics. The overlap is intentional.
   useful detail to linked files when needed; see
   [Agent Skills best practices](https://agentskills.io/skill-creation/best-practices).
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Workflow
 
 1. **Define the contract.** Clarify the Skill's job and result, triggers,
@@ -67,9 +74,9 @@ owns writing mechanics. The overlap is intentional.
 5. **Choose placement.** Use `06.01-johnny-decimal` to choose the matching area
    and category, then the next free ID. Never renumber existing IDs. For a
    revision, preserve the current path unless a move is requested; a move
-   changes the ID, so update references. Compare IDs case-sensitively. A
-   collision blocks work unless the user explicitly confirms an intentional
-   override; record its source and precedence.
+   changes the ID, so update references, including `ROUTING.md`. Compare IDs
+   case-sensitively. A collision blocks work unless the user explicitly
+   confirms an intentional override; record its source and precedence.
    **Done when:** the destination path and ID are unique or the override is
    confirmed.
 6. **Write the Skill.** For a new Skill, copy `SKILL_TEMPLATE.md` to the chosen
@@ -86,9 +93,12 @@ owns writing mechanics. The overlap is intentional.
    **Done when:** each limit is instructional or verified as enforced.
 8. **Verify the draft.** Check the path-derived ID, collision or override,
    frontmatter, description, required fields, and direct supporting-file links.
-   Remove bracketed template prompts; retain `Not applicable` fields for human
-   cleanup. Confirm the body is under 500 lines and aim for fewer than 5,000
-   tokens. If no token counter is available, say the count was not measured.
+   Confirm the Skill appears once in the repository-root `ROUTING.md` with the
+   correct Skill ID, owning primary agents, brief purpose, and Invocation
+   matching frontmatter; report any mismatch. Remove bracketed template prompts;
+   retain `Not applicable` fields for human cleanup. Confirm the body is under
+   500 lines and aim for fewer than 5,000 tokens. If no token counter is
+   available, say the count was not measured.
    **Done when:** available checks pass and unrun checks are reported.
 9. **Pass the human review gate.** Hand off the final verified draft. The human
    removes `Not applicable` fields, checks the contract and enforcement claims,
@@ -98,8 +108,9 @@ owns writing mechanics. The overlap is intentional.
    edits reopen the gate and require relevant verification and review again.
    **Done when:** a human explicitly accepts the final revision.
 
+<!-- AI-generated documentation (not reviewed by a human) -->
 ## Report
 
 Report the Skill path and path-derived ID, scan limitations or intentional
-override, verification results, and human-review status. Do not claim checks
-that were not run.
+override, `ROUTING.md` update and consistency status, verification results, and
+human-review status. Do not claim checks that were not run.

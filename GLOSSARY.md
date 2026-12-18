@@ -497,6 +497,11 @@ _Avoid_: source, reference
 A **Skill** whose full instructions are in the current **Context window**.
 _Avoid_: active skill, open skill
 
+<!-- AI-generated documentation (not reviewed by a human) -->
+**Routing file**:
+The repository-root `ROUTING.md` that maps each **Skill** to allowed **Primary agent** roles and records its invocation reach.
+_Avoid_: routing table, routing map
+
 **Skill catalog**:
 The always-loaded list of **Skill** names and descriptions.
 _Avoid_: skill list, skill index
